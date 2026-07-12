@@ -449,7 +449,7 @@ function setOptEnabled(o: RecommendedToggle, enabled: boolean) {
 
     <section class="config">
       <div v-if="deckRequirements.length" class="card deck-requirements-card">
-        <div class="card-title">Deck Requirements</div>
+        <div class="card-title">{{ $t('create.deckRequirements') }}</div>
         <ul class="deck-requirements">
           <li v-for="requirement in deckRequirements" :key="requirement">{{ requirement }}</li>
         </ul>

@@ -1,1 +1,153 @@
-{}
+{
+  "title": "赐福与 ultimatums",
+  "boons": "赐福",
+  "ultimatums": "Ultimatums",
+  "selectedCount": "已选择 {count} 个",
+  "noneSelected": "未选择",
+  "settingsToggleTitle": "Ultimatums 与赐福已启用",
+  "settingsToggleDescription": "为本次游戏开启或关闭选定的 Ultimatums 和赐福。这会影响游戏中的所有人。牌组构建条目（如 Highlander Ultimatum 或 Induction）在选择牌组时强制执行，不受此开关影响。",
+  "currentlyDisabled": "（当前已禁用）",
+  "deckbuildingBadge": "牌组构建——不受游戏内开关影响",
+  "rolledThisGame": "本游戏已抽取",
+  "deckErrors": {
+    "highlander": "Highlander ultimatum: only 1 copy of {name} is allowed",
+    "induction": "Induction ultimatum: decks can only include level 0 cards ({name})",
+    "exile": "放逐 ultimatum: cards with exile are 仅战役模式 ({name})",
+    "orthodoxy": "正统 ultimatum: this deck must use a taboo list"
+  },
+  "entries": {
+    "BoonOfTheAncients": {
+      "name": "古人赐福",
+      "text": "仅战役模式. 每位调查员开始战役时获得 5 点额外经验。"
+    },
+    "BoonOfAthena": {
+      "name": "雅典娜赐福",
+      "text": "每局游戏第一次抽到自动失败标记时，你可以取消该标记，将其放回混乱袋，并抽另一个标记代替。"
+    },
+    "BoonOfDestiny": {
+      "name": "命运赐福",
+      "text": "在抽取初始手牌前，你可以搜索牌库中的 1 张卡牌并将其加入手牌（这不会改变初始手牌的数量）。"
+    },
+    "BoonOfHades": {
+      "name": "哈迪斯赐福",
+      "text": "每位调查员开始游戏时资源池中有 2 个额外资源。"
+    },
+    "BoonOfHermes": {
+      "name": "赫尔墨斯赐福",
+      "text": "每位调查员在自己的回合中可以多执行一个额外行动，该行动只能用于移动。"
+    },
+    "BoonOfThoth": {
+      "name": "托特赐福",
+      "text": "每位调查员开始游戏时初始手牌多 1 张。"
+    },
+    "BoonOfOsiris": {
+      "name": "奥西里斯赐福",
+      "text": "每位调查员在冒险中第一次被击败时，在承受创伤后，治愈该调查员所有伤害和恐惧。该调查员在其下个回合开始前无法受到伤害。"
+    },
+    "BoonOfTheMorrigan": {
+      "name": "莫里根赐福",
+      "text": "当玩家在牌组构建期间需要添加一张随机基础弱点到牌库时，改为抽取三张随机基础弱点，将其中一张选中的放回收藏，然后从剩余两张中随机选择一张。被选中的弱点加入其牌库。"
+    },
+    "BoonOfPersephone": {
+      "name": "珀耳塞福涅赐福",
+      "text": "仅战役模式. 如果调查员被击败，其获得 3 点额外经验。"
+    },
+    "BoonOfTheExplorer": {
+      "name": "探险者赐福",
+      "text": "每位调查员在自己的回合中可以多执行一个额外行动，该行动只能用于探索。"
+    },
+    "BoonOfTheChild": {
+      "name": "孩童赐福",
+      "text": "每轮一次，调查员可以如同在手牌中一般打出其弃牌堆顶的事件。如果这么做，在该事件结算后，必须将其放置于牌库底。"
+    },
+    "UltimatumOfAgony": {
+      "name": "痛苦 ultimatum",
+      "text": "在分配伤害或恐惧时，调查员必须尽可能将伤害或恐惧分配到单张卡牌上，然后才能将多余的伤害或恐惧分配到其他卡牌。"
+    },
+    "UltimatumOfBrokenPromises": {
+      "name": "破碎承诺 ultimatum",
+      "text": "在战役或独立冒险的设置期间，从混乱袋中移除远古印记标记。"
+    },
+    "UltimatumOfTheBrokenVeil": {
+      "name": "破碎面纱 ultimatum",
+      "text": "每当从调查员牌库顶弃掉 1 张或更多弱点卡时，将这些卡牌洗回该调查员的牌库。"
+    },
+    "UltimatumOfChaos": {
+      "name": "混乱 ultimatum",
+      "text": "每位调查员的非签名、非弱点起始牌库必须从该玩家收藏中所有符合条件的选项中随机选择。（荣誉规则——应用未强制执行。）"
+    },
+    "UltimatumOfDisaster": {
+      "name": "灾难 ultimatum",
+      "text": "每位调查员的牌组构建要求增加\"1 张额外随机基础弱点\"。"
+    },
+    "UltimatumOfDread": {
+      "name": "恐惧 ultimatum",
+      "text": "每局游戏的第一轮不要跳过神话阶段。"
+    },
+    "UltimatumOfFailure": {
+      "name": "失败 ultimatum",
+      "text": "在战役（或独立冒险）设置期间，向混乱袋中添加一个额外的自动失败标记。"
+    },
+    "UltimatumOfFinality": {
+      "name": "终结 ultimatum",
+      "text": "仅战役模式. 如果调查员被伤害击败，则其被杀死。如果调查员被恐惧击败，则其发疯。"
+    },
+    "UltimatumOfForbiddenKnowledge": {
+      "name": "禁忌知识 ultimatum",
+      "text": "每位调查员开始游戏时初始手牌少 1 张。"
+    },
+    "UltimatumOfHardship": {
+      "name": "艰难 ultimatum",
+      "text": "每位调查员开始游戏时资源池中少 2 个资源。"
+    },
+    "UltimatumOfTheHighlander": {
+      "name": "Highlander ultimatum",
+      "text": "每位调查员的牌库中每种非弱点卡牌只能包含 1 张（根据卡牌名称），除非该调查员的牌组构建要求需要多张。"
+    },
+    "UltimatumOfInduction": {
+      "name": "Induction ultimatum",
+      "text": "仅战役模式. 调查员牌库只能包含等级 0 的卡牌。调查员无法获得或花费经验。"
+    },
+    "UltimatumOfOrthodoxy": {
+      "name": "正统 ultimatum",
+      "text": "使用禁忌列表进行游戏。"
+    },
+    "UltimatumOfTheScream": {
+      "name": "尖叫 ultimatum",
+      "text": "仅战役模式. 当你控制的唯一非剧情非弱点盟友支援被击败时，将其从游戏中移除。在战役剩余部分中你无法打出该卡牌。冒险结束后，从每位玩家的牌库中移除该盟友及其所有副本。"
+    },
+    "UltimatumOfSurvival": {
+      "name": "生存 ultimatum",
+      "text": "仅战役模式. 如果调查员被杀死或发疯，其玩家将被淘汰出战役，无法继续作为新调查员进行游戏。"
+    },
+    "UltimatumOfUltimatums": {
+      "name": "Ultimatum 的 ultimatum",
+      "text": "仅战役模式. 战役中的每局游戏开始前，随机选择 1 个 ultimatum/赐福，并开始游戏时激活该赐福或 ultimatum。（这不影响牌组构建或混乱袋构成的 ultimatums 或赐福。）"
+    },
+    "UltimatumOfExile": {
+      "name": "放逐 ultimatum",
+      "text": "将文本框中含有\"放逐\"的每张卡牌视为同时具有\"仅战役模式\"。"
+    },
+    "UltimatumOfTheSpiral": {
+      "name": "螺旋 ultimatum",
+      "text": "仅战役模式. 调查员被击败后，向其牌库添加 1 张随机基础弱点。"
+    },
+    "UltimatumOfMalevolence": {
+      "name": "恶意 ultimatum",
+      "text": "仅简单或标准难度。游戏过程中使用冒险参考卡的\"困难/专家\"面。"
+    }
+  },
+  "morrigan": {
+    "instructions": "选择这 3 张随机基础弱点中的 1 张放回收藏。剩余 2 张中的 1 张将被随机选择并加入你的牌库。",
+    "returnAction": "放回收藏"
+  },
+  "deckRequirements": {
+    "chaos": "混乱 Ultimatum：你的牌库中非签名、非弱点卡牌必须从收藏中随机选择（荣誉规则——应用未强制执行）",
+    "disaster": "灾难 Ultimatum：你的牌库获得 1 张额外随机基础弱点（自动添加）",
+    "highlander": "Highlander Ultimatum：每种非弱点卡牌只能有 1 张（根据名称），除非你的调查员要求更多",
+    "induction": "Induction Ultimatum：仅等级 0 卡牌；无法获得或花费经验",
+    "orthodoxy": "正统 Ultimatum：你的牌库必须使用禁忌列表",
+    "exile": "放逐 Ultimatum：含放逐的卡牌不能在独立游戏中使用"
+  },
+  "betaBadge": "测试版"
+}

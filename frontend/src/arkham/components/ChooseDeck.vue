@@ -384,7 +384,7 @@ const needsReply = computed(() => {
           <template v-else>
             <div v-if="needsReply && player.id == playerId" class="deck-main">
               <div v-if="deckRequirements.length" class="deck-requirements-card">
-                <div class="deck-requirements-title">Deck Requirements</div>
+                <div class="deck-requirements-title">{{$t('create.deckRequirements')}}</div>
                 <div class="deck-requirements-body">
                   <ul class="deck-requirements">
                     <li v-for="requirement in deckRequirements" :key="requirement">{{ requirement }}</li>
@@ -395,7 +395,7 @@ const needsReply = computed(() => {
                     :class="{ active: validOnly }"
                     @click.prevent="validOnly = !validOnly"
                   >
-                    {{ validOnly ? 'Showing Valid Decks' : 'Filter Valid Decks' }}
+                    {{ validOnly ? $t('create.showingValidDecks') : $t('create.filterValidDecks') }}
                   </button>
                 </div>
               </div>
@@ -446,15 +446,15 @@ const needsReply = computed(() => {
                       </button>
                       <div v-if="deckId === deck.id && weaknessPoolOpen" class="weakness-pool-panel deck-item-weakness-pool" @click.stop>
                         <div class="weakness-pool-heading">
-                          <span>Random basic weakness pool</span>
+                          <span>{{$t('create.randomBasicWeaknessPool')}}</span>
                           <span class="weakness-pool-summary">{{ weaknessPoolSummary }}</span>
                         </div>
                         <p class="weakness-pool-help">
-                          Limit random basic weaknesses to selected products. Leave empty to use the full pool.
+                          {{$t('create.randomBasicWeaknessPoolHelp')}}
                         </p>
                         <div class="weakness-pool-actions">
-                          <button type="button" @click.prevent="setWeaknessPool(weaknessPoolOptions.map((o) => o.token))">Select all</button>
-                          <button type="button" @click.prevent="setWeaknessPool([])">Clear</button>
+                          <button type="button" @click.prevent="setWeaknessPool(weaknessPoolOptions.map((o) => o.token))">{{$t('create.selectAll')}}</button>
+                          <button type="button" @click.prevent="setWeaknessPool([])">{{$t('create.clear')}}</button>
                         </div>
                         <div class="weakness-pool-grid">
                           <label v-for="option in weaknessPoolOptions" :key="option.token" class="weakness-pool-option">
@@ -482,16 +482,16 @@ const needsReply = computed(() => {
                     <p v-if="unsavedDeckError" class="deck-form-error">{{ unsavedDeckError }}</p>
                     <div class="weakness-pool-panel">
                       <button type="button" class="weakness-pool-toggle" @click.prevent="weaknessPoolOpen = !weaknessPoolOpen">
-                        <span>Random basic weakness pool</span>
+                        <span>{{$t('create.randomBasicWeaknessPool')}}</span>
                         <span class="weakness-pool-summary">{{ weaknessPoolSummary }}</span>
                       </button>
                       <div v-if="weaknessPoolOpen" class="weakness-pool-body">
                         <p class="weakness-pool-help">
-                          Limit random basic weaknesses to selected products. Leave empty to use the full pool.
+                          {{$t('create.randomBasicWeaknessPoolHelp')}}
                         </p>
                         <div class="weakness-pool-actions">
-                          <button type="button" @click.prevent="setWeaknessPool(weaknessPoolOptions.map((o) => o.token))">Select all</button>
-                          <button type="button" @click.prevent="setWeaknessPool([])">Clear</button>
+                          <button type="button" @click.prevent="setWeaknessPool(weaknessPoolOptions.map((o) => o.token))">{{$t('create.selectAll')}}</button>
+                          <button type="button" @click.prevent="setWeaknessPool([])">{{$t('create.clear')}}</button>
                         </div>
                         <div class="weakness-pool-grid">
                           <label v-for="option in weaknessPoolOptions" :key="option.token" class="weakness-pool-option">

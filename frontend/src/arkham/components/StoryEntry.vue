@@ -204,7 +204,7 @@ const flippableCard = (cardCode: string) => {
               class="no-overlay task-card-image"
               :alt="maybeFormat(selectedTaskChoice.label)"
             />
-            <span v-else>Select a task to preview its card.</span>
+            <span v-else>选择一个任务以预览其卡牌。</span>
           </div>
         </aside>
         <div class="options">
@@ -250,7 +250,7 @@ const flippableCard = (cardCode: string) => {
           class="confirm-task-button"
           :disabled="!selectedTaskChoice.canConfirm"
           @click="confirmDrownedCityTask"
-        >Confirm</button>
+        >确认</button>
       </div>
     </div>
   </div>

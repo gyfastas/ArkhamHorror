@@ -195,7 +195,7 @@ onBeforeUnmount(() => {
 
     <div class="settings-body">
       <section class="settings-section">
-        <h3 class="section-title">Investigator Settings</h3>
+        <h3 class="section-title">{{$t('gameBar.investigatorSettings')}}</h3>
 
         <div class="toggle-list">
           <div class="toggle-row" :ref="setSettingRef('skipTriggers')" :class="{ 'toggle-row--highlighted': highlightedSetting === 'skipTriggers' }">
@@ -214,7 +214,7 @@ onBeforeUnmount(() => {
       </section>
 
       <section class="settings-section">
-        <h3 class="section-title">Your View Settings</h3>
+        <h3 class="section-title">{{$t('gameBar.yourViewSettings')}}</h3>
         <div class="toggle-list">
           <div class="toggle-row" v-if="canShowOtherHands">
             <div class="toggle-text">
@@ -231,8 +231,8 @@ onBeforeUnmount(() => {
 
           <div class="toggle-row">
             <div class="toggle-text">
-              <div class="toggle-name">Sounds</div>
-              <div class="toggle-desc">Play sound effects in this browser.</div>
+              <div class="toggle-name">{{$t('gameBar.sounds')}}</div>
+              <div class="toggle-desc">{{$t('gameBar.soundsDescription')}}</div>
             </div>
             <div class="segmented segmented-2 toggle-control">
               <input type="radio" id="opt-sounds-on" name="opt-sounds" :checked="!soundsDisabled" @change="soundsDisabled = false" />
@@ -244,8 +244,8 @@ onBeforeUnmount(() => {
 
           <div class="toggle-row" v-if="showCosmicEmissaryAnimationSetting">
             <div class="toggle-text">
-              <div class="toggle-name">Enable Cosmic Emissary Animation</div>
-              <div class="toggle-desc">Shows animated Cosmic Emissary connection effects for Fate of the Vale.</div>
+              <div class="toggle-name">{{$t('gameBar.enableCosmicEmissaryAnimation')}}</div>
+              <div class="toggle-desc">{{$t('gameBar.enableCosmicEmissaryAnimationDescription')}}</div>
             </div>
             <div class="segmented segmented-2 toggle-control">
               <input type="radio" id="opt-cosmicEmissaryAnimation-on" name="opt-cosmicEmissaryAnimation" :checked="enableCosmicEmissaryAnimation" @change="enableCosmicEmissaryAnimation = true" />
@@ -258,18 +258,18 @@ onBeforeUnmount(() => {
       </section>
 
       <section class="settings-section">
-        <h3 class="section-title">Shared Game Settings</h3>
+        <h3 class="section-title">{{$t('gameBar.sharedGameSettings')}}</h3>
         <div class="toggle-list">
           <div class="toggle-row">
             <div class="toggle-text">
-              <div class="toggle-name">"As If" Ruling</div>
-              <div class="toggle-desc">Swap between Chapter 1 and Chapter 2 handling for "as if" effects during nested window checks. This affects everyone in the game.</div>
+              <div class="toggle-name">{{$t('gameBar.asIfRuling')}}</div>
+              <div class="toggle-desc">{{$t('gameBar.asIfRulingDescription')}}</div>
             </div>
             <div class="segmented segmented-2 toggle-control">
               <input type="radio" id="opt-asIfRuling-chapter1" name="opt-asIfRuling" :checked="asIfRuling === 'chapter1'" @change="asIfRuling = 'chapter1'" />
-              <label for="opt-asIfRuling-chapter1">Chapter 1</label>
+              <label for="opt-asIfRuling-chapter1">{{$t('gameBar.chapter1')}}</label>
               <input type="radio" id="opt-asIfRuling-chapter2" name="opt-asIfRuling" :checked="asIfRuling === 'chapter2'" @change="asIfRuling = 'chapter2'" />
-              <label for="opt-asIfRuling-chapter2">Chapter 2</label>
+              <label for="opt-asIfRuling-chapter2">{{$t('gameBar.chapter2')}}</label>
             </div>
           </div>
 
