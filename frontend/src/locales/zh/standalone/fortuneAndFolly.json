@@ -1,269 +1,269 @@
 {
   "specialRules": [
     {
-      "title": "Checkpoint",
-      "body": "<p class='basic'>This scenario is split into two parts. Players may choose to play these parts one at a time (with a break between each part), or they may play both parts one after the other as part of a longer session. Each part is its own game with its own setup and resolution. After completing the first part of this scenario, the campaign guide directs the investigators to a Checkpoint that instructs them on how to proceed. If the investigators wish to proceed directly to the next part of the scenario, the Checkpoint instructs them on how to clean up the game to prepare for the next part. If the investigators wish to take a break and resume playing during their next game session, the Checkpoint instructs them to record information in the Campaign Log that makes setup for the next session quick and easy.</p>"
+      "title": "检查点",
+      "body": "<p class='basic'>本剧本分为两部分。玩家可以选择每次进行其中一部分（每部分之间休息），也可以在一次较长的游戏时段中连续进行两部分。每一部分都是各自独立的游戏，拥有独立的设置和结局。完成本剧本的第一部分后，战役指南会将调查员引导至检查点，指示他们如何继续。如果调查员希望直接进行剧本的下一部分，检查点会指示他们如何清理游戏以为下一部分做准备。如果调查员希望休息并在下次游戏时继续，检查点会指示他们在剧本日志中记录信息，以便下次快速轻松地设置。</p>"
     },
     {
-      "title": "Alarm Level",
-      "body": "<p class='basic'>The setup of this scenario instructs the players to place 1 doom on each investigator card, marking their current “alarm level.” As the heist progresses, alarm levels may increase or decrease based on the investigators’ actions and decisions. A higher alarm level means the casino is closer to discovering your actions, which will endanger the chances of a successful heist. If an effect raises an investigator’s alarm level by any amount, place that much doom next to that investigator’s card to represent this. Likewise, if an effect reduces an investigator’s alarm level by any amount, remove that much doom from next to that investigator’s card. An investigator’s alarm level cannot be reduced below 1 or raised above 10.</p><p class='basic'>Even though it is marked using doom tokens, an investigator’s alarm level is not doom, and does not count toward the agenda’s doom threshold.</p><p class='basic'>An investigator’s alarm level has the following additional effect:</p><ul><li>Each Casino enemy at the location of an investigator with an alarm level of 6 or higher loses aloof.</li></ul>"
+      "title": "警报等级",
+      "body": "<p class='basic'>本剧本的设置指示玩家在每个调查员卡牌上放置1个毁灭标记，标记其当前的\"警报等级\"。随着盗窃进行，警报等级会根据调查员的行动和决策升高或降低。更高的警报等级意味着赌场更接近发现你的行动，这将危及成功盗窃的机会。如果有效果将某位调查员的警报等级提升任何数值，将等量的毁灭标记放置在该调查员卡牌旁以表示这一点。同样，如果有效果将某位调查员的警报等级降低任何数值，从该调查员卡牌旁移除等量的毁灭标记。调查员的警报等级不能降低到1以下或提升到10以上。</p><p class='basic'>尽管使用毁灭标记，但调查员的警报等级不是毁灭标记，也不计入密谋的毁灭阈值。</p><p class='basic'>调查员的警报等级还有以下额外效果：</p><ul><li>每位警报等级为6或更高的调查员所在地点的每个_赌场_敌人失去Aloof。</li></ul>"
     },
     {
-      "title": "Isamara Ordoñez",
-      "body": "<p class='basic'>Isamara Ordoñez is a double-sided story asset card. If Isamara Ordoñez leaves play for any reason, or if an investigator that controls Isamara Ordoñez is defeated, she is set aside.</p>"
+      "title": "伊萨玛拉·奥多涅斯",
+      "body": "<p class='basic'>伊萨玛拉·奥多涅斯是一张双面故事支援卡牌。如果伊萨玛拉·奥多涅斯因任何原因离场，或控制伊萨玛拉·奥多涅斯的调查员被击败，将她置于一旁。</p>"
     },
     {
-      "title": "Patrol",
-      "body": "<p class='basic'>Some enemies have the patrol keyword. During the enemy phase (in framework step 3.2), each ready, unengaged enemy with the patrol keyword moves to a connecting location along the shortest path toward the designated location (as described in parentheses next to the word patrol).</p><ul><li>If there are multiple locations that qualify as the designated location, the lead investigator may choose which location that enemy moves toward.</li><li>If an enemy with patrol would be compelled to move to a location that is blocked by a card ability, that enemy does not move.</li><li>During this scenario, locations are arranged into two main “hubs” consisting of either Public or Restricted locations (see pages 15 and 26). If an enemy’s patrol location is “clockwise” or “counterclockwise,” that means they will move to the connecting location in the clockwise or counterclockwise direction for the hub they are in. Enemies do not patrol between hubs in this manner unless they move via another method.</li></ul>"
+      "title": "巡逻",
+      "body": "<p class='basic'>一些敌人具有巡逻关键词。在敌人阶段（框架步骤3.2）期间，每个已准备、未交战的具有巡逻关键词的敌人会沿着通往指定地点的最短路径移动到连接地点（巡逻旁括号中描述的地点）。</p><ul><li>如果有多个地点符合指定地点的条件，领队调查员可以选择该敌人向哪个地点移动。</li><li>如果具有巡逻的敌人将被强制移动到被卡牌能力封锁的地点，该敌人不移动。</li><li>在本剧本中，地点被排列成两个主要的\"中心\"，分别由_公共_或_限制_地点组成（见第15页和第26页）。如果敌人的巡逻地点是\"顺时针\"或\"逆时针\"，这意味着它们将在其所在中心中沿顺时针或逆时针方向移动到连接地点。敌人不会通过这种方式在中心之间巡逻，除非它们通过其他方法移动。</li></ul>"
     },
     {
-      "title": "Game Icons",
-      "body": "<p class='basic'>Encounter card abilities in this scenario will sometimes ask an investigator to discard cards from the encounter deck in order to “check their game icons.” To do so, that investigator discards the specified number of encounter cards and checks the game icons listed on each. The icons will consist of a color (red or black), a suit (heart, diamond, club, or spade), and a rank (4, 5, 6, 7, 8, 9, 10, J, Q or K).</p><p class='basic'>For the purposes of determining numerical value, J, Q and K count as 10. For the purposes of determining color, hearts and diamonds are red, while clubs and spades are black.</p><p class='basic'>If the encounter deck runs out of cards while checking for game icons, set aside the cards that have already been discarded, shuffle the remainder of the discard pile into the encounter deck, then continue discarding cards.</p><p class='basic'>“Sequential rank” on a card effect indicates that the rank of checked game icons are in consecutive order (i.e. “in a row”).</p><p class='basic'>If a card with no game icons is discarded, set it aside and discard an additional card in its place. (Any cards set aside this way are discarded once game icons have been checked.)</p><p class='basic'>*Note: A rank of “A” is present on some encounter cards. These particular cards do not enter the encounter deck and therefore these icons are never used when checking game icons.*</p>"
+      "title": "游戏图标",
+      "body": "<p class='basic'>本剧本中的遭遇卡能力有时会要求调查员从遭遇牌堆中弃置卡牌以\"检查其游戏图标\"。为此，该调查员弃置指定数量的遭遇卡并检查每张卡牌上列出的游戏图标。图标包括颜色（红色或黑色）、花色（红桃、方片、梅花或黑桃）和点数（4、5、6、7、8、9、10、J、Q或K）。</p><p class='basic'>为了确定数值，J、Q和K计为10。为了确定颜色，红桃和方片是红色，而梅花和黑桃是黑色。</p><p class='basic'>如果在检查游戏图标时遭遇牌堆用尽，将已弃置的卡牌置于一旁，将弃牌堆剩余卡牌洗回遭遇牌堆，然后继续弃置卡牌。</p><p class='basic'>卡牌效果中的\"sequential rank\"表示已检查的游戏图标点数是连续的（即\"连成一排\"）。</p><p class='basic'>如果弃置了没有游戏图标的卡牌，将其置于一旁并额外弃置一张卡牌作为替代。（任何以此方式置于一旁的卡牌在检查完游戏图标后弃置。）</p><p class='basic'>*注意：一些遭遇卡牌上有点数\"A\"。这些特定卡牌不进入遭遇牌堆，因此这些图标在检查游戏图标时从不使用。*</p>"
     },
     {
-      "title": "Mulligans",
-      "body": "<p class='basic'>Some Game location effects that instruct you to discard cards from the encounter deck will specify that you can take a mulligan. This means that after an investigator discards the specified number of encounter cards and checks their game icons, they can set aside as many of those discarded cards as they wish. Then, they discard an equal number of cards from the encounter deck to replace the set-aside cards. Once the effect is resolved, they discard the set-aside cards.</p>"
+      "title": "重新发牌",
+      "body": "<p class='basic'>一些_游戏_地点效果指示你从遭遇牌堆中弃置卡牌，并会指定你可以进行重新发牌。这意味着在调查员弃置指定数量的遭遇卡并检查其游戏图标后，他们可以随意将其中任意数量的已弃置卡牌置于一旁。然后，他们从遭遇牌堆中弃置等量的卡牌来替代置于一旁的卡牌。效果结算后，他们弃置置于一旁的卡牌。</p>"
     },
     {
-      "title": "The Wellspring of Fortune",
-      "body": "<p class='basic'>This scenario includes The Wellspring of Fortune, which is a “key,” a new cardtype introduced in The Scarlet Keys campaign. The full rules for the key cardtype can be found in The Scarlet Keys campaign guide. For the purposes of this scenario, The Wellspring of Fortune is only used as a marker for tokens and an objective for investigators to obtain. Treat The Wellspring of Fortune’s text box as if it were blank for the duration of this scenario. The full rules for key cards are therefore not required to play this scenario; however, if the investigators are playing this scenario as part of The Scarlet Keys campaign, they may be able to earn The Wellspring of Fortune and use it in future scenarios.</p>"
+      "title": "命运之泉",
+      "body": "<p class='basic'>本剧本包含命运之泉，这是一种\"钥匙\"，是<em>猩红钥匙</em>战役中引入的新卡牌类型。钥匙卡牌类型的完整规则可以在<em>猩红钥匙</em>战役指南中找到。就本剧本而言，命运之泉仅用作承载标记的标记物和调查员获取的目标。在本剧本期间，将命运之泉的文本框视为空白。因此，玩本剧本不需要钥匙卡牌的完整规则；然而，如果调查员正在<em>猩红钥匙</em>战役中进行本剧本，他们可能能够获得命运之泉并在未来的剧本中使用它。</p>"
     }
   ],
   "headings": {
-    "checkpoint1": "Checkpoint"
+    "checkpoint1": "检查点"
   },
   "names": {
-    "checkpoint1": "The Plan",
-    "part1": "Fortune and Folly, Part I",
-    "part2": "Fortune and Folly, Part II"
+    "checkpoint1": "计划",
+    "part1": "财富与愚行，第一部分",
+    "part2": "财富与愚行，第二部分"
   },
   "tokens": {
     "easyStandard": {
-      "skull": "-X. X is half your alarm level (rounded up).",
-      "cultist": "Reveal another token. If you fail, raise your alarm level by 1.",
-      "tablet": "-3. If you fail, the nearest enemy moves once toward you.",
-      "elderThing": "-5. You may raise your alarm level by 1 to automatically succeed, instead."
+      "skull": "-X。X为你alarm level的一半（向上取整）。",
+      "cultist": "揭示另一个标记。如果你失败，提升你的alarm level 1。",
+      "tablet": "-3。如果你失败，最近的敌人向你移动一次。",
+      "elderThing": "-5。你可以改为提升你的alarm level 1以自动成功。"
     },
     "hardExpert": {
-      "skull": "-X. X is your alarm level.",
-      "cultist": "Reveal another token. If you fail, raise your alarm level by 1.",
-      "tablet": "-4. The nearest enemy moves once toward you.",
-      "elderThing": "-6. You may raise your alarm level by 1 to automatically succeed, instead."
+      "skull": "-X。X为你的alarm level。",
+      "cultist": "揭示另一个标记。如果你失败，提升你的alarm level 1。",
+      "tablet": "-4。最近的敌人向你移动一次。",
+      "elderThing": "-6。你可以改为提升你的alarm level 1以自动成功。"
     }
   },
   "tooltips": {
     "casinoFloorBusyNight": {
-      "resign": "It's time to get out of here!"
+      "resign": "是时候离开这里了！"
     },
     "casinoFloorCalmNight": {
-      "resign": "It's time to get out of here!"
+      "resign": "是时候离开这里了！"
     },
     "relicRoom": {
-      "reveal": "{'{'}action{'}'} Take 1 damage and 1 horror unless an investigator \"found Abarran's sigil\": Test {'{'}willpower{'}'} or {'{'}agility{'}'} (4). If you succeed, investigators at Vault Door may spend 4 {'{'}perPlayer{'}'} clues, as a group, to reveal Relic Room"
+      "reveal": "{action} 受到1点伤害和1点恐惧，除非有调查员\"找到了阿巴冉的印记\"：进行{willpower}或{agility}检定（4）。如果你成功，位于保险库门的调查员可以作为一个团队花费4{perPlayer}个线索来揭示遗物室"
     }
   },
   "label": {
     "isamaraOrdonezTheTorchSinger": {
-      "ready": "Ready"
+      "ready": "已准备"
     },
     "huntersHunger": {
-      "discard": "Discard an _Ally_ asset you control. Each other investigator takes 1 horror.",
-      "test": "Test {'{'}agility{'}'} (3). If you fail, take 1 direct damage and 1 direct horror."
+      "discard": "弃置你控制的一张_Ally_支援。每位其他调查员受到1点恐惧。",
+      "test": "进行{agility}检定（3）。如果你失败，受到1点直接伤害和1点直接恐惧。"
     },
     "elderThing": {
-      "alarm": "Raise your alarm level by 1 to automatically succeed"
+      "alarm": "提升你的警报等级1以自动成功"
     },
     "relicRoom": {
-      "reveal": "Spend 4 {'{'}perPlayer{'}'} clues, as a group, to reveal Relic Room"
+      "reveal": "作为一个团队花费4{perPlayer}个线索来揭示遗物室"
     },
-    "cardsToDiscard": "Cards to Discard",
+    "cardsToDiscard": "要弃置的卡牌",
     "avariceCalls": {
-      "test": "Test {'{'}willpower{'}'} (X), where X is half your alarm level (rounded up)."
+      "test": "进行{willpower}检定（X），X为你警报等级的一半（向上取整）。"
     },
     "suspiciousGaze": {
-      "alarm": "Raise your alarm level by 1"
+      "alarm": "提升你的警报等级1"
     },
-    "keepHand": "Finish Taking Mulligan",
+    "keepHand": "完成重新发牌",
     "theGrifter": {
-      "rank": "Change Rank",
-      "suit": "Change Suit",
-      "color": "Change Color",
-      "alarmLevel": "Reduce your alarm level by 1",
+      "rank": "改变点数",
+      "suit": "改变花色",
+      "color": "改变颜色",
+      "alarmLevel": "降低你的警报等级1",
       "change": {
-        "unpracticed": "Raise your alarm level by 1 to change the rank, suit, or color of a discarded game icon (to anything).",
-        "practiced": "Raise your alarm level by 1 to change the rank, suit, or color of up to 2 discarded game icons (to anything)."
+        "unpracticed": "提升你的警报等级1以改变一张已弃置游戏图标的点数、花色或颜色（改为任意）。",
+        "practiced": "提升你的警报等级1以改变最多2张已弃置游戏图标的点数、花色或颜色（改为任意）。"
       }
     },
     "rank": {
-      "Four": "Four",
-      "Five": "Five",
-      "Six": "Six",
-      "Seven": "Seven",
-      "Eight": "Eight",
-      "Nine": "Nine",
-      "Ten": "Ten",
-      "Jack": "Jack",
-      "Queen": "Queen",
-      "King": "King",
-      "Ace": "Ace"
+      "Four": "4",
+      "Five": "5",
+      "Six": "6",
+      "Seven": "7",
+      "Eight": "8",
+      "Nine": "9",
+      "Ten": "10",
+      "Jack": "J",
+      "Queen": "Q",
+      "King": "K",
+      "Ace": "A"
     },
     "suit": {
-      "Clubs": "Clubs",
-      "Diamonds": "Diamonds",
-      "Hearts": "Hearts",
-      "Spades": "Spades"
+      "Clubs": "梅花",
+      "Diamonds": "方片",
+      "Hearts": "红桃",
+      "Spades": "黑桃"
     },
     "baccarat": {
-      "Player": "Player",
-      "Banker": "Banker",
-      "Tie": "Tie"
+      "Player": "闲家",
+      "Banker": "庄家",
+      "Tie": "平局"
     }
   },
   "remembered": {
-    "cleanedOutTheHouse": "Cleaned out the house",
-    "impersonatedAHighRoller": "Impersonated a high roller",
-    "foundAVent": "Found a vent",
-    "convincedIsamaraToParticipateInTheHeist": "Convinced Isamara to participate in the heist",
-    "obtainedAnEmployeeUniform": "Obtained an employee uniform",
-    "stoleAbarransKeys": "Stole Abarran's keys",
-    "wonACultistMedallion": "Won a cultist medallion",
-    "observedTheStaff": "Observed the staff",
-    "foundAbarransSigil": "Found Abarran's sigil",
-    "obtainedASchematic": "Obtained a schematic",
-    "impersonatedAGuard": "Impersonated a guard",
-    "stayedOutOfSight": "Stayed out of sight",
-    "deliveredADecoyPackage": "Delivered a decoy package",
-    "isamaraMesmerizedTheGuardsWithHerSong": "Isamara mesmerized the guards with her song"
+    "cleanedOutTheHouse": "洗劫了赌场",
+    "impersonatedAHighRoller": "冒充了豪客",
+    "foundAVent": "找到了通风口",
+    "convincedIsamaraToParticipateInTheHeist": "说服Isamara参与盗窃",
+    "obtainedAnEmployeeUniform": "获得了员工制服",
+    "stoleAbarransKeys": "偷走了Abarran的钥匙",
+    "wonACultistMedallion": "赢得了一枚邪教徒奖章",
+    "observedTheStaff": "观察了员工",
+    "foundAbarransSigil": "找到了Abarran的印记",
+    "obtainedASchematic": "获得了示意图",
+    "impersonatedAGuard": "冒充了警卫",
+    "stayedOutOfSight": "保持隐蔽",
+    "deliveredADecoyPackage": "运送了诱饵包裹",
+    "isamaraMesmerizedTheGuardsWithHerSong": "Isamara用歌声迷住了警卫"
   },
   "intro": {
-    "title": "Fortune and Folly, Part I",
-    "intro1": "<p>_Intro 1_: MAN STRUCK BY LIGHTNING TWICE MINUTES AFTER WINNING BIG! This sensational headline is what first grabbed your attention. You might have written it off as just an extraordinary and unlikely event exaggerated to sell papers, if it weren’t for the other stories that followed, all centering around the same place: a casino in Monte Carlo called Défis de la Roulette. In addition to the unlucky patron being struck down mere moments after leaving the casino with his winnings, others have also met grisly yet improbable fates either within or nearby. Upon inquiring further, it seems that this casino appeared quickly and unexpectedly, and the authorities in Monaco have been suspiciously tight-lipped about where exactly it came from and who owns it. Since its opening, the casino has been a magnet for the unnatural and implausible. The more you learn, the more it seems worth at least taking a look to determine whether these events are simply coincidence, or the result of something much more sinister.</p>",
-    "scarletKeys": "<p>If you are playing *Fortune and Folly* as a side-story while playing *The Scarlet Keys* campaign, proceed to _Intro 2_.</p>",
-    "notScarletKeys": "<p>Otherwise, skip to _Intro 3_.</p>",
-    "intro2": "<p>_Intro 2_: Your cell has been given the name of a contact at Défis de la Roulette: Isamara Ordoñez. Isamara is not just an employee there, she is the “Flor de Nicaragua,” a singer whose performances have become a major draw for the casino. She has reputedly reached out to various parties for help over the course of the past month, concerned with some of the events she has witnessed behind the scenes. The Foundation has reason to believe a Key may be involved in these strange events. You find a table in the casino lounge, and wait for an opportune moment to attract her attention. Only a few minutes later, a woman in a striking red dress takes the stage. Her performance is so captivating that she is already leaving the stage before you remember why you are here. There is no doubt that she is the one you are looking for. As she glances at the crowd, you give a small wave. At first, she appears to take little notice, but then her eyes fall to the flower that you were told to wear. She approaches your table and sits down. A casual smile adorns her face, but her words are sharp and pointed. “If you were sent by Them, it’s not safe to talk here. Meet me in an hour.” She hands you a card with the address of a nearby café. She then stands, smoothing out her dress. “Thank you so much for the kind words about my performance!” she says for the benefit of anyone nearby. “Hope to see you again soon!”</p><p class='basic right'>Skip to _Intro 4_.</p>",
-    "intro3": "<p>_Intro 3_: Although you ask around town about the casino for several days, promising leads seem to be scarce. When you visit the casino itself, nothing appears out of place, although your probing questions don’t go entirely unnoticed. As you sit in the casino lounge, assessing whether the trip to Monte Carlo was a complete waste of time and if nothing is amiss here after all, a woman in a striking red dress sits down at your table. You recognize her as Isamara Ordoñez, the singer who had performed just moments before, capturing the audience with her hauntingly beautiful voice. A casual smile adorns her face, but her words are sharp and pointed. “You’re being too careless. We can’t talk here. If you want to know the truth, meet me in an hour.” She hands you a card with the address of a nearby café. She then stands, smoothing out her dress. “Thank you so much for the kind words about my performance,” she says for the benefit of anyone nearby. “Hope to see you again soon!”</p><p class='basic right'>Proceed to _Intro 4_.</p>",
-    "intro4": "<p>_Intro 4_: Isamara is wearing a long overcoat of the darkest blue when you meet, her wavy brown hair partially hidden beneath a wide- brimmed hat. Clearly, she is worried about someone recognizing her. “You’re right to be suspicious about what’s happening at Défis,” she begins, wasting no time with pleasantries. “On the surface, it’s a casino like any other. But there’s more going on than anyone could guess. Behind the scenes, a cult called the Fortune’s Chosen are the ones that really run the show. They are deadly and dangerous. Anyone who has gotten too close to the truth or crossed the casino in some way has met a horrible fate.”</p><p>You ask about the casino owner, and how involved he is with this cult. Isamara gives a mirthless smile. “Abarran? He is their leader. Not just that, he is the worst of them all. He brought the casino here, but more importantly, he brought the Wellspring.”</p><p>Isamara explains that the vault of the casino holds a strange and powerful relic of mysterious origin. It is this relic that is responsible for the unlikely events that seem to pop up around the casino. This item is known as the Wellspring of Fortune, and it has the power to manipulate probability and luck. Abarran guards it jealously, as whoever possesses the Wellspring is able to turn fortune to their cause, no matter how selfish and destructive that cause may be. Over time, he has created the loyal cadre of the Fortune’s Chosen by granting them some measure of the benefits of the Wellspring. They have come to revere it almost as a god. These true believers can be easily distinguished from the regular casino employees by the distinctive coin medallions they wear around their necks. “Abarran trusts me for some reason, and he’s even offered me to join. I think he views me as a potential asset,” Isamara mutters.</p><p>You ask Isamara what she would have you do. “Steal the Wellspring. Take it far away from here. I don’t know how to say it more plainly. As long as it is in Abarran’s grasp, he will use it to aggrandize himself. Even worse, I fear that the longer its powers are used, the greater the chance of harm coming to those in the casino. Who knows what seemingly impossible catastrophes it may summon if it is not removed?”</p><p>Her words seem not so much a plea for help as a call to action. You find yourself agreeing to the task almost without conscious thought. As you move to stand, she stops you with her hand.</p><p>“One last thing: do not underestimate Abarran. He is a dangerous man. He puts on a face of civility to the world, but underneath that mask there is a barely contained anger that can explode if he feels his prize is threatened. I’ve seen his temper, and I don’t doubt it could drive him to tear a man limb from limb with his bare hands if he felt he had the cause.” Left with that cheery thought, you begin planning a heist with the highest stakes.</p><p class='basic right'>If you would like to skip the stakeout and jump straight to the heist, skip to _Fortune and Folly, Part II_. (*Warning: Skipping the stakeout will dramatically increase the difficulty of Part II.*)</p><p class='basic right'>Otherwise, proceed to _Intro 5_.</p>",
-    "intro5": "<p>_Intro 5_: Several days later, you meet with Isamara to discuss a plan for staking out the casino in advance of the heist. Isamara explains what you need to look for as the night of the stakeout approaches, warning that you will not have time to accomplish everything:</p><p class='basic'>What follows is a summary of the information Isamara conveys to the investigators about the upcoming stakeout of the casino.</p><ul><li>High rollers are held in high regard. If you throw enough money around, it will open up options during the heist.</li><li>Obtaining a uniform from one of the casino employees could go a long way toward allowing you to pass by unnoticed.</li><li>Isamara is very invested in the heist, but she is also understandably concerned about getting directly involved. Perhaps you can change her mind?</li><li>The more money you win, the greater the chance that the casino will have to roll out cash carts for the busy night of the heist. These carts happen to have enough space inside for a person to hide...</li><li>Somewhere in the casino is a major vent that runs from the public areas directly to the employee areas, bypassing the normal employee entrance.</li><li>Abarran keeps the keys to his office on his person while making his daily rounds. It’s a risk, but if you can get the keys off him, you won’t have to find a way into his office later.</li><li>There is a space within the main hall of the casino that can be used to hide assets for the heist. Any assets placed here will be immediately available when the big night begins.</li><li>The Wellspring of Fortune feeds off and manipulates forces of fortune and luck. The more you play games of chance, the easier and faster it will be to gain control of it later.</li><li>Finally, the more clues you can gather about casino operations, the better your chances of keeping a low profile when it comes time for the actual heist and the more prepared you will be for your role!</li></ul>",
+    "title": "财富与愚行，第一部分",
+    "intro1": "<p>_引子1_：男子中奖后数分钟遭两次雷击！这条耸人听闻的标题最先引起了你的注意。如果不是随后出现的其他报道，你或许只会将其当作为了卖报纸而夸大其词的极不可能事件。这些报道都围绕同一个地方：蒙特卡洛一家名为Défis de la Roulette的赌场。除了那位不幸的客人在带着奖金离开赌场后片刻就被击倒之外，其他在赌场内或附近的人也遭遇了可怕而匪夷所思的命运。进一步调查后，这家赌场似乎出现得迅速且出人意料，而摩纳哥当局对其来源和所有者讳莫如深。自开业以来，这家赌场一直是离奇事件的磁石。你了解得越多，就越觉得至少值得去看看，以确定这些事件究竟是巧合，还是某种更阴险的东西所致。</p>",
+    "scarletKeys": "<p>如果你正在<em>猩红钥匙</em>战役中将<em>财富与愚行</em>作为支线故事进行，请前往_引子2_。</p>",
+    "notScarletKeys": "<p>否则，请跳过至_引子3_。</p>",
+    "intro2": "<p>_引子2_：你的小组得到了一个在Défis de la Roulette的联系人名字：伊萨玛拉·奥多涅斯。伊萨玛拉不仅是那里的员工，她还是\"尼加拉瓜之花\"，一位表演已成为赌场主要吸引力的歌手。据称在过去一个月里，她曾向各方寻求帮助，因为她对幕后目睹的一些事件感到担忧。基金会相信一把钥匙可能涉及这些奇怪事件。你在赌场休息室找到一张桌子，等待一个合适的时机引起她的注意。仅仅几分钟后，一位身穿醒目红色连衣裙的女性登上舞台。她的表演如此迷人，以至于她离场时你才想起自己的来意。毫无疑问，她就是你正在寻找的人。当她瞥向人群时，你轻轻挥了挥手。起初，她似乎没怎么注意，但随后她的目光落在你被要求佩戴的花朵上。她走到你的桌旁坐下。她脸上挂着随意的微笑，但话语却尖锐而直接。\"如果你是被他们派来的，在这里谈话不安全。一小时后见我。\"她递给你一张写有附近咖啡馆地址的卡片。然后她站起来，抚平裙子。\"非常感谢你对我表演的赞美！\"她故意说给附近的人听。\"希望很快再见到你！\"</p><p class='basic right'>跳过至_引子4_。</p>",
+    "intro3": "<p>_引子3_：尽管你在城里打听了几天关于赌场的消息，但有希望的线索似乎很少。当你亲自参观赌场时，一切看起来都很正常，尽管你探询性的问题并非完全没被注意。当你坐在赌场休息室里，评估蒙特卡洛之行是否完全是浪费时间，以及这里是否终究没有问题时，一位身穿醒目红色连衣裙的女性在你的桌旁坐下。你认出她就是伊萨玛拉·奥多涅斯，那位刚才表演过的歌手，以她那令人魂牵梦绕的美丽嗓音俘获了观众。她脸上挂着随意的微笑，但话语却尖锐而直接。\"你太不小心了。我们不能在这里谈话。如果你想知道真相，一小时后见我。\"她递给你一张写有附近咖啡馆地址的卡片。然后她站起来，抚平裙子。\"非常感谢你对我表演的赞美，\"她故意说给附近的人听。\"希望很快再见到你！\"</p><p class='basic right'>前往_引子4_。</p>",
+    "intro4": "<p>_引子4_：当你见到伊萨玛拉时，她穿着一件深蓝色的长款大衣，波浪般的棕色头发部分隐藏在宽檐帽下。显然，她担心有人认出她。\"你对Défis发生的事情感到怀疑是对的，\"她开门见山地说道，没有废话。\"表面上，它和其他赌场没什么两样。但幕后发生的事情超乎任何人的想象。在幕后，一个名为命运选民的组织才是真正掌控一切的人。他们致命而危险。任何过于接近真相或以某种方式与赌场作对的人都遭遇了可怕的下场。\"</p><p>你问起赌场的所有者，以及他与这个组织的牵连有多深。伊萨玛拉露出一个无笑容的微笑。\"阿巴冉？他是他们的首领。不仅如此，他还是他们中最坏的一个。他把赌场带到这里，但更重要的是，他带来了命运之泉。\"</p><p>伊萨玛拉解释道，赌场的保险库中存放着一件来历不明的奇怪而强大的遗物。正是这件遗物导致了赌场周围不断出现的不可能事件。这件物品被称为命运之泉，它拥有操纵概率和运气的力量。阿巴冉贪婪地守护着它，因为拥有命运之泉的人能够将运气转向自己的目的，无论那个目的多么自私和具有破坏性。随着时间的推移，他通过赋予命运选民成员一些命运之泉的益处，培养出了这个忠诚的核心圈子。他们几乎将其奉为神明。这些真正的信徒可以通过他们脖子上佩戴的独特硬币奖章与普通的赌场员工区分开来。\"阿巴冉出于某种原因信任我，他甚至邀请我加入。我想他把我视为潜在的资产，\"伊萨玛拉低声说道。</p><p>你问伊萨玛拉她希望你做什么。\"偷走命运之泉。把它带到远离这里的地方。我不知道如何说得更直白。只要它还在阿巴冉的掌控中，他就会利用它来壮大自己。更糟糕的是，我担心它的力量被使用得越久，赌场里的人受到伤害的可能性就越大。谁知道如果不把它移除，它可能会召唤出什么样的看似不可能的灾难？\"</p><p>她的话语与其说是请求帮助，不如说是一种行动号召。你发现自己几乎在无意识间就同意了这项任务。当你起身时，她用手阻止了你。</p><p>\"最后一件事：不要低估阿巴冉。他是个危险的人。他对世界摆出一副文明的面孔，但在那面具之下隐藏着一种几乎无法遏制的愤怒，一旦他觉得自己的宝贝受到威胁，这种愤怒就会爆发。我见过他的脾气，我毫不怀疑如果他认为有理由，他会亲手将一个人撕成碎片。\"带着这个愉快的想法，你开始策划一场赌注最高的盗窃。</p><p class='basic right'>如果你想跳过盯梢直接跳到盗窃，请跳过至_财富与愚行，第二部分_。（<em>警告：跳过盯梢将极大地增加第二部分的难度。</em>）</p><p class='basic right'>否则，请前往_引子5_。</p>",
+    "intro5": "<p>_引子5_：几天后，你与伊萨玛拉会面，讨论在盗窃前对赌场进行盯梢的计划。伊萨玛拉解释了在盯梢之夜临近时你需要留意什么，并警告你没有时间完成所有事情：</p><p class='basic'>以下是伊萨玛拉向调查员传达的关于即将到来的赌场盯梢的信息摘要。</p><ul><li>豪客备受尊敬。如果你挥金如土，这将在盗窃期间为你打开更多选择。</li><li>从赌场员工那里获得一套制服将大大有助于让你不被注意地通过。</li><li>伊萨玛拉非常投入这次盗窃，但她也对直接参与感到可以理解地担忧。也许你能改变她的想法？</li><li>你赢的钱越多，赌场在盗窃的繁忙之夜推出现金车的可能性就越大。这些车内恰好有足够的空间供一个人藏身……</li><li>赌场的某个地方有一个大型通风口，从公共区域直接通到员工区域，绕过了正常的员工入口。</li><li>阿巴冉在每日巡视时将办公室的钥匙带在身上。这是有风险的，但如果你能从他身上拿到钥匙，之后就不用想办法进入他的办公室了。</li><li>赌场主厅内有一个可以用来隐藏盗窃支援的空间。放置在那里的任何支援在行动之夜开始时将立即可用。</li><li>命运之泉吸收并操纵命运和运气的力量。你玩的碰运气游戏越多，之后控制它就会越容易、越快。</li><li>最后，你收集到的关于赌场运营的线索越多，到了实际盗窃时保持低调的机会就越大，你对你的角色也会准备得越充分！</li></ul>",
     "label": {
-      "skip": "Skip to _Fortune and Folly, Part II_.",
-      "doNotSkip": "Proceed to _Intro 5_."
+      "skip": "跳过至_财富与愚行，第二部分_。",
+      "doNotSkip": "前往_引子5_。"
     },
     "alarmLevel": {
-      "title": "Alarm Level",
-      "body": "<p class='basic'>The setup of this scenario instructs the players to place 1 doom on each investigator card, marking their current “alarm level.” As the heist progresses, alarm levels may increase or decrease based on the investigators’ actions and decisions. A higher alarm level means the casino is closer to discovering your actions, which will endanger the chances of a successful heist. If an effect raises an investigator’s alarm level by any amount, place that much doom next to that investigator’s card to represent this. Likewise, if an effect reduces an investigator’s alarm level by any amount, remove that much doom from next to that investigator’s card. _An investigator’s alarm level cannot be reduced below 1 or raised above 10_.</p><p class='basic'>Even though it is marked using doom tokens, an investigator’s alarm level is not doom, and does not count toward the agenda’s doom threshold.</p><p class='basic'>An investigator’s alarm level has the following additional effect:</p><ul><li>Each _Casino_ enemy at the location of an investigator with an alarm level of 6 or higher loses aloof.</li></ul>"
+      "title": "警报等级",
+      "body": "<p class='basic'>本剧本的设置指示玩家在每个调查员卡牌上放置1个毁灭标记，标记其当前的\"警报等级\"。随着盗窃进行，警报等级会根据调查员的行动和决策升高或降低。更高的警报等级意味着赌场更接近发现你的行动，这将危及成功盗窃的机会。如果有效果将某位调查员的警报等级提升任何数值，将等量的毁灭标记放置在该调查员卡牌旁以表示这一点。同样，如果有效果将某位调查员的警报等级降低任何数值，从该调查员卡牌旁移除等量的毁灭标记。<em>调查员的警报等级不能降低到1以下或提升到10以上</em>。</p><p class='basic'>尽管使用毁灭标记，但调查员的警报等级不是毁灭标记，也不计入密谋的毁灭阈值。</p><p class='basic'>调查员的警报等级还有以下额外效果：</p><ul><li>每位警报等级为6或更高的调查员所在地点的每个_赌场_敌人失去Aloof。</li></ul>"
     },
     "patrol": {
-      "title": "Patrol",
-      "body": "<p class='basic'>Some enemies have the patrol keyword. During the enemy phase (in framework step 3.2), each ready, unengaged enemy with the patrol keyword moves to a connecting location along the shortest path toward the designated location (as described in parentheses next to the word patrol).</p><ul><li>If there are multiple locations that qualify as the designated location, the lead investigator may choose which location that enemy moves toward.</li><li>If an enemy with patrol would be compelled to move to a location that is blocked by a card ability, that enemy does not move.</li><li>During this scenario, locations are arranged into two main “hubs” consisting of either _Public_ or _Restricted_ locations. If an enemy’s patrol location is “clockwise” or “counterclockwise,” that means they will move to the connecting location in the clockwise or counterclockwise direction for the hub they are in. Enemies do not patrol between hubs in this manner unless they move via another method.</li></ul><div class='columns'><img src='{setImgPath}/../extra/fortune-and-folly/patrol-public.avif'><img src='{setImgPath}/../extra/fortune-and-folly/patrol-restricted.avif'></div>"
+      "title": "巡逻",
+      "body": "<p class='basic'>一些敌人具有巡逻关键词。在敌人阶段（框架步骤3.2）期间，每个已准备、未交战的具有巡逻关键词的敌人会沿着通往指定地点的最短路径移动到连接地点（巡逻旁括号中描述的地点）。</p><ul><li>如果有多个地点符合指定地点的条件，领队调查员可以选择该敌人向哪个地点移动。</li><li>如果具有巡逻的敌人将被强制移动到被卡牌能力封锁的地点，该敌人不移动。</li><li>在本剧本中，地点被排列成两个主要的\"中心\"，分别由_公共_或_限制_地点组成。如果敌人的巡逻地点是\"顺时针\"或\"逆时针\"，这意味着它们将在其所在中心中沿顺时针或逆时针方向移动到连接地点。敌人不会通过这种方式在中心之间巡逻，除非它们通过其他方法移动。</li></ul><div class='columns'><img src='{setImgPath}/../extra/fortune-and-folly/patrol-public.avif'><img src='{setImgPath}/../extra/fortune-and-folly/patrol-restricted.avif'></div>"
     },
     "gameIcons": {
-      "title": "Game Icons",
-      "body": "<p class='basic' style='container-type: inline-size'><img style='width: clamp(100px, 25cqw, 175px); shape-outside: url({setImgPath}/../extra/fortune-and-folly/game-icons.png); float: right; shape-margin: 1em; margin-left: 1em;' src='{setImgPath}/../extra/fortune-and-folly/game-icons.png'>Encounter card abilities in this scenario will sometimes ask an investigator to discard cards from the encounter deck in order to “check their game icons.” To do so, that investigator discards the specified number of encounter cards and checks the game icons listed on each. The icons will consist of a color (red or black), a suit (♥, ♦, ♠, or ♣), and a rank (4, 5, 6, 7, 8, 9, 10, J, Q, or K).</p><ul><li>For the purposes of determining numerical value, J, Q, and K count as 10. For the purposes of determining color, ♥ and ♦ are red, while ♠ and ♣ are black.</li><li>If the encounter deck runs out of cards while checking for game icons, set aside the cards that have already been discarded, shuffle the remainder of the discard pile into the encounter deck, then continue discarding cards.</li><li>“Sequential rank” on a card effect indicates that the rank of checked game icons are in consecutive order (i.e. “in a row”).</li><li>If a card with no game icons is discarded, set it aside and discard an additional card in its place. (*Any cards set aside this way are discarded once game icons have been checked.*)</li><li>Note: A rank of “A” is present on some encounter cards. These particular cards do not enter the encounter deck and therefore these icons are never used when checking game icons.</li></ul>"
+      "title": "游戏图标",
+      "body": "<p class='basic' style='container-type: inline-size'><img style='width: clamp(100px, 25cqw, 175px); shape-outside: url({setImgPath}/../extra/fortune-and-folly/game-icons.png); float: right; shape-margin: 1em; margin-left: 1em;' src='{setImgPath}/../extra/fortune-and-folly/game-icons.png'>本剧本中的遭遇卡能力有时会要求调查员从遭遇牌堆中弃置卡牌以\"检查其游戏图标\"。为此，该调查员弃置指定数量的遭遇卡并检查每张卡牌上列出的游戏图标。图标包括颜色（红色或黑色）、花色（♥、♦、♠或♣）和点数（4、5、6、7、8、9、10、J、Q或K）。</p><ul><li>为了确定数值，J、Q和K计为10。为了确定颜色，♥和♦是红色，而♠和♣是黑色。</li><li>如果在检查游戏图标时遭遇牌堆用尽，将已弃置的卡牌置于一旁，将弃牌堆剩余卡牌洗回遭遇牌堆，然后继续弃置卡牌。</li><li>卡牌效果中的\"sequential rank\"表示已检查的游戏图标点数是连续的（即\"连成一排\"）。</li><li>如果弃置了没有游戏图标的卡牌，将其置于一旁并额外弃置一张卡牌作为替代。（<em>任何以此方式置于一旁的卡牌在检查完游戏图标后弃置。</em>）</li><li>注意：一些遭遇卡牌上有点数\"A\"。这些特定卡牌不进入遭遇牌堆，因此这些图标在检查游戏图标时从不使用。</li></ul>"
     },
     "mulligans": {
-      "title": "Mulligans",
-      "body": "<p class='basic'>Some _Game_ location effects that instruct you to discard cards from the encounter deck will specify that you can take a mulligan. This means that after an investigator discards the specified number of encounter cards and checks their game icons, they can set aside as many of those discarded cards as they wish. Then, they discard an equal number of cards from the encounter deck to replace the set-aside cards. Once the effect is resolved, they discard the set‑aside cards.</p>"
+      "title": "重新发牌",
+      "body": "<p class='basic'>一些_游戏_地点效果指示你从遭遇牌堆中弃置卡牌，并会指定你可以进行重新发牌。这意味着在调查员弃置指定数量的遭遇卡并检查其游戏图标后，他们可以随意将其中任意数量的已弃置卡牌置于一旁。然后，他们从遭遇牌堆中弃置等量的卡牌来替代置于一旁的卡牌。一旦效果结算，他们弃置置于一旁的卡牌。</p>"
     },
     "theWellspringOfFortune": {
-      "title": "The Wellspring of Fortune",
-      "body": "<div class='columns' style='padding-right: 30px;'><p class='basic' style='padding-left: 0; margin-left: 0;'>This scenario includes The Wellspring of Fortune, which is a “key,” a new cardtype introduced in *The Scarlet Keys* campaign. The full rules for the key cardtype can be found in *The Scarlet Keys* campaign guide. For the purposes of this scenario, The Wellspring of Fortune is only used as a marker for tokens and an objective for investigators to obtain. _Treat The Wellspring of Fortune’s text box as if it were blank for the duration of this scenario_. The full rules for key cards are therefore not required to play this scenario; however, if the investigators are playing this scenario as part of *The Scarlet Keys* campaign, they may be able to earn The Wellspring of Fortune and use it in future scenarios.</p><div style='flex:1; margin-top: 30px;' class='fan-thin'><img src='{setImgPath}/../cards/88045.avif' /><img src='{setImgPath}/../cards/88045b.avif' /></div></div>"
+      "title": "命运之泉",
+      "body": "<div class='columns' style='padding-right: 30px;'><p class='basic' style='padding-left: 0; margin-left: 0;'>本剧本包含命运之泉，这是一种\"钥匙\"，是<em>猩红钥匙</em>战役中引入的新卡牌类型。钥匙卡牌类型的完整规则可以在<em>猩红钥匙</em>战役指南中找到。就本剧本而言，命运之泉仅用作承载标记的标记物和调查员获取的目标。<em>在本剧本期间，将命运之泉的文本框视为空白</em>。因此，玩本剧本不需要钥匙卡牌的完整规则；然而，如果调查员正在<em>猩红钥匙</em>战役中进行本剧本，他们可能能够获得命运之泉并在未来的剧本中使用它。</p><div style='flex:1; margin-top: 30px;' class='fan-thin'><img src='{setImgPath}/../cards/88045.avif' /><img src='{setImgPath}/../cards/88045b.avif' /></div></div>"
     }
   },
   "part1": {
     "setup": {
-      "gatherSets": "Gather all cards from the *Fortune and Folly* encounter set. This set is indicated by this icon:<section class='encounter-sets'><img src='{setImgPath}/fortune-and-folly.png'></section>",
-      "agendaAndActDecks": "Build the agenda deck using only agenda 1 and the act deck using only act 1. Set the remaining agenda and act cards aside, out of play.",
-      "setAsideEncounterSets": "Set the following encounter sets aside, out of play: *Fortune’s Chosen* and *Plan in Shambles*. These sets are indicated by the following icons:<section class='encounter-sets'><img src='{setImgPath}/fortunes-chosen.png'><img src='{setImgPath}/plan-in-shambles.png'></section>",
-      "placeLocations": "Put Casino Floor, Casino Lounge, and High Roller’s Table into play with the Calm Night side faceup. Put each other _Public_ location into play. ",
-      "theStakeout": "Place The Stakeout story card next to Casino Floor.",
-      "startAt": "Each investigator begins play in Casino Floor (*Calm Night*).",
-      "restricted": "Set each _Restricted_ location aside, out of play.",
-      "isamara": "Put the Isamara Ordoñez (*Lounge Singer*) story asset into play at Baccarat Table, _Inconspicuous_ side faceup.",
-      "abarran": "Spawn the Abarran Arrigorriagakoa enemy at High Roller’s Table, (*The Man with the Ruby Ring*) side faceup.",
-      "ifTheUniformFits": "Spawn 1 copy of Casino Guard at Roulette Wheel. Attach the If the Uniform Fits… story card to it (*If the Uniform Fits... is on the reverse side of the Package Delivery story card*).",
-      "role": "Each investigator chooses one of the _Role_ story assets and takes control of it, _Unpracticed_ side faceup. If there is exactly one investigator in the game, that investigator chooses and takes control of an additional _Role_ story asset, _Unpracticed_ side faceup.",
-      "extraRoles": "Remove each _Role_ story asset not chosen from the game.",
-      "theWellspringOfFortune": "Attach The Wellspring of Fortune key, _Stable_ side faceup, to the act deck. Place 7 {'{'}perPlayer{'}'} clues on it. Its text box is considered to be blank for the duration of this scenario.",
-      "setAside": "Set the following cards aside, out of play: the three Fortune’s Disfavor story cards, the Cash Cart story asset, the Deck of Possibilities story asset, and the Isamara Ordoñez (*The Torch Singer*) story asset.",
-      "alarmLevel": "Place 1 doom next to each investigator card. This doom represents that investigator’s current alarm level. It does not count as doom and does not count toward the current agenda’s doom threshold."
+      "gatherSets": "收集<em>财富与愚行</em>遭遇集中的所有卡牌。该遭遇集由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/fortune-and-folly.png'></section>",
+      "agendaAndActDecks": "仅使用密谋1构建密谋牌组，仅使用行动1构建行动牌组。将其余的密谋和行动卡牌置于一旁，移出游戏。",
+      "setAsideEncounterSets": "将以下遭遇集置于一旁，移出游戏：<em>命运选民</em>和<em>计划崩溃</em>。这些遭遇集由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/fortunes-chosen.png'><img src='{setImgPath}/plan-in-shambles.png'></section>",
+      "placeLocations": "将赌场楼层、赌场休息室和豪客桌以平静之夜面朝上放置入场。将每个其他_公共_地点放置入场。",
+      "theStakeout": "将盯梢故事卡牌放置在赌场楼层旁边。",
+      "startAt": "每位调查员在赌场楼层（<em>平静之夜</em>）开始游戏。",
+      "restricted": "将每个_限制_地点置于一旁，移出游戏。",
+      "isamara": "将伊萨玛拉·奥多涅斯（<em>休息室歌手</em>）故事支援以_不显眼_面朝上放置入场，位于百家乐桌。",
+      "abarran": "在豪客桌生成阿巴冉·阿里戈里亚科阿敌人（<em>红宝石戒指之人</em>）面朝上。",
+      "ifTheUniformFits": "在轮盘赌生成1张赌场警卫。将制服合身……故事卡牌附加到其上（<em>制服合身……在包裹递送故事卡牌的背面</em>）。",
+      "role": "每位调查员选择一张_角色_故事支援并控制它，_生手_面朝上。如果游戏中恰好有一位调查员，该调查员选择并控制一张额外的_角色_故事支援，_生手_面朝上。",
+      "extraRoles": "将每张未被选择的_角色_故事支援从游戏中移除。",
+      "theWellspringOfFortune": "将命运之泉钥匙以_稳定_面朝上附加到行动牌组上。在其上放置7{perPlayer}个线索。在本剧本期间，其文本框被视为空白。",
+      "setAside": "将以下卡牌置于一旁，移出游戏：三张命运不眷顾故事卡牌、现金车故事支援、可能性牌组故事支援和伊萨玛拉·奥多涅斯（<em>火炬歌手</em>）故事支援。",
+      "alarmLevel": "在每个调查员卡牌旁放置1个毁灭标记。这个毁灭标记代表该调查员当前的警报等级。它不算作毁灭标记，也不计入当前密谋的毁灭阈值。"
     },
     "resolutions": {
       "noResolution": {
-        "title": "No Resolution",
-        "body": "<p>_If no resolution was reached (each investigator was defeated)_: Proceed to _Resolution 1_.</p>"
+        "title": "未达成结局",
+        "body": "<p><em>如果未达成结局（每位调查员都被击败）</em>：前往_结局1_。</p>"
       },
       "resolution1": {
-        "title": "Resolution 1",
-        "body": "<p>_Resolution 1_: You find yourself forcefully removed from the casino after attracting far too much attention. It is certain that soon your description will circulate among the staff. This will undoubtedly make matters much more difficult when the heist begins.</p><ul><li>Each investigator who did not resign raises their alarm level by 2.</li><li>Investigators cannot spend experience or alter their decks in between Fortune and Folly, Part I and Fortune and Folly, Part II. Proceed to _Checkpoint: The Plan_. (Do not clean up the game yet.)</li></ul>"
+        "title": "结局1",
+        "body": "<p>_结局1_：你在引起太多注意后被强行带离赌场。可以肯定的是，你的相貌描述很快会在员工中流传。这无疑会让盗窃开始时事情变得更加困难。</p><ul><li>每位未撤退的调查员提升其警报等级2。</li><li>调查员在财富与愚行，第一部分和财富与愚行，第二部分之间不能花费经验值或修改其牌组。前往_检查点：计划_。（暂时不要清理游戏。）</li></ul>"
       },
       "resolution2": {
-        "title": "Resolution 2",
-        "body": "<p>_Resolution 2_: You hope that what you were able to learn and accomplish tonight will be enough. You can at least rest a little easier knowing that the staff did not seem to take any special interest in you. That will make it easier to keep a low profile when the heist begins in earnest.</p><ul><li>Investigators cannot spend experience or alter their decks in between Fortune and Folly, Part I and Fortune and Folly, Part II. Proceed to _Checkpoint: The Plan_. (Do not clean up the game yet.)</li></ul>"
+        "title": "结局2",
+        "body": "<p>_结局2_：你希望今晚能够学到和完成的事情已经足够。至少你可以稍微安心一些，因为员工似乎没有对你产生特别的兴趣。这将让你在盗窃正式开始时更容易保持低调。</p><ul><li>调查员在财富与愚行，第一部分和财富与愚行，第二部分之间不能花费经验值或修改其牌组。前往_检查点：计划_。（暂时不要清理游戏。）</li></ul>"
       }
     }
   },
   "part2": {
     "setup": {
-      "stash": "Before drawing their opening hand for this scenario, each investigator may search their deck for all of their cards that were recorded as “Stashed” and set them aside (1 copy for each copy recorded). Each investigator adds each of their set-aside stashed cards to their opening hand after mulligans are taken.",
-      "gatherSets": "Gather all cards from the *Fortune and Folly* encounter set. This set is indicated by this icon:<section class='encounter-sets'><img src='{setImgPath}/fortune-and-folly.png'></section>",
-      "agendaAndActDecks": "Build the agenda deck using agendas 2–4 and the act deck using acts 2–3. Set the remaining agenda and act cards aside, out of play.",
-      "neededTimeToRest": "*If the investigators need time to rest*, place 1 doom on agenda 2a.",
-      "setAsideEncounterSets": "Set the following encounter sets aside, out of play: *Fortune’s Chosen* and *Plan in Shambles*. These sets are indicated by the following icons:<section class='encounter-sets'><img src='{setImgPath}/fortunes-chosen.png'><img src='{setImgPath}/plan-in-shambles.png'></section>",
-      "roles": "Each investigator takes control of the _Role_ story assets recorded for that investigator in the Campaign Log, _Unpracticed_ side faceup. If the chosen _Role_ has been recorded in your Campaign Log as _Practiced_, then it enters play _Practiced_ side faceup instead.",
-      "skippedPart1": "If you skipped Part I, each investigator chooses any 1 of the _Role_ story assets and takes control of it, _Unpracticed_ side faceup. If there is exactly 1 investigator in the game, that investigator chooses and takes control of an additional _Role_ story asset, _Unpracticed_ side faceup.",
-      "extraRoles": "Remove each _Role_ story asset not chosen from the game.",
-      "placeLocations": "Put Casino Floor, Casino Lounge, and High Roller’s Table into play, (*Busy Night*) sides faceup. Put all other locations into play.",
-      "theHeist": "Place The Heist story card next to Vault Door. (*The Heist is on the reverse side of The Stakeout story card.*)",
-      "theWellspringOfFortune": "Attach The Wellspring of Fortune to Relic Room, Stable side faceup. If you played Part I, place the recorded number of clues on it. (Otherwise, place 7 {'{'}perPlayer{'}'} clues on it.)",
-      "startAt": "Each investigator begins play in Casino Floor.",
-      "isamara": "*If you convinced Isamara to participate in the heist*, put Isamara Ordoñez (*Lounge Singer*), _Crew_ side faceup, into play at Casino Lounge. Otherwise, set her aside.",
-      "setAside": "Set the following cards aside, out of play: the three Fortune’s Disfavor story cards, the Package Delivery story card, the Deck of Possibilities story asset, the Isamara Ordoñez (*The Torch Singer*) story asset, and Abarran Arrigorriagakoa, (*Abarran Unleashed*) side faceup. (*Package Delivery is on the reverse side of the If the Uniform Fits... story card.*)",
-      "cleanedOutTheHouse": "*If you cleaned out the house*, put the Cash Cart into play at High Roller’s Table. Otherwise, set it aside, out of play.",
-      "spawnEnemies": "Search the encounter deck for 1 copy of Casino Guard. Spawn it at High Roller’s Table. Then, search the encounter deck for 1 copy of Security Patrol. Spawn it at Casino Lounge.",
-      "alarmLevel": "If you played Part I, set each investigator’s alarm level equal to what was recorded in the Checkpoint. Otherwise, set each investigator’s alarm level to 1."
+      "stash": "在为本剧本抽取初始手牌之前，每位调查员可以搜寻其牌组中所有被记录为\"藏匿\"的卡牌并将其置于一旁（每记录1张副本就置1张副本于旁）。每位调查员在调度后将所有置于一旁的藏匿卡牌加入其初始手牌。",
+      "gatherSets": "收集<em>财富与愚行</em>遭遇集中的所有卡牌。该遭遇集由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/fortune-and-folly.png'></section>",
+      "agendaAndActDecks": "使用密谋2–4构建密谋牌组，使用行动2–3构建行动牌组。将其余的密谋和行动卡牌置于一旁，移出游戏。",
+      "neededTimeToRest": "<em>如果调查员需要时间休息</em>，在密谋2a上放置1个毁灭标记。",
+      "setAsideEncounterSets": "将以下遭遇集置于一旁，移出游戏：<em>命运选民</em>和<em>计划崩溃</em>。这些遭遇集由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/fortunes-chosen.png'><img src='{setImgPath}/plan-in-shambles.png'></section>",
+      "roles": "每位调查员控制剧本日志中为该调查员记录的_角色_故事支援，_生手_面朝上。如果选择的_角色_在剧本日志中被记录为_老手_，则改为以_老手_面朝上入场。",
+      "skippedPart1": "如果你跳过了第一部分，每位调查员选择任意1张_角色_故事支援并控制它，_生手_面朝上。如果游戏中恰好有1位调查员，该调查员选择并控制一张额外的_角色_故事支援，_生手_面朝上。",
+      "extraRoles": "将每张未被选择的_角色_故事支援从游戏中移除。",
+      "placeLocations": "将赌场楼层、赌场休息室和豪客桌以（<em>繁忙之夜</em>）面朝上放置入场。将所有其他地点放置入场。",
+      "theHeist": "将盗窃故事卡牌放置在保险库门旁边。（<em>盗窃在盯梢故事卡牌的背面。</em>）",
+      "theWellspringOfFortune": "将命运之泉附加到遗物室，稳定面朝上。如果你进行了第一部分，在其上放置记录数量的线索。（否则，在其上放置7{perPlayer}个线索。）",
+      "startAt": "每位调查员在赌场楼层开始游戏。",
+      "isamara": "<em>如果你说服了伊萨玛拉参与盗窃</em>，将伊萨玛拉·奥多涅斯（<em>休息室歌手</em>）以_船员_面朝上放置入场，位于赌场休息室。否则，将她置于一旁。",
+      "setAside": "将以下卡牌置于一旁，移出游戏：三张命运不眷顾故事卡牌、包裹递送故事卡牌、可能性牌组故事支援、伊萨玛拉·奥多涅斯（<em>火炬歌手</em>）故事支援，以及阿巴冉·阿里戈里亚科阿（<em>阿巴冉 unleashed</em>）面朝上。（<em>包裹递送在制服合身……故事卡牌的背面。</em>）",
+      "cleanedOutTheHouse": "<em>如果你洗劫了赌场</em>，将现金车放置入场，位于豪客桌。否则，将其置于一旁，移出游戏。",
+      "spawnEnemies": "在遭遇牌堆中搜寻1张赌场警卫。在豪客桌生成它。然后，在遭遇牌堆中搜寻1张安保巡逻。在赌场休息室生成它。",
+      "alarmLevel": "如果你进行了第一部分，将每位调查员的警报等级设置为检查点中记录的值。否则，将每位调查员的警报等级设置为1。"
     },
     "additionalRewards": {
-      "title": "Additional Rewards",
-      "body": "<ul><li>Check the number of tasks on The Heist story card that were completed during this scenario. If you skipped part I, treat the number of tasks completed as 2 more than what was completed during the scenario.<ul><li>Each investigator earns 1 bonus experience for each additional task beyond the minimum of 4 completed on The Heist story card.</li><li>If only 4 or fewer tasks were completed, no additional rewards are granted.</li><li>If 5 or more tasks were completed and Isamara Ordoñez was in play at the end of the scenario, the investigators have earned Isamara Ordoñez. Any one investigator may choose to add Isamara Ordoñez (The Torch Singer) to their deck. This card does not count toward that investigator’s deck size.</li><li> If 6 or more tasks were completed, the investigators have earned the Deck of Possibilities. Any one investigator may choose to add the Deck of Possibilities to their deck. This card does not count toward that investigator’s deck size. During the setup of each scenario, that investigator gathers the encounter cards from Fortune and Folly with the following game icons: J ♠, J ♥, J ♦, J ♣, Q ♦, Q ♠, K ♣, K ♥, A ♠. These cards are shuffled into a separate “possibilities deck.” (Alternatively, you may use standard playing cards instead of encounter cards from Fortune and Folly.)</li></ul></li></ul>"
+      "title": "额外奖励",
+      "body": "<ul><li>检查盗窃故事卡牌上在本剧本中完成的任务数量。如果你跳过了第一部分，将完成的任务数量视为比本剧本中实际完成的数量多2个。<ul><li>每位调查员在盗窃故事卡牌上完成超过最少4个任务的每个额外任务获得1点额外经验值。</li><li>如果只完成了4个或更少的任务，则不授予额外奖励。</li><li>如果完成了5个或更多的任务，并且伊萨玛拉·奥多涅斯在剧本结束时在场，调查员获得了伊萨玛拉·奥多涅斯。任意一位调查员可以选择将伊萨玛拉·奥多涅斯（火炬歌手）加入其牌组。此卡牌不计入该调查员的牌组大小。</li><li>如果完成了6个或更多的任务，调查员获得了可能性牌组。任意一位调查员可以选择将可能性牌组加入其牌组。此卡牌不计入该调查员的牌组大小。在每个剧本的设置期间，该调查员收集财富与愚行中具有以下游戏图标的遭遇卡：J ♠、J ♥、J ♦、J ♣、Q ♦、Q ♠、K ♣、K ♥、A ♠。这些卡牌被洗入一个单独的\"可能性牌组\"。（或者，你可以使用标准扑克牌代替财富与愚行的遭遇卡。）</li></ul></li></ul>"
     },
     "resolutions": {
       "label": {
-        "fortunesChosen": "Choose any number token in the chaos bag. Replace it with a number token of a value 2 lower (*e.g. You may replace a 0 token with a –2 token, or a –3 token with a –5 token*)."
+        "fortunesChosen": "在混乱袋中选择任意数字标记。将其替换为数值低2的数字标记（<em>例如：你可以将0标记替换为–2标记，或将–3标记替换为–5标记</em>）。"
       },
-      "scarletKeys": "If you are playing The Scarlet Keys campaign:",
-      "meddled": "In your Campaign Log, record that the cell meddled in Abarran’s affairs.",
-      "bearer": "Choose an investigator to be the bearer of The Wellspring of Fortune and update the Campaign Log accordingly.",
-      "fortunesChosen": "In your Campaign Log, record that *Fortune’s Chosen have bound you with bad luck*. Choose any number token in the chaos bag. Replace it with a number token of a value 2 lower (*e.g. You may replace a 0 token with a –2 token, or a –3 token with a –5 token*).",
-      "xp": "Each investigator earns experience equal to the Victory X value of each card in the victory display.",
-      "additionalRewards": "Proceed to _Additional Rewards_.",
+      "scarletKeys": "如果你正在进行<em>猩红钥匙</em>战役：",
+      "meddled": "在你的剧本日志中记录，小组干预了阿巴冉的事务。",
+      "bearer": "选择一位调查员成为命运之泉的持有者，并相应地更新剧本日志。",
+      "fortunesChosen": "在你的剧本日志中记录，<em>命运选民用厄运束缚了你</em>。在混乱袋中选择任意数字标记。将其替换为数值低2的数字标记（<em>例如：你可以将0标记替换为–2标记，或将–3标记替换为–5标记</em>）。",
+      "xp": "每位调查员获得等同于胜利区中每张卡牌Victory X值的经验值。",
+      "additionalRewards": "前往_额外奖励_。",
       "resolution1": {
-        "title": "Resolution 1",
-        "body": "<p>_Resolution 1_: Together with Isamara, you examine the relic that was the source of all this trouble. Sometimes it looks just like an ordinary coin, albeit an incredibly ancient one from some long-forgotten civilization. At other times, however, the air around it distorts and warps. You also know now from experience the ways in which it can make the seemingly impossible all too real. For the first time, you see a genuine smile on Isamara’s face. “I have to thank you for this. For getting it out of Abarran’s hands. And getting it away from this place. I don’t know what would have happened if you didn’t. Tonight was bad enough, but nothing would have stopped Abarran from holding tight to his prize, no matter how many died along the way.” You begin to gather your things, as Isamara does the same. You know that you will need to leave Monte Carlo immediately, as any of the Fortune’s Chosen who have survived, including Abarran himself, will hunt for you and the Wellspring. “I saw him one last time, before we escaped,” Isamara explains. “The look of rage in his eyes…Without his precious artifact he’ll be even more unstable.” You tell her that maybe he is the one that should be scared instead. After all, she successfully orchestrated his downfall from within. At your words, that same smile crosses her face once more. “I could get used to that idea.” With everything ready to go and the Wellspring in hand, you leave Monte Carlo behind, hoping your luck will hold.</p>"
+        "title": "结局1",
+        "body": "<p>_结局1_：你与伊萨玛拉一起检查了这场麻烦的源头——那件遗物。有时它看起来就像一枚普通的硬币，尽管是一枚来自某个被遗忘文明的极其古老的硬币。然而，在其他时候，它周围的空气会扭曲变形。你现在也从经验中知道了它能让看似不可能的事情变得多么真实。你第一次在伊萨玛拉的脸上看到了真诚的微笑。\"我必须为此感谢你。感谢你把它从阿巴冉手中夺了出来。并把它带离了这个地方。我不知道如果你没有这么做会发生什么。今晚已经够糟糕了，但没有什么能阻止阿巴冉紧紧抓住他的宝贝，无论一路上要死多少人。\"你开始收拾东西，伊萨玛拉也做着同样的事。你知道你必须立即离开蒙特卡洛，因为任何幸存的命运选民成员，包括阿巴冉本人，都会追捕你和命运之泉。\"在我们逃跑前，我最后一次见到他，\"伊萨玛拉解释道。\"他眼中的怒火……失去了他珍贵的神器，他会变得更加不稳定。\"你告诉她，也许他才应该是害怕的那个人。毕竟，她成功地从内部策划了他的垮台。听到你的话，那同样的微笑再次掠过她的脸庞。\"我会习惯这个想法的。\"一切准备就绪，命运之泉在手，你离开了蒙特卡洛，希望你的运气能持续下去。</p>"
       },
       "resolution2": {
-        "title": "Resolution 2",
-        "body": "<p>_Resolution 2_: By all accounts, escaping from the clutches of those horrible creatures and an army of casino staff and security could be called a successful night. Yet the Wellspring, the whole purpose for this ill-fated heist, has eluded your grasp. In the days that follow, you wonder if you are courageous or mad enough to try again, but the casino never reopens its doors and there is no further sign of Abarran or the Fortune’s Chosen. The newspapers are strangely muted regarding the night’s events, making no mention of the fantastical monsters that terrorized casino patrons. More than ever, it seems that some person or group helped Abarran set up his operation here and is protecting him after the fact as well. More importantly, after your attempted heist and the strange dimensional incursion, Abarran has taken the Wellspring somewhere far from here. It is possible that you could track him down and find some other way to obtain the relic, but for now, there are no leads and no sign of where he may have gone. You leave Monte Carlo, licking your wounds and wondering if you will have the fortune, or misfortune, of running into Abarran and the Wellspring again one day.</p>"
+        "title": "结局2",
+        "body": "<p>_结局2_：从各方面来看，从那些可怕生物以及赌场员工和安保大军的魔爪中逃脱可以称得上是一个成功的夜晚。然而，命运之泉——这场不幸盗窃的全部目的——却从你的手中溜走了。在接下来的日子里，你想知道自己是足够勇敢还是足够疯狂，敢于再次尝试，但赌场再也没有重新开业，也没有阿巴冉或命运选民的进一步踪迹。报纸对当晚事件的报道出奇地沉默，只字未提那些恐吓赌场顾客的奇幻怪物。似乎比以往任何时候都更加确定，某个人或某个团体帮助阿巴冉在这里建立了他的行动，并在事后也保护着他。更重要的是，在你尝试盗窃和那次奇怪的维度入侵之后，阿巴冉已经将命运之泉带到了远离这里的地方。你有可能追踪到他并找到其他方法来获得这件遗物，但目前没有线索，也没有他可能去了哪里的迹象。你离开蒙特卡洛，舔舐伤口，想知道你是否有朝一日会再次遇到阿巴冉和命运之泉，这是幸运还是不幸。</p>"
       },
       "resolution3": {
-        "title": "Resolution 3",
-        "body": "<p>_Resolution 3_: When you come to consciousness some time later, you are struck first by the absolute quiet. As you rise to your feet, the casino is completely empty. No cultists. No monsters. No patrons. Not a single soul to be seen. And it doesn’t take much to realize that the relic you sought is long gone too. You stumble out into the daylight to find the city going about its business, as if nothing untoward had taken place. In the days that follow, the casino closes its doors for good. There is no further sign of Abarran or the Fortune’s Chosen. You leave Monte Carlo, nursing your wounds and wondering if you will have the fortune, or misfortune, of running into Abarran and the Wellspring again one day.</p>"
+        "title": "结局3",
+        "body": "<p>_结局3_：当你在一段时间后恢复意识时，你首先被绝对的寂静所震撼。当你站起身时，赌场完全空无一人。没有邪教徒。没有怪物。没有顾客。看不到一个人影。而且你很快意识到，你寻找的那件遗物也早已不见踪影。你跌跌撞撞地走出到日光下，发现城市照常运转，仿佛什么都没有发生过。在接下来的日子里，赌场永久关闭了。没有阿巴冉或命运选民的进一步踪迹。你离开蒙特卡洛，疗养伤口，想知道你是否有朝一日会再次遇到阿巴冉和命运之泉，这是幸运还是不幸。</p>"
       }
     }
   },
   "checkpoint1": {
     "thePlan1": {
-      "title": "Checkpoint: The Plan",
-      "body": "<p>_The Plan 1_: With the stakeout completed, the time has come to plan out the actual heist. There are only a few days until Saturday night at Défis de la Roulette, the busiest night of the week and the perfect time to get lost in a crowd. The plan for the heist is simple, at least in theory. With the casino staff and security occupied by the Saturday crowd, you will first enter the public areas, just as you did last time. There, you will try to avoid notice as much as you can while completing any needed tasks. Once that’s done, you will slip into the restricted areas in the back of the casino that are reserved for staff. This area holds the vault itself, where the Wellspring of Fortune is located. According to Isamara, the vault door is not only secured by solid steel, but also held shut by some kind of energy. If that wasn’t enough, it is constantly monitored by guards, patrols, and the cultists of the Fortune’s Chosen. It will take a carefully executed plan, and some improvisation, to succeed against all odds. With only a short time to gather supplies and practice the approach, there may not be enough time to rest and recuperate from your first tangle with the casino.</p>"
+      "title": "检查点：计划",
+      "body": "<p>_计划1_：盯梢完成后，是时候计划实际的盗窃了。距离Défis de la Roulette的周六晚上只剩下几天，那是一周中最繁忙的夜晚，也是混入人群的最佳时机。盗窃计划至少在理论上很简单。随着赌场员工和安保被周六的人群占据，你将首先进入公共区域，就像上次一样。在那里，你将尽量避开注意，同时完成任何需要的任务。完成后，你将溜进赌场后面为员工保留的限制区域。这个区域本身就是保险库，命运之泉就存放在那里。根据伊萨玛拉的说法，保险库门不仅由坚固的钢保护，还被某种能量封住。如果这还不够，它不断受到警卫、巡逻队和命运选民邪教徒的监视。要在重重困难中取得成功，需要精心执行的计划和一些即兴发挥。由于只有很短的时间来收集物资和练习方法，可能没有时间从与赌场的第一次交锋中休息和恢复。</p>"
     },
     "thePlan3": {
-      "title": "Checkpoint: The Plan",
-      "body": "<p>_The Plan 3_: With a deep breath, you make your final preparations…</p><ul><li>In your Campaign Log, record each line of text that you were instructed to remember during this scenario. (*You will have to remember these for Part II, as well.*)</li><li>Check the total amount of damage and horror on each investigator. If any investigator has 6 or more combined damage and horror, record in your Campaign Log that *the investigators need time to rest*.</li><li>Record the name of each _Role_ card under an investigator’s control when the game ended.</li><li>For every 1 {'{'}perPlayer{'}'} clues on The Stakeout story card at the conclusion of part I, the investigators, as a group, choose one of the following options:<ul><li>Reduce each investigator’s alarm level by 1.</li><li>Choose a _Role_ card that was under an investigator’s control when the game ended. In your Campaign Log, write _Practiced_ next to the title of the chosen card.</li></ul></li><li>Record each investigator’s alarm level in your Campaign Log.</li><li>Record the number of clues on The Wellspring of Fortune in your Campaign Log.</li><li>Gather the facedown assets from beneath Casino Floor that are part of the “stash for the heist.” In your Campaign Log, record “Stashed:” and next to this, the names of each gathered asset.</li><li>Clean up the game as normal.</li><li>When you are ready to play again, proceed to _Fortune and Folly, Part II_.</li></ul>"
+      "title": "检查点：计划",
+      "body": "<p>_计划3_：深吸一口气，你进行最后的准备……</p><ul><li>在你的剧本日志中，记录你在本剧本中被指示记住的每一行文本。（<em>你也必须在第二部分中记住这些。</em>）</li><li>检查每位调查员的伤害和恐惧总和。如果有任何调查员的伤害和恐惧总和为6或更多，在你的剧本日志中记录<em>调查员需要时间休息</em>。</li><li>记录游戏结束时每位调查员控制的_角色_卡牌的名称。</li><li>在第一部分结束时，盯梢故事卡牌上每有1{perPlayer}个线索，调查员作为一个团队选择以下选项之一：<ul><li>降低每位调查员的警报等级1。</li><li>选择一张游戏结束时在调查员控制下的_角色_卡牌。在你的剧本日志中，在所选卡牌的标题旁写下_老手_。</li></ul></li><li>在你的剧本日志中记录每位调查员的警报等级。</li><li>在你的剧本日志中记录命运之泉上的线索数量。</li><li>收集赌场楼层下方正面朝下的、属于\"盗窃藏匿\"的支援。在你的剧本日志中，记录\"藏匿：\"并在此之后记录每张收集到的支援的名称。</li><li>像往常一样清理游戏。</li><li>当你准备好再次游戏时，前往_财富与愚行，第二部分_。</li></ul>"
     },
-    "choices": "<ul><li>For every 1 {'{'}perPlayer{'}'} clues on The Stakeout story card at the conclusion of part I, the investigators, as a group, choose one of the following options:</li></ul>",
+    "choices": "<ul><li>在第一部分结束时，盯梢故事卡牌上每有1{perPlayer}个线索，调查员作为一个团队选择以下选项之一：</li></ul>",
     "label": {
-      "alarm": "Reduce each investigator’s alarm level by 1.",
-      "flipRole": "Choose a _Role_ card that was under an investigator’s control when the game ended. In your Campaign Log, write _Practiced_ next to the title of the chosen card."
+      "alarm": "降低每位调查员的警报等级1。",
+      "flipRole": "选择一张游戏结束时在调查员控制下的_角色_卡牌。在你的剧本日志中，在所选卡牌的标题旁写下_老手_。"
     },
-    "chooseRoleToFlip": "<p>Choose a _Role_ card that was under an investigator’s control when the game ended. In your Campaign Log, write _Practiced_ next to the title of the chosen card.</p>"
+    "chooseRoleToFlip": "<p>选择一张游戏结束时在调查员控制下的_角色_卡牌。在你的剧本日志中，在所选卡牌的标题旁写下_老手_。</p>"
   }
 }

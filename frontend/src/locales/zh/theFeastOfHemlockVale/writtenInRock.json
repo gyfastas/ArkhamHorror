@@ -1,163 +1,163 @@
 {
   "specialRules": [
     {
-      "title": "The Rail Line and Adjacency in Act 2",
-      "body": "<p class='basic'>Each Rail location has 1 or more rail icons printed on it. These rail icons represent the track the Mine Cart moves along.</p><ul><li>When a rail icon on one location faces a rail icon on an adjacent location, the rail icons are aligned.</li><li>Adjacent locations with aligned rail icons are connected to each other and form a rail line. Adjacent locations without aligned rail icons are not connected to each other.</li></ul>"
+      "title": "铁路线与第二幕相邻关系",
+      "body": "<p class='basic'>每个铁轨地点上印有1个或多个铁轨图标。这些铁轨图标代表矿车行驶的轨道。</p><ul><li>当一个地点上的铁轨图标与相邻地点上的铁轨图标相对时，这些铁轨图标即为对齐。</li><li>有对齐铁轨图标的相邻地点彼此相连，构成一条铁路线。没有对齐铁轨图标的相邻地点则彼此不连通。</li></ul>"
     },
     {
-      "title": "Sliding and Swapping Locations",
-      "body": "<p class='basic'>Sliding and swapping locations allow the investigators to create a path to the Rail Exit by aligning the rail line.</p><p class='basic'>To slide a location, choose a location with an empty space adjacent to it. Move that location (and all cards at that location) into that empty space.</p><p class='basic'>To swap 2 locations, simultaneously move each of those locations (and all cards at them) to the space the other one was occupying.</p><ul><li>Locations with story assets cannot be slid or swapped.</li></ul>"
+      "title": "滑动和交换地点",
+      "body": "<p class='basic'>滑动和交换地点允许调查员通过对齐铁路线来创建通往铁轨出口的路线。</p><p class='basic'>要滑动一个地点，选择一个旁边有空位的地点。将该地点（以及该地点上的所有卡牌）移入该空位。</p><p class='basic'>要交换2个地点，同时将这两个地点（以及它们上面的所有卡牌）移动到对方之前占据的格子。</p><ul><li>带有故事支援的地点不能被滑动或交换。</li></ul>"
     },
     {
-      "title": "The Mine Cart",
-      "body": "<p class='basic'>Each investigator’s mini-card is placed overlapping the Mine Cart.</p><ul><li>An investigator in the Mine Cart is also at its location. Investigators cannot move independently of the Mine Cart. When the Mine Cart moves, each investigator moves with it.</li><li>The Mine Cart story asset has a rail icon on its right side that indicates the direction it is facing. The Mine Cart’s rail icon must always face the same direction as one of its location’s rail icons.</li><li>When moving the Mine Cart, it can only move along a rail line to a connecting location.</li><li>When the Mine Cart enters a location, the investigators may turn it 90 degrees in either direction to face the same direction as a rail icon on that location.</li><li>The Mine Cart can only move in the direction its rail icon is facing. If the location it moves into does not form a complete rail line (they are not aligned), the Mine Cart moves off the rail line.</li></ul>"
+      "title": "矿车",
+      "body": "<p class='basic'>每个调查员的小卡放置在矿车之上。</p><ul><li>在矿车中的调查员也同时位于其所在地点。调查员不能独立于矿车移动。当矿车移动时，每个调查员随之移动。</li><li>矿车故事支援的右侧有一个铁轨图标，指示它面向的方向。矿车的铁轨图标必须始终与其所在地点的某个铁轨图标面向同一方向。</li><li>移动矿车时，它只能沿着铁路线移动到相连的地点。</li><li>当矿车进入一个地点时，调查员可以将其向左或向右旋转90度，以面向该地点上某个铁轨图标的方向。</li><li>矿车只能向其铁轨图标面向的方向移动。如果它移入的地点未能形成完整的铁路线（它们没有对齐），矿车会脱轨。</li></ul>"
     }
   ],
   "act1": {
     "tokens": {
       "easyStandard": {
-        "skull": "-X. X is your location's column number.",
-        "cultist": "-1. 放置 1 resource on this card, as a scrap.",
-        "tablet": "-2. If you fail, remove 1 scrap from this card.",
-        "elderThing": "-3. If you fail, take 1 damage."
+        "skull": "-X。X是你所在地点的列号。",
+        "cultist": "-1。在本卡上放置1个资源，作为废料。",
+        "tablet": "-2。如果你失败，从本卡上移除1个废料。",
+        "elderThing": "-3。如果你失败，受到1点伤害。"
       },
       "hardExpert": {
-        "skull": "-X. X is twice your location's column number.",
-        "cultist": "-3. If you succeed, place 1 resource on this card, as a scrap.",
-        "tablet": "-4. 移除 1 scrap from this card.",
-        "elderThing": "-5. Take 1 damage."
+        "skull": "-X。X是你所在地点列号的两倍。",
+        "cultist": "-3。如果你成功，在本卡上放置1个资源，作为废料。",
+        "tablet": "-4。从本卡上移除1个废料。",
+        "elderThing": "-5。受到1点伤害。"
       }
     }
   },
   "act2": {
     "tokens": {
       "easyStandard": {
-        "skull": "-X. X is your location's column number.",
-        "cultist": "-2. 放置 1 resource on this card, as a switch.",
-        "tablet": "-3. If you fail, move the Mine Cart once.",
-        "elderThing": "-4. If you fail, remove 1 switch from this card."
+        "skull": "-X。X是你所在地点的列号。",
+        "cultist": "-2。在本卡上放置1个资源，作为开关。",
+        "tablet": "-3。如果你失败，移动矿车一次。",
+        "elderThing": "-4。如果你失败，从本卡上移除1个开关。"
       },
       "hardExpert": {
-        "skull": "-X. X is twice your location's column number.",
-        "cultist": "-3. If you succeed, place 1 resource on this card, as a switch.",
-        "tablet": "-4. 移动 the Mine Cart once.",
-        "elderThing": "-5. 移除 1 switch from this card."
+        "skull": "-X。X是你所在地点列号的两倍。",
+        "cultist": "-3。如果你成功，在本卡上放置1个资源，作为开关。",
+        "tablet": "-4。移动矿车一次。",
+        "elderThing": "-5。从本卡上移除1个开关。"
       }
     }
   },
   "label": {
     "mineCart": {
-      "facing": "Choose which direction the Mine Cart is facing",
-      "faceNorth": "Face North",
-      "faceSouth": "Face South",
-      "faceEast": "Face East",
-      "faceWest": "Face West",
-      "cancelMove": "Cancel the move",
-      "moveAgain": "移动 an additional time"
+      "facing": "选择矿车面向哪个方向",
+      "faceNorth": "面向北",
+      "faceSouth": "面向南",
+      "faceEast": "面向东",
+      "faceWest": "面向西",
+      "cancelMove": "取消移动",
+      "moveAgain": "额外移动一次"
     },
     "wildRide": {
-      "moveAgain": "移动 it 2 additional times",
-      "damage": "Deal 1 direct damage and 1 direct horror to each investigator, _Ally_ asset, and _Resident_ card they control"
+      "moveAgain": "额外移动2次",
+      "damage": "对每个调查员、其控制的 _Ally_ 支援和 _Resident_ 卡牌造成1点直接伤害和1点直接恐惧"
     }
   },
   "tooltips": {
     "theUndergroundMaze": {
-      "slide": "{'{'}action{'}'} Spend 1 {'{'}perPlayer{'}'} resources: Slide a revealed location into an empty adjacent space. (Group limit once per round.)",
-      "prismaticShard": "{'{'}action{'}'} If the Prismatic Shard story asset is at your location: Take control of it."
+      "slide": "{'{'}action{'}'} 花费 {'{'}perPlayer{'}'} 个资源：将一个已揭示的地点滑入相邻的空格。（每轮团队限制一次。）",
+      "prismaticShard": "{'{'}action{'}'} 如果棱镜碎片故事支援在你所在地点：获得其控制权。"
     }
   },
   "intro": {
-    "title": "冒险: Written in Rock",
-    "body": "<p>The path to North Point Mine runs through a narrow ravine in the heart of Pearl Ridge. With little to go on, you asked around the Vale for more information about the mine, but all you could gather were several conflicting accounts. People have gone missing in the mines recently, although the mining operation is purportedly shut down. The lichens and moss are supposedly nutritious, but some are lethal? Nobody explained why the mine shut down in the first place, either.</p><p>The path ends at the mouth of a yawning cave. Following an old rail track in, you find heaps of abandoned equipment overgrown with bright yellow fungi. The fungus looks far from edible, and emits a putrescent stench. Eventually, the tunnel opens into a massive cavern filled with luminescent mushrooms and towering crystal formations. The ground shifts with a slight tremor, followed by an echoing cry from deeper in the mine. Steeling yourself, you trek deeper into the cave. At the very least, Dr. Marquez will want samples of the strange overgrowth on the rusted equipment.</p><p class='basic right'>Proceed to _Setup_.</p>"
+    "title": "冒险：岩石书写",
+    "body": "<p>通往北角矿场的小路穿过珀尔岭中心一条狭窄的峡谷。由于线索稀少，你在谷中四处打听矿场的情况，但得到的却是几个相互矛盾的说法。最近有人在矿场中失踪，尽管采矿作业据称已经停止。苔藓和地衣据说有营养，但有些却致命？也没有人说清楚矿场最初为何关闭。</p><p>小路尽头是一个巨大的洞穴入口。沿着一条旧铁轨进入，你发现废弃的设备上长满了亮黄色的真菌。这些真菌看起来远非可食用，散发着腐臭的气味。最终，隧道通向一个巨大的洞穴，里面布满发光的蘑菇和高耸的水晶结构。地面随着轻微的震颤而晃动，接着矿井更深处传来一声回响的哭喊。你鼓起勇气，向洞穴更深处进发。至少，Dr. Marquez 会想要采集生长在锈蚀设备上的奇异覆生物样本。</p><p class='basic right'>继续前往 <i>设置</i>。</p>"
   },
   "setup": {
-    "gatherSets": "Gather all cards from the following encounter sets: *Written in Rock*, *Horrors in the Rock*, *Refractions*, *Chilling Cold*, and *Ghouls*. These sets are indicated by the following icons:<section class='encounter-sets'><img src='{setImgPath}/written-in-rock.png' /><img src='{setImgPath}/horrors-in-the-rock.png' /><img src='{setImgPath}/refractions.png' /><img src='{setImgPath}/chilling-cold.png' /><img src='{setImgPath}/ghouls.png' /></section>",
-    "currentDaySet": "In addition, check the Campaign Log for the current day and gather its corresponding encounter set for *The First Day*, *The Second Day*, or *The Final Day*. These sets are indicated by the following icons:<section class='encounter-sets'><img src='{setImgPath}/the-first-day.png' /><img src='{setImgPath}/the-second-day.png' /><img src='{setImgPath}/the-final-day.png' /></section>",
-    "currentDayMarker": "Check your 战役日志 for the current day and time. Put the Time Marker card into play on its corresponding (_Day {'{'}day{'}'}_) or (_Night {'{'}night{'}'}_) side.",
-    "caves": "Gather the 6 _Cave_ locations and randomly remove 2 of them from the game. 放置 the rest as shown in the 地点 Placement diagram on page 11 (see _Location Adjacency_ on page 3).",
-    "otherLocations": "Gather each location from the *Written in Rock* encounter set. Put the Control Station location into play as shown. Set the remaining 15 _Rail_ locations aside, out of play.",
-    "scrap": "放置 1 resource on each location, as a scrap. (*Hint: The scraps collected during Act 1 will help investigators during Act 2*).",
-    "startAt": "Investigators begin play at the leftmost location.",
-    "residents": "If it is (_Day {'{'}day{'}'}_), gather each story asset from the *Residents* encounter set. This set indicated by the following icon:<section class='encounter-sets'><img src='{setImgPath}/residents.png' /></section>",
-    "riverHawthorne": "If it is _Day 1_, place River Hawthorne at the location in column 3.",
-    "simeonAtwood": "If it is _Day 1_ or _Day 2_, set Simeon Atwood aside, out of play.",
-    "leahAtwood": "If it is _Day 3_, set Leah Atwood aside, out of play.",
-    "remainingResidents": "移除 the rest of the *Residents* encounter set from the game.",
-    "subterraneanBeast": "If it is (_Day {'{'}day{'}'}_), remove the Subterranean Beast enemy from the game.",
-    "scenarioReference": "Put the scenario reference card into play on its Act 1 side.",
-    "setOutOfPlay": "Set both copies of the Crystal Parasite enemy and each other card from the *Written in Rock* encounter set aside, out of play."
+    "gatherSets": "收集以下遭遇组的所有卡牌： <i>岩石书写</i> 、 <i>岩石中的恐怖</i> 、 <i>折射</i> 、 <i>刺骨严寒</i> 和 <i>食尸鬼</i> 。这些组由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/written-in-rock.png' /><img src='{setImgPath}/horrors-in-the-rock.png' /><img src='{setImgPath}/refractions.png' /><img src='{setImgPath}/chilling-cold.png' /><img src='{setImgPath}/ghouls.png' /></section>",
+    "currentDaySet": "此外，检查战役日志中的当前天数，并收集其对应的遭遇组： <i>第一天</i> 、 <i>第二天</i> 或 <i>最后一天</i> 。这些组由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/the-first-day.png' /><img src='{setImgPath}/the-second-day.png' /><img src='{setImgPath}/the-final-day.png' /></section>",
+    "currentDayMarker": "检查你的战役日志，确认当前天数和时间。将时间标记卡以对应的（ <i>白天 {'{'}day{'}'}</i> ）或（ <i>夜晚 {'{'}night{'}'}</i> ）面放入游戏中。",
+    "caves": "收集6个 <i>洞穴</i> 地点，随机将其中2个从游戏中移除。将剩余地点按照第11页的地点放置图所示放置（参见第3页的 <i>地点相邻</i> ）。",
+    "otherLocations": "收集 <i>岩石书写</i> 遭遇组中的每个地点。将控制站地点按图示放入游戏中。将剩余的15个 <i>铁轨</i> 地点置于一旁，移出游戏。",
+    "scrap": "在每个地点上放置1个资源，作为废料。（提示：第一幕期间收集的废料将在第二幕帮助调查员）。",
+    "startAt": "调查员从最左侧的地点开始游戏。",
+    "residents": "如果是（ <i>白天 {'{'}day{'}'}</i> ），收集 <i>居民</i> 遭遇组中的每个故事支援。该组由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/residents.png' /></section>",
+    "riverHawthorne": "如果是 <i>第1天</i> ，将 River Hawthorne 放在第3列的地点。",
+    "simeonAtwood": "如果是 <i>第1天</i> 或 <i>第2天</i> ，将 Simeon Atwood 置于一旁，移出游戏。",
+    "leahAtwood": "如果是 <i>第3天</i> ，将 Leah Atwood 置于一旁，移出游戏。",
+    "remainingResidents": "将其余的 <i>居民</i> 遭遇组从游戏中移除。",
+    "subterraneanBeast": "如果是（ <i>白天 {'{'}day{'}'}</i> ），将地下野兽敌人从游戏中移除。",
+    "scenarioReference": "将场景参考卡以其第一幕面放入游戏。",
+    "setOutOfPlay": "将水晶寄生物敌人的两个副本以及 <i>岩石书写</i> 遭遇组中的其余卡牌全部置于一旁，移出游戏。"
   },
   "codex": {
     "leahAtwood": {
-      "title": "{'{'}codex{'}'} 法典 2: Leah Atwood",
-      "body": "<h3>@:theFeastOfHemlockVale.writtenInRock.codex.leahAtwood.title </h3><p>_If Leah Atwood is not under the control of an investigator:_</p><p>You find Leah staring down at a pool of milky, glowing liquid. She brushes tears from her eyes as you approach, and resists when you ask her to leave. “This is where I want to be,” she says. You describe the cave-in at the entrance, and the present danger. “None of it matters,” she says stonily, but eventually relents. As you lead her to the cart, you turn and see a round, humanoid shape outlined against the incandescent pool. It flits quickly behind a rock.</p><p class='basic right'>Choose an investigator to take control of Leah Atwood. An investigator may trigger this codex again.</p><hr><p>_Otherwise:_</p><p>Leah breaks her silence to grab the cart’s broken lever. “Not left! Right!” The cart wobbles on the tracks, then rights itself. You share a look of relief with the Vale cook as the cart careens forward.</p><p class='basic right'>Place 1 resources on the scenario reference card, as switches.</p>"
+      "title": "{'{'}codex{'}'} 法典 2：Leah Atwood",
+      "body": "<h3>@:theFeastOfHemlockVale.writtenInRock.codex.leahAtwood.title </h3><p><i>如果 Leah Atwood 未被调查员控制：</i></p><p>你发现 Leah 正凝视着一汪乳白色的发光液体。当你走近时，她擦去眼中的泪水，并在你要求她离开时抗拒。\"这就是我想待的地方，\"她说。你描述了入口处的塌方以及眼前的危险。\"这些都不重要，\"她冷冷地说，但最终还是让步了。当你领她走向矿车时，你转身看到一个圆润的人形轮廓映在那团发光的液体上。它迅速闪到一块岩石后面。</p><p class='basic right'>选择一名调查员获得 Leah Atwood 的控制权。调查员可以再次触发此法典。</p><hr><p><i>否则：</i></p><p>Leah 打破沉默，抓住了矿车断裂的操纵杆。\"不是向左！向右！\"矿车在轨道上摇晃了一下，然后恢复正常。当矿车疾驰向前时，你与谷中的厨师交换了一个如释重负的眼神。</p><p class='basic right'>在场景参考卡上放置1个资源，作为开关。</p>"
     },
     "simeonAtwood": {
-      "title": "{'{'}codex{'}'} 法典 3: Simeon Atwood",
-      "body": "<h3>@:theFeastOfHemlockVale.writtenInRock.codex.simeonAtwood.title </h3><p>_If Simeon Atwood is not under the control of an investigator:_</p><p>As the mine cart judders over a rickety bridge, you notice a small figure dangling from the edge of a precipice. Acting on instinct, you lean down the lip of the mine cart and catch the figure by the forearm as you hurtle past. As you pull him into the cart, you recognize him as Simeon, chief mischief-maker of the Vale. He brushes himself off, cheeks white as paper. “I was looking for my stash. All part of the p—” he wheezes, then gives up. “Thanks for saving me. I don’t know what I would’ve done without you.”</p><p class='basic right'>Choose an investigator to take control of Simeon Atwood. An investigator may trigger this codex again.</p><hr><p>_Otherwise:_</p><p>“No, no, don’t do it like that.” Simeon pulls the lever on the cart. “How are you still alive? I’m surprised you even found me.” He hits a switch at the side of the tunnel and grins rakishly. “That’s how it’s done.”</p><p class='basic right'>Place 2 resources on the scenario reference card, as switches.</p>"
+      "title": "{'{'}codex{'}'} 法典 3：Simeon Atwood",
+      "body": "<h3>@:theFeastOfHemlockVale.writtenInRock.codex.simeonAtwood.title </h3><p><i>如果 Simeon Atwood 未被调查员控制：</i></p><p>当矿车在一座摇摇欲坠的桥上颠簸时，你注意到一个小身影正悬挂在悬崖边缘。出于本能，你探出矿车的边缘，在飞驰而过时抓住了那人的前臂。当你将他拉进矿车时，你认出他是 Simeon，谷中的头号捣蛋鬼。他拍了拍身上的灰尘，脸颊白得像纸。\"我在找我的藏货。都是计划的一部分——\"他气喘吁吁地说，然后放弃了。\"谢谢你救了我。我不知道没有你们我该怎么办。\"</p><p class='basic right'>选择一名调查员获得 Simeon Atwood 的控制权。调查员可以再次触发此法典。</p><hr><p><i>否则：</i></p><p>\"不，不，别那么做。\"Simeon 拉动了矿车的操纵杆。\"你们怎么还活着？我很惊讶你们竟然找到了我。\"他用一个开关敲了敲隧道一侧，咧嘴一笑。\"这才是正确的做法。\"</p><p class='basic right'>在场景参考卡上放置2个资源，作为开关。</p>"
     },
     "riverHawthorne": {
-      "title": "{'{'}codex{'}'} 法典 5: River Hawthorne",
-      "body": "<h3>@:theFeastOfHemlockVale.writtenInRock.codex.riverHawthorne.title </h3><p>“Fancy seeing you here,” River stands as you approach. They hold a woven basket filled to the brim with phosphorescent mushrooms and blood-red lichens. “I have quite the discerning palate, let me tell you. Eugénie Brazier herself said that I was the most demanding patron to grace her table. These are exquisite,” they inhale from their basket luxuriously, then gesture at the grim tunnel. “The things we do for love.” You offer to help them forage; after all, Dr. Marquez will want samples of the unusual growths.</p><p class='basic right'>Take control of River Hawthorne. If investigators end the scenario with both River Hawthorne and at least 2 {'{'}perPlayer{'}'} clues under their control, remember that “you helped River.”</p>"
+      "title": "{'{'}codex{'}'} 法典 5：River Hawthorne",
+      "body": "<h3>@:theFeastOfHemlockVale.writtenInRock.codex.riverHawthorne.title </h3><p>\"真没想到能在这里见到你，\"当你走近时，River 站了起来。他们提着一个装满发光蘑菇和血红地衣的编织篮子。\"我的味觉可是相当挑剔的。Eugénie Brazier 本人都说我是她餐桌上最挑剔的客人。这些美味极了，\"他们奢侈地从篮子中深吸一口气，然后朝阴暗的隧道做了个手势。\"为了爱情，我们什么都愿意做。\"你主动提出帮他们采集；毕竟，Dr. Marquez 会想要这些异常生长的样本。</p><p class='basic right'>获得 River Hawthorne 的控制权。如果调查员结束场景时同时控制 River Hawthorne 和至少 {'{'}perPlayer{'}'} 个线索，记住\"你帮助了 River\"。</p>"
     },
     "drRosaMarquez": {
-      "title": "{'{'}codex{'}'} 法典 Θ: Dr. Rosa Marquez",
-      "body": "<h3>@:theFeastOfHemlockVale.writtenInRock.codex.drRosaMarquez.title </h3><p>_If it is Act 1:_</p><p>“I wonder where Simeon is. Leah seemed so worried last night,” Dr. Marquez says distractedly as she holds up a sample of a white and blue crystal. “These formations aren’t natural. I’m no geologist, but the formation is…warped. Some of these lack basic symmetry.”</p><p class='basic right'>Place 1 resource on the scenario reference card, as a scrap. An investigator may trigger this codex again during a different act.</p><hr><p>_If it is Act 2:_</p><p>“I’m getting too old for this!” Dr. Marquez bellows as she holds onto her hat. Rotting beams whiz by overhead as the mine cart careens forward. The professor hits a nearby switch with her cane as you zoom through the darkness. Somewhere deeper in the mine, something moves.</p><p class='basic right'>Swap 2 adjacent locations.</p>"
+      "title": "{'{'}codex{'}'} 法典 Θ：Dr. Rosa Marquez",
+      "body": "<h3>@:theFeastOfHemlockVale.writtenInRock.codex.drRosaMarquez.title </h3><p><i>如果是第一幕：</i></p><p>\"我想知道 Simeon 在哪里。Leah 昨晚看起来很担心，\"Dr. Marquez 心不在焉地说，同时举起一块白蓝相间的水晶样本。\"这些结构不是天然的。我不是地质学家，但它们的形态……扭曲了。其中一些连基本的对称性都没有。\"</p><p class='basic right'>在场景参考卡上放置1个资源，作为废料。调查员可以在不同幕期间再次触发此法典。</p><hr><p><i>如果是第二幕：</i></p><p>\"我年纪大了，不适合干这个！\"Dr. Marquez 大喊着，一手按住帽子。当矿车在黑暗中疾驰时，腐烂的横梁从头顶呼啸而过。教授用她的手杖击中了一个附近的开关。矿井更深处，有什么东西在移动。</p><p class='basic right'>交换2个相邻地点。</p>"
     }
   },
   "resolutions": {
     "xp": {
       "bonus": {
-        "simeon": "Bonus 经验",
-        "leah": "Bonus 经验",
-        "river": "You helped river"
+        "simeon": "奖励经验",
+        "leah": "奖励经验",
+        "river": "你帮助了 River"
       }
     },
     "noResolution": {
-      "title": "No 结局",
-      "body": "<p>_If no resolution was reached (each investigator was defeated)_: The last thing you remember before you are knocked unconscious is the cart careening into a canyon of light. Your head pounds as you awaken surrounded by glowing blue fungus and extravegant crystal formations. There is a path up the rock, but it will take hours to trek back even to the beginning of the rail tunnels. You sigh, exhausted, and wade through the underground river.</p><p class='basic'>Check your Campaign Log.</p>",
-      "skipToResolution6": "If it is _Night 1_ or _Night 2_, cross out Simeon Atwood’s name and skip to _Resolution 6_.",
-      "skipToResolution3": "If it is _Day 1_ or _Day 2_, skip to _Resolution 3_.",
-      "skipToResolution4": "If it is _Day 3_, skip to _Resolution 4_."
+      "title": "无结局",
+      "body": "<p><i>如果未达成任何结局（每个调查员都被击败）</i>：在你失去意识之前，你记得的最后一件事是矿车冲入一道光的峡谷。当你醒来时，头痛欲裂，周围是发光的蓝色真菌和华丽的水晶结构。岩石上有一条路，但即使走回铁轨隧道的起点也要花上好几个小时。你疲惫地叹了口气，蹚过地下河。</p><p class='basic'>检查你的战役日志。</p>",
+      "skipToResolution6": "如果是 <i>夜晚1</i> 或 <i>夜晚2</i> ，划掉 Simeon Atwood 的名字并跳至 <i>结局6</i> 。",
+      "skipToResolution3": "如果是 <i>第1天</i> 或 <i>第2天</i> ，跳至 <i>结局3</i> 。",
+      "skipToResolution4": "如果是 <i>第3天</i> ，跳至 <i>结局4</i> 。"
     },
     "resolution1": {
       "title": "结局 1",
-      "body": "<p>_Resolution 1_: Simeon steps out of the mine cart looking dazed. “What a ride!” he shouts, troublingly unfazed. “No matter what, you are definitely going in the Miner’s Secret Order of Mischief ’s Hall of Fame! You’re in good company with George Washington Carver and my mom.” He nearly trips as the rail line slopes upward, toward the brilliant sky. You help him to his feet and lead him outside, into the clear fresh air.</p><ul><li>Update your Campaign Log.<ul><li>In Simeon Atwood’s Notes, record *Simeon survived*.</li><li>Increase Simeon Atwood’s Relationship Level by 2. Each investigator earns 2 bonus experience.</li></ul></li><li>Skip to _Resolution 6_.</li></ul>"
+      "body": "<p><i>结局 1</i>：Simeon 走出矿车，看起来有些茫然。\"多棒的旅程！\"他喊道，令人不安地毫不在意。\"不管怎样，你绝对能进入矿工秘密捣蛋名人堂！你和 George Washington Carver 还有我妈妈都是好伙伴。\"当铁轨向上倾斜，朝向明亮的天空时，他差点绊倒。你扶他站起来，带他走到外面，进入清新的空气中。</p><ul><li>更新你的战役日志。<ul><li>在 Simeon Atwood 的记录中，记录 <b>Simeon 幸存</b> 。</li><li>提升 Simeon Atwood 的关系等级2级。每个调查员获得2点奖励经验。</li></ul></li><li>跳至 <i>结局6</i> 。</li></ul>"
     },
     "resolution2": {
       "title": "结局 2",
-      "body": "<p>_Resolution 2_: Leah grips the side of the cart as you disembark. She bites her lip as she holds back tears, unseeing. As you lead her back up the tunnel, the sound of soft weeping echoes off the stone walls. As you emerge outside into the clean, fresh air, you work up the courage to ask Leah what she saw.</p><p>“He’s gone. Simeon’s gone,” she replies.</p><ul><li>Update your Campaign Log.<ul><li>In Leah Atwood’s Notes, record *Leah saw something in the mine*.</li><li>Increase Leah Atwood’s Relationship Level. Each investigator earns 2 bonus experience.</li></ul></li><li>Skip to _Resolution 6_.</li></ul>"
+      "body": "<p><i>结局 2</i>：当你下车时，Leah 紧抓着矿车的一侧。她咬着嘴唇，抑制住泪水，眼神空洞。当你领她回到隧道上方时，轻柔的哭泣声在石壁上回响。当你们走出外面，进入清新的空气中时，你鼓起勇气问 Leah 她看到了什么。</p><p>\"他走了。Simeon 走了，\"她回答道。</p><ul><li>更新你的战役日志。<ul><li>在 Leah Atwood 的记录中，记录 <b>Leah 在矿场看到了什么</b> 。</li><li>提升 Leah Atwood 的关系等级。每个调查员获得2点奖励经验。</li></ul></li><li>跳至 <i>结局6</i> 。</li></ul>"
     },
     "resolution3": {
       "title": "结局 3",
-      "body": "<p>_Resolution 3_: You could swear you hear Simeon Atwood’s voice calling through the empty tunnels as you disembark. Unable to shake the sound, you double back through the tunnels in hopes of finding the young man. You eventually come to a shining abyss filled with crystals. A dark humanoid shape sits hunched over the carcass of a small animal. It skitters into the dark when you call. You shout Simeon’s name until your voice is hoarse, then retrace your steps to the exit with an awful lump in your throat.</p><ul><li>Update your Campaign Log.<ul><li>In Simeon Atwood’s Notes, record *Simeon disappeared*.</li><li>Cross out Simeon Atwood’s name.</li></ul></li><li>Skip to _Resolution 6_.</li></ul>"
+      "body": "<p><i>结局 3</i>：当你下车时，你发誓听到 Simeon Atwood 的声音在空荡的隧道中回荡。无法摆脱这声音，你折返穿过隧道，希望能找到这个年轻人。你最终来到一个充满水晶的闪亮深渊。一个黑暗的人形蹲在一具小动物的尸体旁。当你呼唤时，它窜入黑暗。你嘶哑地喊着 Simeon 的名字，然后怀着喉咙中的可怕肿块，折返脚步走向出口。</p><ul><li>更新你的战役日志。<ul><li>在 Simeon Atwood 的记录中，记录 <b>Simeon 失踪了</b> 。</li><li>划掉 Simeon Atwood 的名字。</li></ul></li><li>跳至 <i>结局6</i> 。</li></ul>"
     },
     "resolution4": {
       "title": "结局 4",
-      "body": "<p>_Resolution 4_: You could swear you hear Leah Atwood’s voice calling through the empty tunnels as you disembark. Unable to shake the sound, you double back through the tunnels in hopes of finding the Vale cook. You eventually come to a shining abyss filled with crystals. A dark humanoid shape sits hunched over Leah’s body at the bottom. It skitters into the dark when you call. You take one last look at Leah’s lifeless body, then retrace your steps to the exit with an awful lump in your throat.</p><ul><li>Update your Campaign Log.<ul><li>In Leah Atwood’s Notes, record *Leah and Simeon were reunited*.</li><li>Cross out Leah Atwood’s name.</li></ul></li><li>Skip to _Resolution 6_.</li></ul>"
+      "body": "<p><i>结局 4</i>：当你下车时，你发誓听到 Leah Atwood 的声音在空荡的隧道中回荡。无法摆脱这声音，你折返穿过隧道，希望能找到谷中的厨师。你最终来到一个充满水晶的闪亮深渊。一个黑暗的人形蹲在最底部 Leah 的尸体旁。当你呼唤时，它窜入黑暗。你最后看了一眼 Leah 无生命的躯体，然后怀着喉咙中的可怕肿块，折返脚步走向出口。</p><ul><li>更新你的战役日志。<ul><li>在 Leah Atwood 的记录中，记录 <b>Leah 和 Simeon 团聚了</b> 。</li><li>划掉 Leah Atwood 的名字。</li></ul></li><li>跳至 <i>结局6</i> 。</li></ul>"
     },
     "resolution5": {
       "title": "结局 5",
-      "body": "<p>_Resolution 5_: You hear a familiar chittering staccato as you disembark, followed by a scent of rot. More howls and shouts echo through the twisted cavern, prompting you to run to the exit. Once you emerge into the clear night air, you turn back and wonder what other terrors are written in rock beneath the island.</p><ul><li>In your Campaign Log, record *the investigators survived the horrors in the rock*.</li><li>Proceed to _Resolution 6_.</li></ul>"
+      "body": "<p><i>结局 5</i>：当你下车时，你听到一阵熟悉的短促啁啾声，接着是一股腐烂的气味。更多嚎叫和喊声在扭曲的洞穴中回荡，促使你跑向出口。一旦你进入清新的夜空，你转身思索，在这岛屿下方的岩石中，还书写着怎样的恐怖。</p><ul><li>在你的战役日志中，记录 <b>调查员们在岩石中的恐怖中幸存</b> 。</li><li>继续前往 <i>结局6</i> 。</li></ul>"
     },
     "resolution6": {
       "title": "结局 6",
-      "body": "<p>_Resolution 6_: “Miskatonic Survey, June 1926. Members Marquez, Musgrave, et alii. We were lucky to escape from North Point Mine with our lives. Extreme instability and seismic tremors. Findings include asymmetrical crystal formations, rodents of unusual size, and an unusually aggressive insect population.”</p><ul><li>If the Prismatic Shard story asset was under the control of an investigator when the scenario ended, choose an investigator to add it to their deck. It does not count toward their deck size.</li><li>Update your Campaign Log.<ul><li>If “you helped River,” increase River Hawthorne’s Relationship Level. Each investigator earns 1 bonus experience.</li><li>If an investigator controls River Hawthorne and the above is not true: Decrease River Hawthorne’s Relationship Level.</li></ul></li><li>Each investigator earns experience equal to the Victory X value of each card in the victory display. _Each investigator may now spend the experience recorded under “Unspent Experience” in your Campaign Log._</li><li>In the “Areas Surveyed” section of your Campaign Log, check off *North Point Mine*.</li><li>Check your Campaign Log.<ul><li>If it is Day 1, turn to _Prelude: The First Evening_ (*page 31*).</li><li>If it is Night 1, turn to _Prelude: Dawn of the Second Day_ (*page 39*).</li><li>If it is Day 2, turn to _Prelude: The Second Evening_ (*page 43*).</li><li>If it is Night 2, turn to _Prelude: Dawn of the Final Day_ (*page 51*).</li><li>If it is Day 3, turn to _Prelude: The Final Evening_ (*page 55*).</li></ul></li></ul>"
+      "body": "<p><i>结局 6</i>：\"米斯卡托尼克调查，1926年6月。成员 Marquez、Musgrave 等。我们很幸运能从北角矿场活着逃出来。极端不稳定和地震震颤。发现包括不对称的水晶结构、异常体型的啮齿动物，以及异常具有攻击性的昆虫种群。\"</p><ul><li>如果棱镜碎片故事支援在场景结束时由调查员控制，选择一名调查员将其加入其牌组。它不计入牌组数量。</li><li>更新你的战役日志。<ul><li>如果\"你帮助了 River\"，提升 River Hawthorne 的关系等级。每个调查员获得1点奖励经验。</li><li>如果调查员控制 River Hawthorne 且上述不成立：降低 River Hawthorne 的关系等级。</li></ul></li><li>每个调查员获得等同于胜利区中每张卡牌 Victory X 值的经验。<i>每个调查员现在可以花费战役日志中\"未花费经验\"下记录的经验。</i></li><li>在战役日志的\"已调查区域\"部分，勾选 <b>北角矿场</b> 。</li><li>检查你的战役日志。<ul><li>如果是第1天，翻到 <i>序章：第一个夜晚</i> （ <b>第31页</b> ）。</li><li>如果是夜晚1，翻到 <i>序章：第二天的黎明</i> （ <b>第39页</b> ）。</li><li>如果是第2天，翻到 <i>序章：第二个夜晚</i> （ <b>第43页</b> ）。</li><li>如果是夜晚2，翻到 <i>序章：最后一天的黎明</i> （ <b>第51页</b> ）。</li><li>如果是第3天，翻到 <i>序章：最后一个夜晚</i> （ <b>第55页</b> ）。</li></ul></li></ul>"
     }
   },
-  "theCaveIn": "冒险 幕间: The Cave-In",
+  "theCaveIn": "冒险 幕间：洞穴崩塌",
   "theCaveIn1": "<p><b>洞穴崩塌 1</b>：当隆隆声平息时，你回头看向崩塌的隧道。没有回头路了。别无选择，你沿着旧铁轨进入黑暗。一段时间后，你来到附近轨道旁一个明亮的小屋，旁边是一辆旧矿车。</p><p class='basic'>检查你的战役日志。</p>",
-  "proceedToTheCaveIn2": "If it is (_Day {'{'}day{'}'}_), proceed to _The Cave-In 2_.",
-  "skipToTheCaveIn3": "Otherwise, skip to _The Cave-In 3_.",
+  "proceedToTheCaveIn2": "如果是（ <i>白天 {'{'}day{'}'}</i> ），继续前往 <i>洞穴崩塌 2</i> 。",
+  "skipToTheCaveIn3": "否则，跳至 <i>洞穴崩塌 3</i> 。",
   "theCaveIn2": "<p><b>洞穴崩塌 2</b>：这个小屋是一个被改造成俱乐部的前铁路控制站。手绘的地图和图表覆盖着墙壁和天花板；它们看起来是一个年轻人的笔迹。如果有人最近在这里，他们可能现在和你一样被困在矿井里。</p><p class='basic right'>跳到<b>洞穴崩塌 4</b>。</p>",
   "theCaveIn3": "<p><b>洞穴崩塌 3</b>：一声尖锐的颤音回荡在洞穴中，接着是一阵令人作呢的咔哒声。沿着一条连接隧道，一个嵌在蠕动触手中的冥黑巨口向你逼近。当怪物发出另一声尖锐的断音并向你冲来时，你的心几乎停止了跳动。</p><p class='basic right'>前往<b>洞穴崩塌 4</b>。</p>",
   "theCaveIn4": "<p><b>洞穴崩塌 4</b>：入口已经崩塌，离开矿井的唯一出路就是穿过它。你用尽全力推着矿车，然后跳进去，希望生锈的轨道能承受住。</p><ul><li>收集所有15张置于一旁的<b>铁轨</b>地点。<ul><li>将铁轨出口和7个描绘的铁轨隧道地点按照地点放置图所示放置。</li><li>将剩余的<b>铁轨</b>地点洗牌，然后在地点放置图上标有“？”的每个空格放置1张。</li></ul></li><li>在场景参考卡上放置1个资源，作为开关。</li><li>将置于一旁的矿车支援放在控制站，并选择它面向哪个方向（参见第11页的<b>滑动和交换地点</b>和<b>矿车</b>）。<ul><li>将每个调查员的小卡放在矿车里。</li><li>如果 Simeon Atwood 或 Leah Atwood 被置于一旁，将他们放在第2列最顶端的地点。</li><li>将置于一旁的棱镜碎片支援放在第4列最底端的地点。</li></ul></li><li>如果是（<b>夜晚 {night}</b>），将置于一旁的地下野兽敌人放在控制站，横置。</li><li>将剩余的置于一旁<b>岩石书写</b>遭遇卡和遭遇弃牌堆一起洗入遭遇牌库。</li><li>继续游戏。</li></ul>",
   "slidingAndSwappingLocations": {
-    "title": "Sliding and Swapping Locations",
-    "body": "<h3>Sliding and Swapping Locations</h3><p class='basic'>Sliding and swapping locations allow the investigators to create a path to the Rail Exit by aligning the rail line.</p><p class='basic'>To slide a location, choose a location with an empty space adjacent to it. Move that location (and all cards at that location) into that empty space.</p><p class='basic'>To swap 2 locations, simultaneously move each of those locations (and all cards at them) to the space the other one was occupying.</p><ul><li>_Locations with story assets cannot be slid or swapped._</li></ul>"
+    "title": "滑动和交换地点",
+    "body": "<h3>滑动和交换地点</h3><p class='basic'>滑动和交换地点允许调查员通过对齐铁路线来创建通往铁轨出口的路线。</p><p class='basic'>要滑动一个地点，选择一个旁边有空位的地点。将该地点（以及该地点上的所有卡牌）移入该空位。</p><p class='basic'>要交换2个地点，同时将这两个地点（以及它们上面的所有卡牌）移动到对方之前占据的格子。</p><ul><li><i>带有故事支援的地点不能被滑动或交换。</i></li></ul>"
   },
   "theMineCart": {
-    "title": "The Mine Cart",
-    "body": "<h3>The Mine Cart</h3><p class='basic'>Each investigator’s mini-card is placed overlapping the Mine Cart.</p><ul><li>An investigator in the Mine Cart is also at its location. Investigators cannot move independently of the Mine Cart. When the Mine Cart moves, each investigator moves with it.</li><li>The Mine Cart story asset has a rail icon on its right side that indicates the direction it is facing. The Mine Cart’s rail icon must always face the same direction as one of its location’s rail icons.</li><li>When moving the Mine Cart, it can only move along a rail line to a connecting location.</li><li>When the Mine Cart enters a location, the investigators may turn it 90 degrees in either direction to face the same direction as a rail icon on that location.</li><li>The Mine Cart can only move in the direction its rail icon is facing. If the location it moves into does not form a complete rail line (*they are not aligned*), the Mine Cart moves off the rail line.</li></ul>"
+    "title": "矿车",
+    "body": "<h3>矿车</h3><p class='basic'>每个调查员的小卡放置在矿车之上。</p><ul><li>在矿车中的调查员也同时位于其所在地点。调查员不能独立于矿车移动。当矿车移动时，每个调查员随之移动。</li><li>矿车故事支援的右侧有一个铁轨图标，指示它面向的方向。矿车的铁轨图标必须始终与其所在地点的某个铁轨图标面向同一方向。</li><li>移动矿车时，它只能沿着铁路线移动到相连的地点。</li><li>当矿车进入一个地点时，调查员可以将其向左或向右旋转90度，以面向该地点上某个铁轨图标的方向。</li><li>矿车只能向其铁轨图标面向的方向移动。如果它移入的地点未能形成完整的铁路线（<i>它们没有对齐</i>），矿车会脱轨。</li></ul>"
   }
 }

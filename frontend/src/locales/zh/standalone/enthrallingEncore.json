@@ -1,62 +1,62 @@
 {
   "intro": {
     "title": "Enthralling Encore",
-    "body": "<p>Everyone has their role to play in the performance of life. You're not sure how long it has been since <i>The King in Yellow</i> came to Arkham's Ward Theatre. Since then, you've put it out of your mind, dismissing it as an unexplained, and incredibly vivid, hallucination. But then you heard it. At first it came to you in your dreams, the haunting melody of the production's orchestral score, now presented by a single violin. It has led you to a corner of Arkham you had been avoiding: the Ward Theatre. The Theatre is dark and quiet, save for that melody only you can hear...</p>"
+    "body": "<p>每个人在生命的演出中都有自己的角色。自从《黄衣之王》来到阿卡姆的沃德剧院以来，你已经记不清过去了多久。从那以后，你把它抛诸脑后，认为那只是一次无法解释、却又极其逼真的幻觉。但后来你听到了它。起初它出现在你的梦中，那是演出的管弦乐谱中萦绕心头的旋律，如今却由一把小提琴独奏。它把你引向了一个你一直避之不及的阿卡姆角落：沃德剧院。剧院里一片黑暗与寂静，除了那首只有你能听到的旋律……</p>"
   },
   "setup": {
-    "gatherSets": "Gather all cards from the following encounter sets: *Enthralling Encore*, *Curtain Call*, *Decay and Filth*, *Delusions*, *Hauntings*, *Ghouls*, *Striking Fear*, and *Rats*. Each of these sets except for *Enthralling Encore* can be found in the Core Set and The Path to Carcosa Campaign Expansion. The original scenario reference card, acts, and agendas from the *Curtain Call* encounter set are removed from the game.<section class='encounter-sets'><img src='{setImgPath}/curtain-call.png' /><img src='{setImgPath}/decay-and-filth.png' /><img src='{setImgPath}/delusions.png' /><img src='{setImgPath}/hauntings.png' /><img src='{setImgPath}/ghouls.png' /><img src='{setImgPath}/striking-fear.png' /><img src='{setImgPath}/rats.png' /></section>",
-    "propsDeck": "Build the Props deck. This is done by searching your collection for 3 level 0 non-Ally assets from each class ({'{'}guardian{'}'}, {'{'}seeker{'}'}, {'{'}rogue{'}'}, {'{'}mystic{'}'}, and {'{'}survivor{'}'}), for a total of 15 cards (no duplicates, if possible). Shuffle these cards together to form the Props deck. Place this deck near the scenario reference card. (The suggested list from the rules insert is used: Physical Training, First Aid, Machete, Old Book of Lore, Hyperawareness, Medical Texts, Burglary, Pickpocketing, Hard Knocks, Holy Rosary, Scrying, Arcane Studies, Baseball Bat, Rabbit's Foot, and Dig Deep.)",
-    "removeCards": "Remove The Man in the Pallid Mask and Royal Emissary from the game.",
-    "setAside": "Set each copy of Lobby Doorway and each copy of Backstage Doorway aside, out of play.",
-    "placeLocations": "Put the Theatre, Lobby, Balcony, and Backstage locations into play.",
-    "startAt": "Each investigator begins play at Theatre.",
-    "sinisterSoloist": "Put the Sinister Soloist enemy into play at Backstage."
+    "gatherSets": "收集以下遭遇组的所有卡牌：*Enthralling Encore*、*Curtain Call*、*Decay and Filth*、*Delusions*、*Hauntings*、*Ghouls*、*Striking Fear* 和 *Rats*。这些遭遇组中除了 *Enthralling Encore* 之外，其余的都可以在核心套装和《通往卡尔克萨之路》战役扩展中找到。从 *Curtain Call* 遭遇组中移除原始的剧本参考卡、行动和密谋。<section class='encounter-sets'><img src='{setImgPath}/curtain-call.png' /><img src='{setImgPath}/decay-and-filth.png' /><img src='{setImgPath}/delusions.png' /><img src='{setImgPath}/hauntings.png' /><img src='{setImgPath}/ghouls.png' /><img src='{setImgPath}/striking-fear.png' /><img src='{setImgPath}/rats.png' /></section>",
+    "propsDeck": "构建道具牌堆。具体方法是，从你的收藏中搜寻每个职业（{'{'}guardian{'}'}、{'{'}seeker{'}'}、{'{'}rogue{'}'}、{'{'}mystic{'}'} 和 {'{'}survivor{'}'}）各 3 张等级 0 的非盟友支援，共 15 张卡牌（尽可能不重复）。将这些卡牌洗混，组成道具牌堆。将此牌堆放置在剧本参考卡附近。（规则插页中建议的列表如下：Physical Training、First Aid、Machete、Old Book of Lore、Hyperawareness、Medical Texts、Burglary、Pickpocketing、Hard Knocks、Holy Rosary、Scrying、Arcane Studies、Baseball Bat、Rabbit's Foot 和 Dig Deep。）",
+    "removeCards": "将 The Man in the Pallid Mask 和 Royal Emissary 从游戏中移除。",
+    "setAside": "将每张 Lobby Doorway 和每张 Backstage Doorway 放在一旁，离场。",
+    "placeLocations": "将 Theatre、Lobby、Balcony 和 Backstage 地点放置入场。",
+    "startAt": "每位调查员从 Theatre 开始游戏。",
+    "sinisterSoloist": "将 Sinister Soloist 敌人放置入场，位于 Backstage。"
   },
   "tokens": {
     "easyStandard": {
-      "skull": "-X. X is the number of measures.",
-      "cultist": "-2. If you fail, you must either spend 1 clue or take 1 damage.",
-      "tablet": "-3 (-5 instead if there are 3 or more classes among cards you control).",
-      "elderThing": "-2. If Sinister Soloist is at your location, reveal another token."
+      "skull": "-X。X 为小节数。",
+      "cultist": "-2。如果你失败，你必须支付 1 个线索或受到 1 点伤害。",
+      "tablet": "-3（如果你控制的卡牌中有 3 个或更多职业，则为 -5）。",
+      "elderThing": "-2。如果 Sinister Soloist 在你所在的地点，再揭示一个标记。"
     },
     "hardExpert": {
-      "skull": "-X. X is 1 more than the number of measures.",
-      "cultist": "-3. If you fail, you must spend 1 clue and take 1 damage.",
-      "tablet": "-4 (-6 instead if there are 3 or more classes among cards you control).",
-      "elderThing": "-3. If Sinister Soloist is at your location, you automatically fail instead."
+      "skull": "-X。X 为小节数加 1。",
+      "cultist": "-3。如果你失败，你必须支付 1 个线索并受到 1 点伤害。",
+      "tablet": "-4（如果你控制的卡牌中有 3 个或更多职业，则为 -6）。",
+      "elderThing": "-3。如果 Sinister Soloist 在你所在的地点，你改为自动失败。"
     }
   },
   "label": {
     "cultist": {
-      "spendClue": "Spend 1 clue",
-      "takeDamage": "Take 1 damage"
+      "spendClue": "支付 1 个线索",
+      "takeDamage": "受到 1 点伤害"
     },
-    "chooseInvestigator": "Choose an investigator to draw 1 of the revealed Props cards",
-    "chooseProp": "Choose a Props card to draw. The remaining cards will be shuffled and placed on the bottom of the Props deck"
+    "chooseInvestigator": "选择一名调查员抽取 1 张已揭示的道具牌",
+    "chooseProp": "选择一张道具牌抽取。剩余的卡牌将被洗混并放置在道具牌堆底部"
   },
   "resolutions": {
     "noResolution": {
-      "title": "No Resolution",
-      "body": "<p>If no resolution was reached because each investigator was defeated: Skip to <b>Resolution 2</b>.</p>"
+      "title": "无结局",
+      "body": "<p>如果未达成任何结局是因为每位调查员都被击败：跳转至<b>结局 2</b>。</p>"
     },
     "resolution1": {
-      "title": "Resolution 1",
-      "body": "<div class='resolution'><p>_Resolution 1_: With the violinist defeated, you can only hope that the last specter of that unholy production is finally put to rest. Every day following the events at the Ward Theatre, your nerves are coiled tight, always expecting to hear the melody. The days pass, the melody never returns, and it would seem you are allowed to continue your life as if the events surrounding <i>The King in Yellow</i> had never truly happened. But they did, didn't they?</p><ul><li>Each investigator earns experience equal to the combined Victory X value of each card in the victory display.<ul><li>_Experience_: {xp}</li></ul></li><li>Each investigator may either upgrade their signature card to its advanced version, or downgrade the advanced version of their weakness to its original version (if able).<ul><li>Each investigator unable to upgrade their advanced signature card or downgrade their advanced weakness earns 2 bonus experience, instead.</li></ul></li></ul></div>"
+      "title": "结局 1",
+      "body": "<div class='resolution'><p><i>结局 1</i>：随着小提琴手被击败，你只能希望那个邪恶演出的最后幽灵终于被安息。沃德剧院事件之后的每一天，你的神经都紧绷着，时刻期盼听到那旋律。日子一天天过去，旋律再也没有响起，似乎你可以继续生活，仿佛围绕《黄衣之王》的一切从未真正发生过。但它们确实发生了，不是吗？</p><ul><li>每位调查员获得的经验等于胜利区中每张卡牌的 Victory X 值之和。<ul><li><i>经验</i>：{xp}</li></ul></li><li>每位调查员可以选择将其专属卡牌升级为其高级版本，或将其弱点的高级版本降级为其原始版本（如果可以）。<ul><li>无法升级其高级专属卡牌或降级其高级弱点的每位调查员，改为获得 2 点奖励经验。</li></ul></li></ul></div>"
     },
     "resolution2": {
-      "title": "Resolution 2",
-      "body": "<div class='resolution'><p>_Resolution 2_: Unable to withstand the soloist any longer, you drop to your knees, letting the overwhelming power of the melody wash over you like an unstoppable flood. The notes fill your ears, drowning out every other thought. Your vision fades, the reality of the Ward Theatre growing dark, warping and stretching at odd angles.</p><p>You squeeze your eyes shut, trying to focus on what you can feel, to keep yourself grounded. Your hands are pressed into coarse sand, and every few seconds you feel cold water lapping at your fingertips. After what feels like minutes you open your eyes again to see the tall spires of that ancient city, reaching up to a sky lit with black stars. The violin is now joined by an unseen orchestra, reaching a deafening crescendo. You try to rise from your knees, but your shaking legs give out, and you fall onto your back…</p><p>…and land on the dusty wooden boards of a stage. The sound of your collapse echoes off of the cavernous walls of the Ward Theatre. You stare up at the dark ceiling above as you lie on the proscenium. The soloist is gone. The monsters are gone. The Theatre is dark and seemingly abandoned, save for you.</p><p>You rise slowly, then turn and flee, not wanting to look for any signs of your experience. You are convinced that this place is cursed, that the production is cursed, and that this curse will haunt you for the rest of your days.</p><p>As you push through the front doors of the theatre and back out into the street, you hear the haunting melody in your head once more…</p><ul><li>Each investigator earns experience equal to the combined Victory X value of each card in the victory display.<ul><li>_Experience_: {xp}</li></ul></li><li>Each investigator must either upgrade their weakness to its advanced version, or downgrade the advanced version of their signature to its original version, if able.<ul><li>Each investigator unable to upgrade their advanced signature card or downgrade their advanced weakness suffers 1 mental trauma, instead.</li></ul></li></ul></div>"
+      "title": "结局 2",
+      "body": "<div class='resolution'><p><i>结局 2</i>：你再也无力承受独奏者，跪倒在地，让那压倒性的旋律力量如同不可阻挡的洪水般冲刷着你。音符充斥你的耳朵，淹没了所有其他思绪。你的视野渐渐模糊，沃德剧院的现实变得黑暗，扭曲并拉伸成奇怪的角度。</p><p>你紧闭双眼，试图专注于你能感觉到的东西，让自己保持清醒。你的双手按进粗糙的沙子中，每隔几秒就能感受到冰冷的潮水轻拍你的指尖。仿佛过了几分钟，你再次睁开眼睛，看到那座古老城市的高耸尖塔，伸向一片被黑色星辰照亮的夜空。小提琴现在加入了一支看不见的管弦乐队，达到震耳欲聋的高潮。你试图从跪姿中站起，但颤抖的双腿无力支撑，你仰面倒下……</p><p>……落在舞台布满灰尘的木地板上。你倒下的声音在沃德剧院空旷的墙壁间回荡。你躺在舞台前缘，凝视着上方黑暗的天花板。独奏者消失了。怪物消失了。剧院一片黑暗，似乎已被遗弃，只剩你一人。</p><p>你缓缓站起，然后转身逃跑，不想寻找任何你经历的痕迹。你确信这个地方被诅咒了，那场演出被诅咒了，而这个诅咒将伴随你的余生。</p><p>当你推开剧院的前门，回到街上时，你再次在脑海中听到了那萦绕心头的旋律……</p><ul><li>每位调查员获得的经验等于胜利区中每张卡牌的 Victory X 值之和。<ul><li><i>经验</i>：{xp}</li></ul></li><li>每位调查员必须将其弱点升级为其高级版本，或将其专属的高级版本降级为其原始版本，如果可以。<ul><li>无法升级其高级专属卡牌或降级其高级弱点的每位调查员，改为承受 1 点精神创伤。</li></ul></li></ul></div>"
     },
     "label": {
-      "swapSignature": "Upgrade or downgrade signature cards",
-      "upgradeSignature": "Upgrade your signature card to its advanced version",
-      "downgradeWeakness": "Downgrade your advanced weakness to its original version",
-      "upgradeWeakness": "Upgrade your weakness to its advanced version",
-      "downgradeSignature": "Downgrade your advanced signature card to its original version",
-      "doNotSwap": "Do not swap"
+      "swapSignature": "升级或降级专属卡牌",
+      "upgradeSignature": "将你的专属卡牌升级为其高级版本",
+      "downgradeWeakness": "将你的高级弱点降级为其原始版本",
+      "upgradeWeakness": "将你的弱点升级为其高级版本",
+      "downgradeSignature": "将你的高级专属卡牌降级为其原始版本",
+      "doNotSwap": "不交换"
     },
     "xp": {
-      "unableToSwap": "Unable to upgrade or downgrade signature cards"
+      "unableToSwap": "无法升级或降级专属卡牌"
     }
   }
 }

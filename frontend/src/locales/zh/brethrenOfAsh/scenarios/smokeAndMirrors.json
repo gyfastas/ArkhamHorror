@@ -1,60 +1,60 @@
 {
   "keywordsAndConcepts": {
-    "title": "New Keywords and Concepts",
+    "title": "新关键词与概念",
     "entries": [
       {
-        "title": "The 法典",
-        "body": "<p>Some cards have the codex symbol on them. During a scenario, some card effects and abilities may direct players to read a specific codex entry. While playing, keep the campaign guide on hand for easy reference. Certain locations, characters, and enemies have codex entries. To read a codex entry, pay all costs and/or resolve all effects associated with its triggering ability, then read the corresponding entry for the current scenario in the campaign guide and resolve its text.</p><ul><li>Each codex entry cannot be resolved more than once per scenario unless otherwise stated.</li><li>When resolving a codex entry, the player who triggered that entry resolves all effects (resolving a test, dealing damage, paying resources, etc). If it is unclear who triggered the codex entry, the lead investigator resolves the entry.</li><li>Codex entries that are triggered via a specific action type (such as Fight, Evade, Parley, etc.) are considered to be that action type throughout the resolution of that codex entry.</li><li>While resolving a codex entry, a player only reads the section for which they meet the requirements. If they do not meet the requirements to resolve the first section of a codex entry, skip to the following section.</li><li>If a card effect directs players to resolve a codex entry that does not exist for the scenario being played, that effect fails.</li><li>After resolving a codex entry and making any changes to the game and/or in the campaign log, resume play.</li></ul>"
+        "title": "法典",
+        "body": "<p>部分卡牌上带有法典符号。在场景进行期间，某些卡牌效果和能力可能会指示玩家阅读特定的法典条目。游戏时，请随身携带战役指南以便查阅。某些地点、角色和敌人拥有法典条目。要阅读法典条目，请支付其触发能力相关的全部费用和/或结算全部效果，然后阅读战役指南中当前场景对应的条目并结算其文本。</p><ul><li>每个法典条目每场景只能结算一次，除非另有说明。</li><li>结算法典条目时，触发该条目的玩家结算所有效果（结算检定、造成伤害、支付资源等）。如果不清楚是谁触发了法典条目，则由领队调查员结算该条目。</li><li>通过特定行动类型（如攻击、躲避、交涉等）触发的法典条目，在结算该法典条目期间被视为该行动类型。</li><li>结算法典条目时，玩家只阅读其符合要求的部分。如果不符合法典条目第一部分的要求，则跳至下一部分。</li><li>如果卡牌效果指示玩家结算当前场景不存在的法典条目，则该效果失败。</li><li>结算法典条目并对游戏和/或剧本日志进行任何更改后，继续游戏。</li></ul>"
       },
       {
         "title": "警觉",
-        "body": "<p>Alert is a keyword ability. Each time an investigator fails a skill test while attempting to evade a ready enemy with the alert keyword, after applying all results for that skill test, that enemy performs an attack against the evading investigator. An enemy does not exhaust after performing an alert attack.</p><ul><li>This attack occurs whether or not the enemy is engaged with the evading investigator.</li></ul>"
+        "body": "<p>警觉是一个关键词能力。每当调查员试图躲避一个带有警觉关键词的未横置敌人时，若技能检定失败，在应用该技能检定的所有结果后，该敌人对试图躲避的调查员执行一次攻击。敌人执行警觉攻击后不会横置。</p><ul><li>无论该敌人是否与试图躲避的调查员交战，此次攻击都会发生。</li></ul>"
       },
       {
         "title": "Aloof",
-        "body": "<p>Aloof is a keyword ability. An enemy with the aloof keyword does not automatically engage investigators at its location.</p><ul><li>When an aloof enemy spawns, it spawns unengaged.</li><li>An investigator may use an engage action or a card ability to engage an aloof enemy.</li><li>An investigator cannot attack or evade an aloof enemy while that enemy is not engaged with an investigator.</li></ul>"
+        "body": "<p>Aloof 是一个关键词能力。带有 Aloof 关键词的敌人不会自动与其所在地点的调查员交战。</p><ul><li>当 Aloof 敌人生成时，它以未交战状态生成。</li><li>调查员可以使用交战行动或卡牌能力来与 Aloof 敌人交战。</li><li>当 Aloof 敌人未与调查员交战时，调查员不能攻击或躲避它。</li></ul>"
       },
       {
         "title": "Elusive",
-        "body": "<p>Elusive is a keyword ability. Elusive enemies represent enemies who want to avoid the investigators for their own survival or to accomplish their own goals. If a ready enemy with the elusive keyword attacks or is attacked, after that attack resolves, that enemy immediately disengages from all investigators, moves to a connecting location (with no investigators if able), and exhausts.</p><ul><li>This effect occurs whether or not the enemy was engaged with the attacking investigator.</li></ul>"
+        "body": "<p>Elusive 是一个关键词能力。Elusive 敌人代表那些为了自身生存或达成自己目标而想要避开调查员的敌人。如果一个带有 Elusive 关键词的未横置敌人执行攻击或被攻击，在该攻击结算后，该敌人立即与所有调查员解除交战，移动到一个连接地点（尽可能选择没有调查员的地点），然后横置。</p><ul><li>无论该敌人是否与攻击的调查员交战，此效果都会发生。</li></ul>"
       }
     ]
   },
   "tokens": {
     "easyStandard": {
-      "skull": "-X. X is the total number of _Elite_ enemies in the victory display and under the act.",
-      "cultist": "-1. If this is a test targeting an _Elite_ enemy, reveal another token.",
-      "tablet": "-3. If you fail, place 1 of your clues on your location.",
-      "elderThing": "-1 for each clue you control."
+      "skull": "-X。X 为胜利区中以及行动下方的 _Elite_ 敌人总数之和。",
+      "cultist": "-1。如果这是针对 _Elite_ 敌人的检定，再揭示一个标记。",
+      "tablet": "-3。如果你失败，将 1 个你控制的线索放置到你的地点上。",
+      "elderThing": "你每控制 1 个线索，-1。"
     },
     "hardExpert": {
-      "skull": "-X. X is 2 more than the total number of _Elite_ enemies in the victory display and under the act.",
-      "cultist": "-3. If this is a test targeting an _Elite_ enemy, reveal another token.",
-      "tablet": " -4. If you fail, place 1 of your clues on your location.",
-      "elderThing": "-2 for each clue you control."
+      "skull": "-X。X 为胜利区中以及行动下方的 _Elite_ 敌人总数之和再加 2。",
+      "cultist": "-3。如果这是针对 _Elite_ 敌人的检定，再揭示一个标记。",
+      "tablet": " -4。如果你失败，将 1 个你控制的线索放置到你的地点上。",
+      "elderThing": "你每控制 1 个线索，-2。"
     }
   },
   "setup": {
-    "gatherSets": "Gather all cards from the following encounter sets:<section class='encounter-sets grid'><div><img src='{setImgPath}/smoke-and-mirrors.png' /><span>Smoke and Mirrors</span></div><div><img src='{setImgPath}/arcane-lock.png' /><span>Arkane Lock</span></div><div><img src='{setImgPath}/arkham.png' /><span>Arkham</span></div><div><img src='{setImgPath}/bad-weather.png' /><span>Bad Weather</span></div><div><img src='{setImgPath}/dead-ends.png' /><span>Dead Ends</span></div><div><img src='{setImgPath}/flying-terrors.png' /><span>Flying Terrors</span></div><div><img src='{setImgPath}/gangs-of-arkham.png' /><span>Gangs of Arkham</span></div><div><img src='{setImgPath}/people-of-arkham.png' /><span>People of Arkham</span></div><div><img src='{setImgPath}/whippoorwills2026.png' /><span>Whippoorwills</span></div></section>",
-    "placeLocations": "Choose one of the two Downtown locations and one of the two Uptown locations at random and put them into play. Remove the other versions of Downtown and Uptown from the game. Put the Northside, Easttown, Merchant District, Waterfront District, Southside, and French Hill locations into play. Each investigator begins play at Miskatonic University.",
-    "setOutOfPlay": "Gather each card in the <b>People of Arkham</b> encounter set. Choose one of them at random and set it aside, out of play, without looking at it. Shuffle each remaining card from that set along with the Servant of Flame enemy and deal 1 card facedown beneath Northside, Downtown, Southside, French Hill, Uptown, and Waterfront District.",
-    "checkCampaignLog": "Check your campaign log.",
-    "miskatonicUniversityBurned": "*If Miskatonic University burned*, put Miskatonic University (*In Flames*) into play and remove the other copy of Miskatonic University from the game.",
-    "savedMiskatonicUniversity": "*If the investigators saved Miskatonic University*, put Miskatonic University (*Quiet Campus*) into play and remove the other copy of Miskatonic University from the game. 放置 1 doom on the agenda.",
-    "startAt": "Each investigator begins play at Miskatonic University.",
-    "placeDoom": "放置 1 doom on the agenda for each investigator in the game.",
-    "bearerOfDrHenryArmitage": "If an investigator is the bearer of the Dr. Henry Armitage story asset, search their deck for him and put him into play under his bearer's control. He does not take up an ally slot during this scenario.",
-    "setAsideMarkOfElokoss": "Set each copy of the Mark of Elokoss weakness aside, out of play.",
-    "shuffleRemainder": "洗牌 the remaining encounter cards to create the encounter deck.",
-    "readyToBegin": "You are now ready to begin."
+    "gatherSets": "收集以下遭遇组的所有卡牌：<section class='encounter-sets grid'><div><img src='{setImgPath}/smoke-and-mirrors.png' /><span>Smoke and Mirrors</span></div><div><img src='{setImgPath}/arcane-lock.png' /><span>Arkane Lock</span></div><div><img src='{setImgPath}/arkham.png' /><span>Arkham</span></div><div><img src='{setImgPath}/bad-weather.png' /><span>Bad Weather</span></div><div><img src='{setImgPath}/dead-ends.png' /><span>Dead Ends</span></div><div><img src='{setImgPath}/flying-terrors.png' /><span>Flying Terrors</span></div><div><img src='{setImgPath}/gangs-of-arkham.png' /><span>Gangs of Arkham</span></div><div><img src='{setImgPath}/people-of-arkham.png' /><span>People of Arkham</span></div><div><img src='{setImgPath}/whippoorwills2026.png' /><span>Whippoorwills</span></div></section>",
+    "placeLocations": "随机选择两个 Downtown 地点中的一个和两个 Uptown 地点中的一个，将其放置入场。将 Downtown 和 Uptown 的另一个版本移出游戏。将 Northside、Easttown、Merchant District、Waterfront District、Southside 和 French Hill 地点放置入场。每位调查员从 Miskatonic University 开始游戏。",
+    "setOutOfPlay": "收集<b>People of Arkham</b>遭遇组中的所有卡牌。随机选择其中一张，将其放在一旁，离场，不要查看。将该遭遇组剩余的每张卡牌与 Servant of Flame 敌人一起洗牌，然后面朝下在 Northside、Downtown、Southside、French Hill、Uptown 和 Waterfront District 各发 1 张。",
+    "checkCampaignLog": "查看你的剧本日志。",
+    "miskatonicUniversityBurned": "*如果 Miskatonic University 被焚毁*，将 Miskatonic University (*In Flames*) 放置入场，并将另一张 Miskatonic University 移出游戏。",
+    "savedMiskatonicUniversity": "*如果调查员拯救了 Miskatonic University*，将 Miskatonic University (*Quiet Campus*) 放置入场，并将另一张 Miskatonic University 移出游戏。在密谋上放置 1 个毁灭标记。",
+    "startAt": "每位调查员从 Miskatonic University 开始游戏。",
+    "placeDoom": "每位游戏中的调查员在密谋上放置 1 个毁灭标记。",
+    "bearerOfDrHenryArmitage": "如果某位调查员是 Dr. Henry Armitage 故事支援的持有者，则搜寻其牌堆，将他放置入场，置于其持有者的控制下。在本场景中，他不占用盟友槽位。",
+    "setAsideMarkOfElokoss": "将每张 Mark of Elokoss 弱点放在一旁，离场。",
+    "shuffleRemainder": "将剩余的遭遇卡牌洗牌，组成遭遇牌堆。",
+    "readyToBegin": "你现在可以开始游戏了。"
   },
   "intro": {
-    "title": "冒险 II: Smoke and Mirrors",
-    "body": "<p>You follow Dr. Armitage back to his apartment. A veil of black smoke obscures the moon and stars as a warm breeze carries ash and embers through the familiar city streets.</p><p>“I’ve had my suspicions that something foul was afoot. Several students have disappeared in the last few weeks,” the head librarian tells you. “All of them began to exhibit strange behaviors after attending a supposedly exclusive ‘meeting’ off campus not long ago. They complained of horrible, incessant whispers and a strange bruise that suddenly appeared on their skin. And then, they vanished.”</p><p>Fearing the worst, you ask him about your friend. “They insisted we meet earlier today,” he replies. “They told me that an organization calling themselves the ‘Brethren of Ash’ have been inviting students and vulnerable citizens to these strange assemblies. Your friend listed a number of individuals who attended, although it is unclear whether they were prospective recruits or loyal adherents. Before they left, your friend spoke of another meeting tonight. A gathering of all the faithful. I don’t know why, but the thought of it fills me with an inutterable dread. And now your friend is gone,” he says dourly.</p><p>You resolve to interrogate the list of suspects and then meet at Velma’s Diner in Easttown before midnight. The head librarian suggests you use a light touch rather than a more heavy-handed approach, which could alert the cabal. However, you worry you will not have any other choice.</p><ul><li>Add 2 {'{'}cultist{'}'} tokens to the chaos bag for the remainder of the campaign. (*Record this in your campaign log.*)</li></ul><p class='right basic'>Proceed to _Setup_.</p>"
+    "title": "冒险 II：Smoke and Mirrors",
+    "body": "<p>你跟随 Armitage 博士回到他的公寓。黑色的烟幕遮蔽了月亮和星星，温暖的微风带着灰烬和余烬飘过熟悉的街道。</p><p>“我怀疑有什么肮脏的勾当正在进行。过去几周有几名学生失踪了，”这位图书馆馆长告诉你。“他们所有人都是在参加了一个据说校外的'聚会'后不久开始表现出奇怪的行为。他们抱怨说听到了可怕的、持续不断的低语声，皮肤上突然出现了一个奇怪的瘀伤。然后，他们就消失了。”</p><p>你担心最坏的情况，于是向他询问你的朋友。“他们坚持要我今天早些时候见面，”他回答说。“他们告诉我，一个自称'Brethren of Ash'的组织一直在邀请学生和弱势市民参加这些奇怪的集会。你的朋友列出了一份参加者的名单，尽管不清楚他们是潜在的新成员还是忠诚的信徒。在他们离开之前，你的朋友提到了今晚的另一个会议。所有信徒的集会。我不知道为什么，但一想到这个就让我感到难以言喻的恐惧。现在你的朋友也不见了，”他闷闷不乐地说。</p><p>你决心审讯嫌疑人名单，然后在午夜前在 Easttown 的 Velma's Diner 会合。图书馆馆长建议你用温和的方式而非强硬的手段，以免打草惊蛇。然而，你担心你别无选择。</p><ul><li>在混乱袋中额外加入 2 个 {'{'}cultist{'}'} 标记，用于战役剩余部分。（*在剧本日志中记录此事。*）</li></ul><p class='right basic'>前往 _Setup_。</p>"
   },
   "tooltips": {
     "arkhamAlive": {
-      "resign": "_Resign_. You return to compare notes with Dr. Armitage on your friend's whereabouts."
+      "resign": "_Resign_。你回去与 Armitage 博士核对关于你朋友下落的情报。"
     },
     "emergentEvils": {
       "resign": "@:brethrenOfAsh.smokeAndMirrors.tooltips.arkhamAlive.resign"
@@ -62,75 +62,75 @@
   },
   "resolutions": {
     "noResolution": {
-      "title": "No 结局",
-      "body": "<p>_If no resolution was reached (each investigator resigned or was defeated)_: On the cab ride to Velma's Diner, you consider all that you've learned. Unfortunately, your search turned up plenty of leads but few solid results. You can only hope Dr. Armitage fared better.</p>",
-      "harbingerOfElokoss": "Reveal the enemy from the _People of Arkham_ encounter set that was set aside at the beginning of the game. This is the true identity of the Servant of Flame enemy, a harbinger of Elokoss. In your campaign log, record *{name} is the harbinger of Elokoss*.",
-      "drawnCard": "Gather each _Elite_ enemy in play and/or beneath a location when the scenario ended and shuffle them together facedown along with the harbinger of Elokoss, then draw one of them at random. {name} was drawn. If the enemy drawn…",
-      "isHarbinger": "…is the harbinger of Elokoss, record *the investigators discovered the cult's whereabouts* in your campaign log.",
-      "otherwise": "…is any other enemy, record *the investigators failed in their search* in your campaign log.",
-      "servantOfFlame": "If the Servant of Flame enemy is in the victory display, record *the investigators killed the Servant of Flame* in your campaign log.",
-      "victory": "Each investigator earns experience equal to the _victory X_ value of each card in the victory display, along with 1 bonus experience for each enemy beneath the act when the scenario ended.",
-      "proceed": "If the Servant of Flame enemy was beneath the act when the scenario ended, skip to _Resolution 2_. Otherwise, proceed to _Scenario III: Queen of Ash_."
+      "title": "无结局",
+      "body": "<p>_如果未达成任何结局（每位调查员已撤退或被击败）_：在前往 Velma's Diner 的出租车上，你回顾了你所了解到的一切。不幸的是，你的搜索找到了很多线索，但结果寥寥无几。你只能希望 Armitage 博士的运气更好。</p>",
+      "harbingerOfElokoss": "揭示游戏开始时放在一旁的 _People of Arkham_ 遭遇组中的敌人。这就是 Servant of Flame 敌人的真实身份，Elokoss 的先驱。在你的剧本日志中记录 *{name} 是 Elokoss 的先驱*。",
+      "drawnCard": "当场景结束时，收集所有在场和/或在地点下方的 _Elite_ 敌人，将其与 Elokoss 的先驱一起面朝下洗牌，然后随机抽取一张。{name} 被抽到了。如果被抽到的敌人……",
+      "isHarbinger": "……是 Elokoss 的先驱，在剧本日志中记录 *调查员发现了邪教的藏身之处*。",
+      "otherwise": "……是任何其他敌人，在剧本日志中记录 *调查员的搜索失败了*。",
+      "servantOfFlame": "如果 Servant of Flame 敌人在胜利区中，在剧本日志中记录 *调查员杀死了 Servant of Flame*。",
+      "victory": "每位调查员获得等同于胜利区中每张卡牌 _victory X_ 值的经验，外加场景结束时行动下方每个敌人 1 点奖励经验。",
+      "proceed": "如果场景结束时 Servant of Flame 敌人在行动下方，跳至 _Resolution 2_。否则，前往 _Scenario III: Queen of Ash_。"
     },
     "resolution1": {
       "title": "结局 1",
-      "body": "<p>_Resolution 1_: You hail a cab bound for Easttown and reflect on all that you've learned. Despite their attempts to hide their true identity, you've sussed out the real culprit. You only hope the information you gathered is enough to save your missing friend.</p><ul><li>In your campaign log, record that *the investigators discovered the cult's whereabouts*.</li><li>Reveal the enemy from the _People of Arkham_ encounter set that was set aside at the beginning of the game. This is the harbinger of Elokoss. In your campaign log, record *{name} is the harbinger of Elokoss*.</li><li>Check which enemies are in the victory display and/or under the act when the scenario ended and update your campaign log.<ul><li>If the Servant of Flame enemy is in the victory display, record *the investigators killed the Servant of Flame*.</li><li>If there are 6 _Elite_ enemies under the act, record *the investigators scoured Arkham for answers*.</li><li>If there are 6 _Elite_ enemies in the victory display, record *the investigators stirred up trouble*.</li></ul></li><li>Each investigator earns experience equal to the _victory X_ value of each card in the victory display, along with 1 bonus experience for each enemy beneath the act when the scenario ended.</li><li>If the _Servant of Flame_ enemy was beneath the act when the scenario ended, proceed to _Resolution 2_. Otherwise, proceed to _Scenario III: Queen of Ash_.</li></ul>"
+      "body": "<p>_结局 1_：你拦下一辆前往 Easttown 的出租车，回顾你所了解到的一切。尽管他们试图隐藏真实身份，但你已经查出了真正的罪魁祸首。你只能希望你所收集的信息足以拯救你失踪的朋友。</p><ul><li>在你的剧本日志中记录 *调查员发现了邪教的藏身之处*。</li><li>揭示游戏开始时放在一旁的 _People of Arkham_ 遭遇组中的敌人。这就是 Elokoss 的先驱。在你的剧本日志中记录 *{name} 是 Elokoss 的先驱*。</li><li>检查场景结束时胜利区中以及/或在行动下方的敌人，并更新你的剧本日志。<ul><li>如果 Servant of Flame 敌人在胜利区中，记录 *调查员杀死了 Servant of Flame*。</li><li>如果行动下方有 6 个 _Elite_ 敌人，记录 *调查员翻遍了阿卡姆寻找答案*。</li><li>如果胜利区中有 6 个 _Elite_ 敌人，记录 *调查员惹了麻烦*。</li></ul></li><li>每位调查员获得等同于胜利区中每张卡牌 _victory X_ 值的经验，外加场景结束时行动下方每个敌人 1 点奖励经验。</li><li>如果场景结束时 _Servant of Flame_ 敌人在行动下方，前往 _Resolution 2_。否则，前往 _Scenario III: Queen of Ash_。</li></ul>"
     },
     "resolution2": {
       "title": "结局 2",
-      "body": "<p>_Resolution 2_: On your way to meet Dr. Armitage, you ask the cab to swing by the secure location where you kept your unconscious nemesis. The smell of smoke greets you as you enter, and the floors are black with soot. Despite your best efforts, the ghoulish figure escaped capture. The handcuffs you used to secure the servant were smashed—not melted or otherwise tampered with—suggesting that they had help in their escape.</p><ul><li>In your campaign log, record *the Servant of Flame escaped*.</li><li.Each investigator earns 1 bonus experience.</li><li>Proceed to _Scenario III: Queen of Ash_.</li></ul>"
+      "body": "<p>_结局 2_：在前往与 Armitage 博士会合的途中，你让出租车绕道去你关押昏迷宿敌的安全地点。一进门你就闻到了烟味，地板被煤烟染黑。尽管你尽了最大努力，那个食尸鬼般的身影还是逃脱了。你用来束缚仆从的手铐被砸坏了——不是被熔化或篡改的——这表明他们在逃脱时得到了帮助。</p><ul><li>在你的剧本日志中记录 *Servant of Flame 逃脱了*。</li><li>每位调查员获得 1 点奖励经验。</li><li>前往 _Scenario III: Queen of Ash_。</li></ul>"
     },
     "xp": {
-      "resolution2": "for capturing the Servant of Flame",
-      "bonus": "for each enemy beneath the act"
+      "resolution2": "因捕获 Servant of Flame",
+      "bonus": "因行动下方每个敌人"
     }
   },
   "label": {
-    "r2": "The Servant of Flame was beneath the act (→ 结局 2)",
-    "r3": "The Servant of Flame escaped (→ 结局 3)"
+    "r2": "Servant of Flame 在行动下方（→ 结局 2）",
+    "r3": "Servant of Flame 逃脱了（→ 结局 3）"
   },
   "xp": {
-    "resolution2": "for capturing the Servant of Flame",
-    "bonus": "for each enemy beneath the act"
+    "resolution2": "因捕获 Servant of Flame",
+    "bonus": "因行动下方每个敌人"
   },
   "codex": {
     "label": {
-      "addToVictory": "Add the Servant of Flame to the victory display. Each investigator draws 3 cards.",
-      "placeUnderAct": "放置 the Servant of Flame beneath the act. Each investigator gains 1 clue."
+      "addToVictory": "将 Servant of Flame 加入胜利区。每位调查员抽取 3 张卡牌。",
+      "placeUnderAct": "将 Servant of Flame 放置在行动下方。每位调查员获得 1 个线索。"
     },
     "davidRenfield": {
-      "title": "{'{'}codex{'}'} 法典 1: David Renfield",
-      "body": "<p>The haughty Mr. Renfield tries to brush you off politely, but when you mention the “Brethren of Ash,” he flees down a nearby street. Although you give chase, the eschatologist is surprisingly fleet-footed.</p><p class='basic right'>Move David Renfield to a connecting location (with no investigators, if able).</p><p class='basic right'>Place 1 resource (*from the token pool*) on David Renfield, as a lead. If there are 1 {'{'}perPlayer{'}'} leads on him, continue reading. Otherwise, any investigator may trigger this codex again.</p>",
-      "success": "@:brethrenOfAsh.smokeAndMirrors.codex.davidRenfield.body <hr><p>Eventually, you find Mr. Renfield hiding in a cluttered bookshop. After you explain yourself and your intentions further, he acquiesces to your questioning.</p><p>“I only attended the meeting out of an academic curiosity,” the eschatologist says. “While much of what they said was utter drivel, I did glean some insights. It seems the Brethren of Ash worship an ancient devil named ‘Elokoss’: a being of fire and destruction, said to be responsible for the great fire of Alexandria. Or so they claim. As if that were something to take pride in,” he scoffs. “When you mentioned the Brethren, I–I worried you were one of them. They are an army of thralls, all united under their queen!”</p><p class='basic right'>You have successfully interrogated this suspect.</p><p class='basic right'>Place David Renfield beneath the act.</p>"
+      "title": "{'}codex{'}'} 法典 1：David Renfield",
+      "body": "<p>傲慢的 Renfield 先生试图礼貌地打发你走，但当你提到“Brethren of Ash”时，他逃向了附近的街道。尽管你追了上去，这位末世论者却出奇地跑得快。</p><p class='basic right'>将 David Renfield 移动到一个连接地点（尽可能选择没有调查员的地点）。</p><p class='basic right'>在 David Renfield 上放置 1 个资源（*来自标记池*），作为线索。如果他有 1 {'{'}perPlayer{'}'} 个线索，继续阅读。否则，任何调查员都可以再次触发此法典。</p>",
+      "success": "@:brethrenOfAsh.smokeAndMirrors.codex.davidRenfield.body <hr><p>最终，你在一家杂乱的书店里找到了躲藏的 Renfield 先生。在你进一步解释了自己和意图后，他同意了你的询问。</p><p>“我只是出于学术好奇才参加了那个会议，”这位末世论者说。“虽然他们说的大部分都是废话，但我确实得到了一些见解。似乎 Brethren of Ash 崇拜一个名叫'Elokoss'的古老恶魔：一个火焰与毁灭之存在，据说是亚历山大图书馆大火的罪魁祸首。或者他们是这么说的。好像那是什么值得骄傲的事似的，”他嗤之以鼻。“当你提到 Brethren 时，我——我担心你是他们的一员。他们是一群奴隶的军队，都在他们的女王麾下团结一致！”</p><p class='basic right'>你已成功审讯了这名嫌疑人。</p><p class='basic right'>将 David Renfield 放置在行动下方。</p>"
     },
     "corneliaAkely": {
-      "title": "{'{'}codex{'}'} 法典 2: Cornelia Akely",
-      "body": "<p>You find Ms. Akely working the late shift at a run-down garage. She seems friendly enough as she offers you a cigarette, but the moment you mention the “Brethren of Ash,” her expression hardens, and she points you to the door.</p><p class='basic right'>Heal 1 horror.</p><p class='basic right'>Place 1 resource (*from the token pool*) on Cornelia Akely, as a lead. If there are 1 {'{'}perPlayer{'}'} leads on her, continue reading. Otherwise, any investigator may trigger this codex again.</p>",
-      "success": "@:brethrenOfAsh.smokeAndMirrors.codex.corneliaAkely.body <hr><p>Eventually, your words get through to the grumpy foreman. She apologizes and invites you to sit down. “I went because a couple of my friends at the NHI factory talked them up. Apparently those ‘Brethren of Ash’ are preaching something about a ‘glorious rebirth’ for all of their followers. I tuned out the rest of it. I don’t really go for that kind of flim flam anyway,” Cornelia says.</p><p>When you ask about her friends, she shakes her head. “All three of ‘em haven’t shown up to work for the past few weeks.”</p><p class='basic right'>You have successfully interrogated this suspect.</p><p class='basic right'>Place Cornelia Akely beneath the act.</p>"
+      "title": "{'}codex{'}'} 法典 2：Cornelia Akely",
+      "body": "<p>你在一家破旧的修车厂里找到了上夜班的 Akely 女士。她递给你一支香烟，看起来足够友好，但当你提到“Brethren of Ash”时，她的表情变得僵硬，并示意你出门。</p><p class='basic right'>治疗 1 点恐惧。</p><p class='basic right'>在 Cornelia Akely 上放置 1 个资源（*来自标记池*），作为线索。如果她有 1 {'{'}perPlayer{'}'} 个线索，继续阅读。否则，任何调查员都可以再次触发此法典。</p>",
+      "success": "@:brethrenOfAsh.smokeAndMirrors.codex.corneliaAkely.body <hr><p>最终，你的话语打动了这位脾气暴躁的工头。她道歉并邀请你坐下。“我去是因为我在 NHI 工厂的几个朋友把他们吹得天花乱坠。显然那些'Brethren of Ash'在宣扬什么所有信徒都会'光荣重生'。剩下的我都没听进去。反正我也不信那种鬼话，”Cornelia 说。</p><p>当你问起她的朋友时，她摇了摇头。“他们三个过去几周都没来上班。”</p><p class='basic right'>你已成功审讯了这名嫌疑人。</p><p class='basic right'>将 Cornelia Akely 放置在行动下方。</p>"
     },
     "naomiOBannion": {
-      "title": "{'{'}codex{'}'} 法典 3: Naomi O'Bannion",
-      "body": "<p>The O’Bannion’s kingpin is hardly interested in your questions, though she is more than willing to off anything that’s giving you trouble…for a price. You’ll need to grease a few more palms if you plan to get any information out of her.</p><p class='basic right'>You may choose a non-*Humanoid* enemy at any location. Automatically defeat the chosen enemy.</p><p class='basic right'>Place 1 resource (*from the token pool*) on Naomi O’Bannion, as a lead. If there are 1 {'{'}perPlayer{'}'} leads on her, continue reading. Otherwise, any investigator may trigger this codex again.</p>",
-      "success": "@:brethrenOfAsh.smokeAndMirrors.codex.naomiOBannion.body <hr><p>Naomi tosses her head back in a full-throated laugh when you mention the Brethren of Ash. “Those kooks? I don’t know them. But two of my guys found a pair of them sniffing around one of our gin joints. There was something real strange about ‘em, like they weren’t all there. And it wasn’t ‘cause of the giggle water, I’ll tell you,” she takes a long drag of her clove cigarette. You ask where they were found, and she blows a thick cloud of smoke in your face. “Like hell am I gonna tell you about my business. Now get lost.”</p><p class='basic right'>You have successfully interrogated this suspect.</p><p class='basic right'>Place Naomi O’Bannion beneath the act.</p>"
+      "title": "{'}codex{'}'} 法典 3：Naomi O'Bannion",
+      "body": "<p>O'Bannion 家族的老大对你的问题几乎不感兴趣，不过她非常乐意帮你除掉任何给你添麻烦的东西……只要价格合适。如果你想从她那里获得任何情报，还得再贿赂几双手。</p><p class='basic right'>你可以选择任意地点上的一个非 *Humanoid* 敌人。自动击败所选敌人。</p><p class='basic right'>在 Naomi O'Bannion 上放置 1 个资源（*来自标记池*），作为线索。如果她有 1 {'{'}perPlayer{'}'} 个线索，继续阅读。否则，任何调查员都可以再次触发此法典。</p>",
+      "success": "@:brethrenOfAsh.smokeAndMirrors.codex.naomiOBannion.body <hr><p>当你提到 Brethren of Ash 时，Naomi 仰头发出一阵放声大笑。“那些怪人？我不认识他们。但我的两个手下发现一对家伙在我们的一个酒吧里晃悠。他们有点奇怪，好像神志不清一样。而且不是因为喝高了，我跟你说，”她深深地吸了一口丁香香烟。你问他们在哪里被发现的，她对着你的脸喷出一团浓烟。“我凭什么告诉你我的生意。现在滚蛋。”</p><p class='basic right'>你已成功审讯了这名嫌疑人。</p><p class='basic right'>将 Naomi O'Bannion 放置在行动下方。</p>"
     },
     "sgtEarlMonroe": {
-      "title": "{'{'}codex{'}'} 法典 4: Sgt. Earl Monroe",
-      "body": "<p>At the mention of the “Brethren of Ash,” the police officer brandishes his nightstick and tells you that you’d best stick your nose somewhere else. You brace yourself for a fight.</p><p class='basic right'>Heal 1 damage.</p><p class='basic right'>Place 1 resource (*from the token pool*) on Sgt. Earl Monroe, as a lead. If there are 1 {'{'}perPlayer{'}'} leads on him, continue reading. Otherwise, any investigator may trigger this codex again.</p>",
-      "success": "@:brethrenOfAsh.smokeAndMirrors.codex.sgtEarlMonroe.body <hr><p>Eventually, Monroe relents. “Alright, alright,” the officer spits some blood as he nurses a bruised cheek.</p><p>“There were a few of them who came to me after we logged the third disappearance. They insisted the folks who disappeared did so willingly. When I said I still wasn’t convinced, they took me to one of their meetings out near the docks. There was something real screwy about the whole affair. Something wrong with their eyes, like they were hypnotized or something.” The officer looks away in regret. “They paid me to keep quiet. I’m not proud of it. Don’t tell anyone about this—I, I promise I’ll keep to the straight and narrow from now on.”</p><p class='basic right'>You have successfully interrogated this suspect.</p><p class='basic right'>Place Sgt. Earl Monroe beneath the act.</p>"
+      "title": "{'}codex{'}'} 法典 4：Sgt. Earl Monroe",
+      "body": "<p>一提到“Brethren of Ash”，这位警察就挥舞着警棍，告诉你最好别多管闲事。你准备迎接一场战斗。</p><p class='basic right'>治疗 1 点伤害。</p><p class='basic right'>在 Sgt. Earl Monroe 上放置 1 个资源（*来自标记池*），作为线索。如果他有 1 {'{'}perPlayer{'}'} 个线索，继续阅读。否则，任何调查员都可以再次触发此法典。</p>",
+      "success": "@:brethrenOfAsh.smokeAndMirrors.codex.sgtEarlMonroe.body <hr><p>最终，Monroe 让步了。“好吧，好吧，”警察一边吐着血，一边揉着瘀伤的脸颊。</p><p>“我们记录了第三起失踪案后，有几个人来找过我。他们坚称失踪者是自愿离开的。当我说我还是不信时，他们带我去参加了码头附近的一个会议。整个事情都很诡异。他们的眼睛有问题，好像被催眠了什么的。”警察懊悔地移开视线。“他们付钱让我保持沉默。我不以此为荣。别告诉任何人这件事——我，我保证从现在开始走正道。”</p><p class='basic right'>你已成功审讯了这名嫌疑人。</p><p class='basic right'>将 Sgt. Earl Monroe 放置在行动下方。</p>"
     },
     "abigailForeman": {
-      "title": "{'{'}codex{'}'} 法典 5: Abigail Foreman",
-      "body": "<p>The junior librarian waves your questions away as she pulls several more tomes off the shelf. The only way to pull her away from her work might be to help her find whatever she is looking for.</p><p class='basic right'>Draw 1 card.</p><p class='basic right'>Place 1 resource (*from the token pool*) on Abigail Foreman, as a lead. If there are 1 {'{'}perPlayer{'}'} leads on her, continue reading. Otherwise, any investigator may trigger this codex again.</p>",
-      "success": "@:brethrenOfAsh.smokeAndMirrors.codex.abigailForeman.body <hr><p>Abigail slumps back in a lavish armchair with a sigh. “Yes, I’ve been looking for any information on the ‘Brethren of Ash’ since my roommate went missing last week. Thankfully, I found this,” she opens up a thin volume with a delicate inlay of a birch tree with flowering eyes on the cover. Inside are many disturbing drawings of violent sacrifice, victims burned alive, and strange inhuman symbols arrayed in odd patterns.</p><p>“Rather macabre, don’t you think?” says Abigail. “It appears to be written in Akkadian. Unfortunately, it will take weeks to translate with the entire ancient languages department away on an expedition. Egypt, this time. I’m sorry I couldn’t be more help,” she says, pressing her hand to the book cover.</p><p class='basic right'>You have successfully interrogated this suspect.</p><p class='basic right'>Place Abigail Foreman beneath the act.</p>"
+      "title": "{'}codex{'}'} 法典 5：Abigail Foreman",
+      "body": "<p>这位初级图书馆员一边从书架上取下几本书，一边挥手打发你的问题。唯一能把她从工作中拉开的办法可能是帮她找到她正在找的东西。</p><p class='basic right'>抽取 1 张卡牌。</p><p class='basic right'>在 Abigail Foreman 上放置 1 个资源（*来自标记池*），作为线索。如果她有 1 {'{'}perPlayer{'}'} 个线索，继续阅读。否则，任何调查员都可以再次触发此法典。</p>",
+      "success": "@:brethrenOfAsh.smokeAndMirrors.codex.abigailForeman.body <hr><p>Abigail 在一把华丽的扶手椅里瘫坐下来，叹了口气。“是的，自从我的室友上周失踪后，我一直在寻找关于'Brethren of Ash'的任何信息。幸好，我找到了这个，”她打开了一本薄薄的书，封面上精心镶嵌着一棵长着眼睛状花朵的白桦树。里面是许多令人不安的图画：暴力祭祀、活活烧死的受害者，以及以奇怪图案排列的奇异非人符号。</p><p>“相当阴森，你不觉得吗？”Abigail 说。“似乎是用阿卡德语写的。不幸的是，整个古代语言系都去埃及探险了，需要几周才能翻译出来。很抱歉我帮不上更多忙，”她说着，把手按在书封上。</p><p class='basic right'>你已成功审讯了这名嫌疑人。</p><p class='basic right'>将 Abigail Foreman 放置在行动下方。</p>"
     },
     "margaretLiu": {
-      "title": "{'{'}codex{'}'} 法典 6: Margaret Liu",
-      "body": "<p>Margaret Liu, one of the most well-known lounge singers in town, is fully engrossed in her performance. You may have to get creative to catch her attention.</p><p class='basic right'>Look at the top card of the encounter deck. You may discard it.</p><p class='basic right'>Place 1 resource (*from the token pool*) on Margaret Liu, as a lead. If there are 1 {'{'}perPlayer{'}'} leads on her, continue reading. Otherwise, any investigator may trigger this codex again.</p>",
-      "success": "@:brethrenOfAsh.smokeAndMirrors.codex.margaretLiu.body <hr><p>Your attempts to get Ms. Liu’s attention are more than effective, and soon you find yourself backstage with her undivided attention. “I must say I was very impressed at your little, erm, performance,” she says. “But why are you really here?” The lounge singer’s carefree smile vanishes at the mention of the “Brethren of Ash.”</p><p>“I don’t know who they are and I don’t care to,” she says. “I was headed home a week ago when I was accosted by two men in—and I must emphasize this—the ugliest robes you’ll ever see. They had the strangest symbol on the hood,” she says, then scribbles a crude sigil on a napkin. It resembles a hand with an inset eye. You ask her what happened next, and she nods to the bruiser at the door.</p><p>“Antonio scared them off. I haven’t seen them since.”</p><p class='basic right'>You have successfully interrogated this suspect.</p><p class='basic right'>Place Margaret Liu beneath the act.</p>"
+      "title": "{'}codex{'}'} 法典 6：Margaret Liu",
+      "body": "<p>Margaret Liu，镇上最著名的歌厅歌手之一，正全神贯注于她的表演。你可能得想些创意才能引起她的注意。</p><p class='basic right'>查看遭遇牌堆顶的一张卡牌。你可以将其弃置。</p><p class='basic right'>在 Margaret Liu 上放置 1 个资源（*来自标记池*），作为线索。如果她有 1 {'{'}perPlayer{'}'} 个线索，继续阅读。否则，任何调查员都可以再次触发此法典。</p>",
+      "success": "@:brethrenOfAsh.smokeAndMirrors.codex.margaretLiu.body <hr><p>你吸引 Liu 女士注意力的尝试出奇地有效，很快你就发现自己在后台，她全神贯注于你。“我必须说我对你那个小，嗯，表演印象非常深刻，”她说。“但你真正为什么来这里？”当提到“Brethren of Ash”时，这位歌厅歌手无忧无虑的笑容消失了。</p><p>“我不知道他们是谁，也不想知道，”她说。“一周前我回家时，被两个男人拦住了——我必须强调这一点——你见过的最丑的长袍。他们的兜帽上有最奇怪的符号，”她说着，然后在餐巾纸上潦草地画了一个粗糙的印记。它看起来像是一只手上嵌着一只眼睛。你问她接下来发生了什么，她朝门口的打手点了点头。</p><p>“Antonio 把他们吓跑了。我此后再也没见过他们。”</p><p class='basic right'>你已成功审讯了这名嫌疑人。</p><p class='basic right'>将 Margaret Liu 放置在行动下方。</p>"
     },
     "servantOfFlame": {
-      "title": "{'{'}codex{'}'} 法典 Φ: Servant of Flame",
-      "body": "<p>Your nemesis lies incapacitated at your feet. The flame that cloaked them has died out, though their robes are miraculously un-singed. Any attempts to remove their mask are fruitless; you will need to wait for them to regain consciousness if you want to discover who they are. You wonder how many victims their blood-spattered sickle has claimed. Perhaps it would be better to finish them off here and now, to avoid future bloodshed. No one else has to know.</p><p class='basic'>The investigators must decide (*choose one*):</p><ul><li>*We can't risk letting them hurt others. They're too dangerous to be left alive.* Add the Servant of Flame to the victory display. Each investigator draws 3 cards.</li><li>*Hold them for questioning later tonight.* Place the Servant of Flame beneath the act. Each investigator gains 1 clue (*from the token pool*).</li></ul>"
+      "title": "{'}codex{'}'} 法典 Φ：Servant of Flame",
+      "body": "<p>你的宿敌无力地倒在你的脚边。笼罩他们的火焰已经熄灭，尽管他们的长袍奇迹般地未被烧焦。任何试图摘掉他们面具的努力都是徒劳的；如果你想发现他们是谁，只能等待他们恢复意识。你想知道他们血迹斑斑的镰刀已经夺去了多少受害者的生命。也许在这里现在就结果他们更好，以免未来的流血。没人需要知道。</p><p class='basic'>调查员必须决定（*选择一项*）：</p><ul><li>*我们不能冒险让他们伤害其他人。让他们活着太危险了。* 将 Servant of Flame 加入胜利区。每位调查员抽取 3 张卡牌。</li><li>*今晚稍后再关押他们审问。* 将 Servant of Flame 放置在行动下方。每位调查员获得 1 个线索（*来自标记池*）。</li></ul>"
     }
   }
 }

@@ -42,7 +42,7 @@
     },
     "theDisappearance3": {
       "title": "检查点I：失踪事件",
-      "body": "<div class='checkpoint'><p><b>失踪事件 3:</b> You’ve decided to go after your missing team members…</p><ul><li>Proceed to _Ice and Death, Part II._</li></ul></div>"
+      "body": "<div class='checkpoint'><p><b>失踪事件 3:</b> 你决定去寻找你失踪的队员……</p><ul><li>进入_亡命冰原 第II部分_。</li></ul></div>"
     }
   },
   "checkpoint2": {
@@ -208,19 +208,19 @@
     "spareParts": "备用零件"
   },
   "key": {
-    "camp_BarrierCamp": "Camp - 屏障营地 (7)",
-    "camp_BroadSnowdrifts": "Camp - 辽阔雪地 (4)",
-    "camp_CrashSite": "Camp - 坠机点 (0)",
-    "camp_CrystallineCavern": "Camp - 水晶洞穴 (8)",
-    "camp_FrigidCave": "Camp - 严寒洞穴 (6)",
-    "camp_FrozenShores": "Camp - 冰冻海岸 (2)",
-    "camp_IcebreakerLanding": "Camp - 破冰船登陆点 (5)",
-    "camp_IcyWastes": "Camp - 冰封荒原 (4)",
-    "camp_PrecariousIceSheet": "Camp - 不稳定冰盖 (2)",
-    "camp_RemnantsOfLakesCamp": "Camp - 莱克营地遗址 (7)",
-    "camp_RockyCrags": "Camp - 岩石峭壁 (3)",
-    "camp_SnowGraves": "Camp - 雪冢 (5)",
-    "camp_TreacherousPath": "Camp - 危险道路 (1)",
+    "camp_BarrierCamp": "营地 - 屏障营地 (7)",
+    "camp_BroadSnowdrifts": "营地 - 辽阔雪地 (4)",
+    "camp_CrashSite": "营地 - 坠机点 (0)",
+    "camp_CrystallineCavern": "营地 - 水晶洞穴 (8)",
+    "camp_FrigidCave": "营地 - 严寒洞穴 (6)",
+    "camp_FrozenShores": "营地 - 冰冻海岸 (2)",
+    "camp_IcebreakerLanding": "营地 - 破冰船登陆点 (5)",
+    "camp_IcyWastes": "营地 - 冰封荒原 (4)",
+    "camp_PrecariousIceSheet": "营地 - 不稳定冰盖 (2)",
+    "camp_RemnantsOfLakesCamp": "营地 - 莱克营地遗址 (7)",
+    "camp_RockyCrags": "营地 - 岩石峭壁 (3)",
+    "camp_SnowGraves": "营地 - 雪冢 (5)",
+    "camp_TreacherousPath": "营地 - 危险道路 (1)",
     "claypoolHasConfrontedHisDemons": "克莱普尔直面他内心的恶魔",
     "cookieHasConfrontedHisDemons": "曲奇直面他内心的恶魔",
     "danforthHasConfrontedHisDemons": "丹佛斯直面他内心的恶魔",

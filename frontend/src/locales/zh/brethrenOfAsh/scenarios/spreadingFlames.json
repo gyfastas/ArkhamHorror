@@ -1,85 +1,85 @@
 {
   "keywordsAndConcepts": {
-    "title": "Keywords and Concepts",
+    "title": "关键词与概念",
     "entries": [
       {
         "title": "Doomed",
-        "body": "<p>Doomed is a keyword ability. When an enemy with the doomed keyword is defeated (either by an investigator or a scenario effect), place 1 doom on the current agenda. This effect can cause the current agenda to advance.</p><ul><li>An effect that “discards” an enemy is not considered to defeat that enemy and does not trigger the doomed keyword.</li></ul>"
+        "body": "<p>Doomed是一个关键词能力。当带有doomed关键词的敌人被击败时（由调查员或场景效果），在当前密谋上放置1个doom。此效果可导致当前密谋推进。</p><ul><li>“弃置”敌人的效果不被视为击败该敌人，不会触发doomed关键词。</li></ul>"
       },
       {
         "title": "猎手",
-        "body": "<p>Hunter is a keyword ability. At the start of the enemy phase, each ready, unengaged enemy with the hunter keyword moves to a connecting location, along the shortest path towards the nearest investigator. Enemies at a location with one or more investigators do not move.</p><ul><li>Some enemies may target specific prey. (See “Prey.”)</li><li>If there are multiple equidistant investigators who qualify as “the nearest investigator,” the hunter enemy moves towards the one who best meets its designated target. If none do, or if the enemy has no prey keyword, the lead investigator decides.</li><li>If a hunter enemy would be compelled to move into a location but is blocked by a card ability, that enemy does not move.</li></ul>"
+        "body": "<p>Hunter是一个关键词能力。在敌人阶段开始时，每个准备就绪且未交战的带有hunter关键词的敌人移动到相连地点，沿最短路径前往最近的调查员。位于有1名或多名调查员的地点的敌人不移动。</p><ul><li>某些敌人可能针对特定的猎物。（参见“猎物”。）</li><li>如果有多个距离相等的调查员符合“最近的调查员”，hunter敌人移向其指定目标最符合的那位。如果没有符合的，或该敌人没有prey关键词，则由队长决定。</li><li>如果hunter敌人会被迫移入某个地点但被卡牌能力阻挡，则该敌人不移动。</li></ul>"
       },
       {
         "title": "Peril",
-        "body": "<p>Peril is a keyword ability. While an investigator is resolving an encounter card with the peril keyword, they cannot confer with the other players. Other players cannot play cards, trigger abilities, or commit cards to that investigator’s skill test(s) while the peril encounter card is being resolved.</p>"
+        "body": "<p>Peril是一个关键词能力。当调查员正在结算带有peril关键词的遭遇卡时，他们不能与其他玩家商议。在peril遭遇卡被结算期间，其他玩家不能打出卡牌、触发能力，或向该调查员的技能检定提交卡牌。</p>"
       },
       {
         "title": "猎物",
-        "body": "<p>Prey is a keyword ability. Given the opportunity, some enemies will pursue a defined investigator. These enemies are identified with the keyword Prey in their text box, followed by instructions on whom they should engage, in parentheses.</p><ul><li>Given the choice between multiple equidistant investigators (or between investigators at its location), an enemy with the prey keyword targets the investigator who best meets its prey instructions.</li></ul>"
+        "body": "<p>Prey是一个关键词能力。有机会时，某些敌人会追逐特定的调查员。这些敌人在文本框中以Prey关键词标识，后跟关于它们应该交战谁的说明，以括号括起。</p><ul><li>在多个距离相等的调查员之间选择（或在其所在地点的调查员之间），带有prey关键词的敌人以其prey说明最符合的调查员为目标。</li></ul>"
       },
       {
         "title": "报复",
-        "body": "<p>Retaliate is a keyword ability. Each time an investigator fails a skill test while attacking a ready enemy with the retaliate keyword, after applying all results for that skill test, that enemy performs an attack against the attacking investigator. An enemy does not exhaust after performing a retaliate attack.</p><ul><li>This attack occurs whether or not the enemy is engaged with the attacking investigator.</li></ul>"
+        "body": "<p>Retaliate是一个关键词能力。每次调查员攻击一个准备就绪且带有retaliate关键词的敌人并失败时，在应用该技能检定的所有结果后，该敌人对攻击调查员执行一次攻击。敌人在执行retaliate攻击后不会横置。</p><ul><li>无论该敌人是否与攻击调查员交战，此次攻击都会发生。</li></ul>"
       },
       {
         "title": "Surge",
-        "body": "<p>Surge is a keyword ability. After an investigator draws and resolves an encounter card that has the surge keyword, that investigator must draw and resolve another card.</p><ul><li>If an investigator draws a card with the surge keyword during setup, the surge keyword still resolves.</li></ul>"
+        "body": "<p>Surge是一个关键词能力。在调查员抽取并结算一张带有surge关键词的遭遇卡后，该调查员必须再抽取并结算一张卡。</p><ul><li>如果调查员在设置期间抽到一张带有surge关键词的卡牌，surge关键词仍然结算。</li></ul>"
       }
     ]
   },
   "tokens": {
     "hardExpert": {
-      "skull": "-X. X is the current act number + 1.",
-      "tablet": "-2. 揭示 another token. If you fail, take 1 damage.",
-      "elderThing": "-4. If you fail, if able, draw the top card of the encounter discard pile with the title Fire!."
+      "skull": "-X。X为当前act编号加1。",
+      "tablet": "-2。揭示另一个标记。如果你失败，受到1点伤害。",
+      "elderThing": "-4。如果你失败，若可以，抽取遭遇弃牌堆顶部标题为Fire!的卡牌。"
     },
     "easyStandard": {
-      "skull": "-X. X is the current act number.",
-      "tablet": "-1. 揭示 another token. If you fail, take 1 damage.",
-      "elderThing": "-3. If you fail by 2 or more, if able, draw the top card of the encounter discard pile with the title Fire!."
+      "skull": "-X。X为当前act编号。",
+      "tablet": "-1。揭示另一个标记。如果你失败，受到1点伤害。",
+      "elderThing": "-3。如果你失败且差值达到2或更多，若可以，抽取遭遇弃牌堆顶部标题为Fire!的卡牌。"
     }
   },
   "label": {
     "searchingForDrArmitage": {
-      "drawFromDiscard": "Only search discard",
-      "drawFromBoth": "搜索 encounter deck and discard"
+      "drawFromDiscard": "仅搜索弃牌堆",
+      "drawFromBoth": "搜索遭遇牌堆和弃牌堆"
     }
   },
   "setup": {
-    "gatherSets": "Gather all cards from the following encounter sets:<section class='encounter-sets grid'><div><img src='{setImgPath}/spreading-flames.png' /><span>Spreading Flames</span></div><div><img src='{setImgPath}/ashen-pilgrims.png' /><span>Ashen Pilgrims</span></div><div><img src='{setImgPath}/bystanders.png' /><span>Bystanders</span></div><div><img src='{setImgPath}/cosmic-evils.png' /><span>Cosmic Evils</span></div><div><img src='{setImgPath}/eldritch-lore.png' /><span>Eldritch Lore</span></div><div><img src='{setImgPath}/fire.png' /><span>Fire!</span></div><div><img src='{setImgPath}/hallucinations.png' /><span>Hallucinations</span></div><div><img src='{setImgPath}/mad-science.png' /><span>Mad Science</span></div><div><img src='{setImgPath}/miskatonic-university.png' /><span>Miskatonic University</span></div></section>",
-    "placeLocations": "Put the Your Friend's Room location card into play. Set each other location aside, out of play.",
-    "startAt": "Each investigator begins play at Your Friend's Room.",
-    "setOutOfPlay": "Set all 5 copies of the Fire! treachery, the Dr. Henry Armitage story asset, and the Servant of Flame enemy aside, out of play."
+    "gatherSets": "收集以下遭遇套牌中的所有卡牌：<section class='encounter-sets grid'><div><img src='{setImgPath}/spreading-flames.png' /><span>Spreading Flames</span></div><div><img src='{setImgPath}/ashen-pilgrims.png' /><span>Ashen Pilgrims</span></div><div><img src='{setImgPath}/bystanders.png' /><span>Bystanders</span></div><div><img src='{setImgPath}/cosmic-evils.png' /><span>Cosmic Evils</span></div><div><img src='{setImgPath}/eldritch-lore.png' /><span>Eldritch Lore</span></div><div><img src='{setImgPath}/fire.png' /><span>Fire!</span></div><div><img src='{setImgPath}/hallucinations.png' /><span>Hallucinations</span></div><div><img src='{setImgPath}/mad-science.png' /><span>Mad Science</span></div><div><img src='{setImgPath}/miskatonic-university.png' /><span>Miskatonic University</span></div></section>",
+    "placeLocations": "将“你朋友的房间”地点卡置入场中。将每个其他地点放在一旁，置于场外。",
+    "startAt": "每位调查员在“你朋友的房间”开始游戏。",
+    "setOutOfPlay": "将Fire!诡计的5张复制牌、亨利·阿米蒂奇博士故事支援和火焰仆从敌人全部放在一旁，置于场外。"
   },
   "intro": {
     "title": "冒险 I: Spreading Flames",
-    "body": "<p>Strange things are afoot in the city of Arkham. A recent spate of fires and grisly “accidents” have the entire city on edge. While the Arkham Advertiser has offered a few flimsy explanations, you and your associates are not so sure. Robed figures have been sighted near these odd happenings, and your mutual friend is convinced they are to blame. You agree to meet at your friend’s dormitory at Miskatonic University to try and get to the bottom of things. However, when you arrive, your friend’s room is empty and the dormitories are strangely quiet…</p>"
+    "body": "<p>阿卡姆市正发生着奇怪的事情。最近一连串的火灾和可怕的“意外”让整个城市人心惶惶。虽然《阿卡姆广告报》提供了一些站不住脚的解释，但你和你的同僚们并不那么确定。有人在这些离奇事件附近目击了身披长袍的身影，而你们的共同朋友确信他们就是罪魁祸首。你们约定在密斯卡托尼克大学你朋友的宿舍里见面，试图弄清事情的真相。然而，当你到达时，你朋友的房间空无一人，宿舍楼出奇地安静……</p>"
   },
   "resolutions": {
     "label": {
-      "r2": "Stay and fight the fire! (→ 结局 2)",
-      "r3": "There's no time. We have to go. (→ 结局 3)"
+      "r2": "留下来灭火！(→ 结局 2)",
+      "r3": "没时间了。我们必须走。(→ 结局 3)"
     },
     "noResolution": {
-      "title": "No 结局",
-      "body": "<p>_If no resolution was reached (each investigator resigned or was defeated)_: You awaken at the edge of campus, eyes stinging from the smoke, and watch in stunned silence as Miskatonic University burns. Embers dance in the sky above the conflagration like burning stars. Too exhausted to help, you watch a cadre of students struggle in vain to stop the blaze. First the observatory, then the dorms, and finally the science building succumb to the flames. Amidst the clamor, you find Dr. Henry Armitage standing under a birch tree, watching Orne Library burn. The flames lick the bones of the stately building clean, leaving behind a skeletal ruin. The head librarian is clearly in shock. His face goes ashen as you explain the odd circumstances surrounding your friend's disappearance. Who was your burning nemesis? And what did the hooded figures patrolling the campus want?</p><ul><li>In your campaign log, record that <b>Miskatonic University burned</b>.</li><li>Each investigator suffers 1 mental trauma, as they are wracked with guilt for letting the university burn.</li><li>Each investigator earns experience equal to the victory X value of each card in the victory display. Each investigator earns 2 bonus experience, as they reflect on the events of the night.<ul><li>_Experience_: {xp}</li></ul></li></ul>"
+      "title": "无结局",
+      "body": "<p><em>如果未达成任何结局（每位调查员撤退或被击败）</em>：你在校园边缘醒来，眼睛被烟熏得刺痛，目瞪口呆地看着密斯卡托尼克大学熊熊燃烧。余烬在烈焰上空飞舞，如同燃烧的星辰。你太疲惫了，无力帮忙，只能看着一群学生徒劳地试图阻止火势。先是天文台，然后是宿舍，最后是科学楼都被火焰吞噬。在一片混乱中，你看到亨利·阿米蒂奇博士站在一棵桦树下，注视着奥恩图书馆燃烧。火焰舔舐着这座庄严建筑的骨架，留下一片废墟。这位馆长显然震惊不已。当你向他解释围绕着你朋友失踪的奇怪情况时，他的脸色变得苍白。你那个燃烧着的敌人是谁？那些在校园里巡逻的兜帽人影想要什么？</p><ul><li>在你的剧本日志中，记录<b>密斯卡托尼克大学被烧毁</b>。</li><li>每位调查员承受1点精神创伤，因为他们对让大学烧毁感到内疚。</li><li>每位调查员获得等同于胜利区中每张卡牌的胜利X值的经验。每位调查员获得2点额外经验，因为他们反思了当晚的事件。<ul><li><em>经验</em>：{xp}</li></ul></li></ul>"
     },
     "resolution1": {
       "title": "结局 1",
-      "body": "<p>_Resolution 1_: Mayhem unfolds as dozens of students work together to fight the raging inferno. Your mind races with a flurry of questions. Who was your pursuer? What did the hooded figures patrolling the campus actually want? And where is your friend?</p><p>Dr. Armitage places one hand on your shoulder, startling you. &ldquo;If we hope to find your friend and their kidnapper, we must leave now: I'll explain everything on the way.&rdquo; You look at the students, fighting bravely against the blaze, and then at the head librarian. You could stay and help, but it would cost you precious time.</p><ul><li>In your campaign log, record that *the investigators defeated their masked pursuer*.</li><li>Choose an investigator to become the bearer of the Dr. Henry Armitage story asset. (*Add that card to that investigator's deck, ignoring deckbuilding restrictions. It does not count toward that investigator's deck size.*)</li><li>Each investigator earns experience equal to the _victory X_ value of each card in the victory display. Each investigator earns 3 bonus experience, as they reflect on the events of the night.</li><li>The investigators must decide (*choose one*):<ul><li>*Stay and fight the fire*! Proceed to _Resolution 2_.</li><li>*“There’s no time. We have to go.”* Skip to _Resolution 3_.</li></ul></li></ul>"
+      "body": "<p><em>结局1</em>：数十名学生齐心协力对抗肆虐的烈焰，混乱随之展开。你的脑海中涌出一连串问题。你的追击者是谁？那些在校园里巡逻的兜帽人影究竟想要什么？而你的朋友又在哪里？</p><p>阿米蒂奇博士将一只手放在你的肩上，吓了你一跳。“如果我们希望找到你的朋友和他们的绑架者，我们必须现在就走：我会在路上解释一切。”你看着那些勇敢地与火焰搏斗的学生，然后看向这位馆长。你可以留下来帮忙，但这会耗费你宝贵的时间。</p><ul><li>在你的剧本日志中，记录<em>调查员们击败了他们的蒙面追击者</em>。</li><li>选择一名调查员成为亨利·阿米蒂奇博士故事支援的持有者。（<em>将该卡加入该调查员的牌组，忽略组牌限制。它不计入该调查员的牌组规模。</em>）</li><li>每位调查员获得等同于胜利区中每张卡牌的<em>胜利X</em>值的经验。每位调查员获得3点额外经验，因为他们反思了当晚的事件。</li><li>调查员们必须决定（<em>选择一项</em>）：<ul><li><em>留下来灭火</em>！进行至<em>结局2</em>。</li><li><em>“没时间了。我们必须走。”</em>跳过至<em>结局3</em>。</li></ul></li></ul>"
     },
     "resolution2": {
       "title": "结局 2",
-      "body": "<p>_Resolution 2_: Your eyes sting from the acrid smoke as you work hand in hand with the others to quench the hungry flames. You manage to hold the flames at bay until the Arkham Fire Department arrives on the scene. With the situation under control, you hasten to meet up with Dr. Armitage.</p><ul><li>In your campaign log, record that *the investigators saved Miskatonic University*.</li><li>Each investigator earns 1 bonus experience and suffers 1 physical trauma from the burns they sustained while fighting the fires.</li><li>Proceed to _Scenario II: Smoke and Mirrors._</li></ul>"
+      "body": "<p><em>结局2</em>：你的眼睛被刺鼻的烟熏得刺痛，你与其他人并肩努力扑灭贪婪的火焰。你设法将火焰控制在阿卡姆消防队到达现场。局势得到控制后，你赶紧去与阿米蒂奇博士会合。</p><ul><li>在你的剧本日志中，记录<em>调查员们拯救了密斯卡托尼克大学</em>。</li><li>每位调查员获得1点额外经验，并因灭火时遭受的烧伤承受1点肉体创伤。</li><li>进行至<em>冒险II：烟与镜</em>。</li></ul>"
     },
     "resolution3": {
       "title": "结局 3",
-      "body": "<p>_Resolution 3_: You flee the campus with Dr. Armitage, leaving the university to its fate. The wail of sirens drowns out all other sounds as you follow the head librarian to his apartment.</p><ul><li>In your campaign log, record that *Miskatonic University burned*.</li><li>Each investigator suffers 1 mental trauma, as they are wracked with guilt for letting the university burn.</li><li>Proceed to _Scenario II: Smoke and Mirrors_.</li></ul>"
+      "body": "<p><em>结局3</em>：你随着阿米蒂奇博士逃离校园，将大学留给它的命运。警笛的哀鸣淹没了所有其他声音，你跟着这位馆长来到他的公寓。</p><ul><li>在你的剧本日志中，记录<em>密斯卡托尼克大学被烧毁</em>。</li><li>每位调查员承受1点精神创伤，因为他们对让大学烧毁感到内疚。</li><li>进行至<em>冒险II：烟与镜</em>。</li></ul>"
     },
     "xp": {
-      "resolution2": "for fighting the fires",
-      "bonus": "as they reflect on the events of the night"
+      "resolution2": "因灭火",
+      "bonus": "因反思当晚的事件"
     }
   }
 }

@@ -1,149 +1,149 @@
 {
   "intro": {
-    "title": "The Labyrinths of Lunacy",
-    "chooseMode": "<p>When played in <i>Single Group Mode</i>, <i>The Labyrinths of Lunacy</i> can be played in one of two ways—as a single standalone scenario, or over a series of three games, like a mini-campaign.</p><p>When played as a single standalone scenario, you may play as either Group A, B, or C. When played as a mini-campaign, play three consecutive games—one for each group—in an order of your choosing. How would you like to play?</p>",
+    "title": "疯狂迷宫",
+    "chooseMode": "<p>当以<i>单组模式</i>进行时，<i>The Labyrinths of Lunacy</i>可以以两种方式之一进行游戏——作为单个独立场景，或在一系列三场游戏中进行，类似于迷你战役。</p><p>作为单个独立场景进行时，你可以选择扮演A组、B组或C组。作为迷你战役进行时，按你选择的顺序连续进行三场游戏——每组一场。你想如何进行游戏？</p>",
     "label": {
-      "standaloneMode": "Play a single standalone scenario",
-      "miniCampaignMode": "Play the three-game mini-campaign"
+      "standaloneMode": "进行单个独立场景",
+      "miniCampaignMode": "进行三场迷你战役"
     },
-    "chooseGroup": "<p>Which group is trapped in this part of the labyrinth?</p>",
-    "groupA": "<p>You wake up and realize you are in a strange place, with no memory of how you arrived. Your muscles are weak and uncooperative. Your vision is blurred. Simply rising to your feet takes a tremendous effort. Your legs are wobbly and can barely support your weight.</p><p>For the first time since awakening, you study your surroundings. You have been sealed in a windowless chamber, which is filled with copper pipes. The faint whistling of escaping air surrounds you on all sides. You are a prisoner here, with no means of escape. There is a note lying on the ground nearby.</p>",
-    "groupB": "<p>You wake up and realize you are in a strange place, with no memory of how you arrived. Your muscles are weak and uncooperative. Your vision is blurred. Simply rising to your feet takes a tremendous effort. Your legs are wobbly and can barely support your weight.</p><p>For the first time since awakening, you study your surroundings. You have been sealed in a tall glass tank, and water fills the chamber to your ankles. Outside the dull glass, you can see many more tanks like yours, wreathed in mist. You are a prisoner here, with no means of escape. There is a note lying on the ground just outside the tank.</p>",
-    "groupC": "<p>You wake up and realize you are in a strange place, with no memory of how you arrived. Your muscles are weak and uncooperative. Your vision is blurred. Simply rising to your feet takes a tremendous effort. Your legs are wobbly and can barely support your weight.</p><p>For the first time since awakening, you study your surroundings. You are in a dark chamber, lit only by a few candles. Old barrels, crates and rotten storage shelves fill the cramped chamber. You cannot see any windows or doors leading out. You are a prisoner here, with no means of escape. There is a note lying on the ground nearby.</p>",
-    "note": "<p><i>It reads:</i></p><p><span class='wolgast' style='font-weight:600;'>Greetings.<br/>I have gathered you here as an experiment. Think of this as a test of human will. You will survive. Or you will die.<br/>You are not alone. Two other groups share in your fate. Will you risk your lives to aid them? Or will you find freedom upon the backs of their corpses?<br/>I will allow you to escape, should you prove strong of will and quick of wit. If not, your pain and anguish shall serve as a reminder that humans are not the inheritors of Earth.</span></p>",
+    "chooseGroup": "<p>哪一组被困在迷宫的这一部分？</p>",
+    "groupA": "<p>你醒来，意识到自己身处一个陌生的地方，完全不记得是如何到达这里的。你的肌肉软弱无力，不听使唤。你的视线模糊不清。仅仅是站起来就需要巨大的努力。你的双腿摇摇晃晃，几乎无法支撑你的体重。</p><p>自从醒来后，你第一次仔细观察周围的环境。你被密封在一个没有窗户的房间里，房间里布满了铜管。四面八方传来微弱的气体泄漏声。你是这里的囚犯，没有任何逃脱的办法。附近的地上有一张纸条。</p>",
+    "groupB": "<p>你醒来，意识到自己身处一个陌生的地方，完全不记得是如何到达这里的。你的肌肉软弱无力，不听使唤。你的视线模糊不清。仅仅是站起来就需要巨大的努力。你的双腿摇摇晃晃，几乎无法支撑你的体重。</p><p>自从醒来后，你第一次仔细观察周围的环境。你被密封在一个高大的玻璃水箱中，水已经漫到了你的脚踝。透过暗淡的玻璃，你可以看到更多像你这样的水箱，笼罩在雾气中。你是这里的囚犯，没有任何逃脱的办法。水箱外的地上有一张纸条。</p>",
+    "groupC": "<p>你醒来，意识到自己身处一个陌生的地方，完全不记得是如何到达这里的。你的肌肉软弱无力，不听使唤。你的视线模糊不清。仅仅是站起来就需要巨大的努力。你的双腿摇摇晃晃，几乎无法支撑你的体重。</p><p>自从醒来后，你第一次仔细观察周围的环境。你身处一个黑暗的房间里，只有几支蜡烛提供照明。破旧的木桶、板条箱和腐烂的储物架挤满了这个狭小的房间。你看不到任何通向外界的窗户或门。你是这里的囚犯，没有任何逃脱的办法。附近的地上有一张纸条。</p>",
+    "note": "<p><i>上面写着：</i></p><p><span class='wolgast' style='font-weight:600;'>问候你们。<br/>我把你们聚集在这里，是为了进行一项实验。把这看作是对人类意志的考验。你们会活下来。或者你们会死去。<br/>你们并不孤单。还有另外两组人与你们共享命运。你们会冒着生命危险去帮助他们吗？还是会在他们的尸体之上寻找自由？<br/>如果你们能证明自己有坚强的意志和敏捷的智慧，我会允许你们逃脱。如果不能，你们的痛苦和苦难将作为提醒——人类并非地球的继承者。</span></p>",
     "miniCampaign": {
-      "title": "The Mini-Campaign",
-      "instructions": "<p>When played as a mini-campaign, play three consecutive games—one for each group—in an order of your choosing. Unlike a normal campaign, the following rules apply:</p><ul><li>When constructing decks for <i>The Labyrinths of Lunacy</i>, use the rules for standalone mode. You do not need to start with 0 experience.</li><li>Players may swap investigators and/or decks in between each scenario, in order to represent the different groups of investigators who have been trapped inside the Labyrinths.</li><li>Experience is not earned or spent in between scenarios during this campaign.</li><li>There is no Campaign Log for this campaign. During this campaign, investigators do not earn trauma, and investigators who are killed or driven insane may still be used in other scenarios.</li></ul>"
+      "title": "迷你战役",
+      "instructions": "<p>作为迷你战役进行时，按你选择的顺序连续进行三场游戏——每组一场。与正常战役不同，适用以下规则：</p><ul><li>为<i>The Labyrinths of Lunacy</i>构建牌组时，使用独立模式的规则。你不需要从0经验值开始。</li><li>玩家可以在每场场景之间更换调查员和/或牌组，以代表被困在迷宫内的不同调查员小组。</li><li>在此战役期间，经验值不会在场景之间获得或花费。</li><li>此战役没有剧本日志。在此战役期间，调查员不会获得创伤，被杀死的或发疯的调查员仍可在其他场景中使用。</li></ul>"
     }
   },
   "group": {
-    "groupA": "Group A",
-    "groupB": "Group B",
-    "groupC": "Group C"
+    "groupA": "A组",
+    "groupB": "B组",
+    "groupC": "C组"
   },
   "label": {
-    "groupA": "Group A",
-    "groupB": "Group B",
-    "groupC": "Group C"
+    "groupA": "A组",
+    "groupB": "B组",
+    "groupC": "C组"
   },
   "remembered": {
-    "pulledTheLeftLever": "{name} pulled the left lever",
-    "pulledTheMiddleLever": "{name} pulled the middle lever",
-    "pulledTheRightLever": "{name} pulled the right lever"
+    "pulledTheLeftLever": "{name}拉动了左侧拉杆",
+    "pulledTheMiddleLever": "{name}拉动了中间拉杆",
+    "pulledTheRightLever": "{name}拉动了右侧拉杆"
   },
   "setup": {
-    "gatherSets": "Gather all cards from <i>The Labyrinths of Lunacy</i> encounter set. This set is indicated by this icon:<section class='encounter-sets'><img src='{setImgPath}/in-the-labyrinths-of-lunacy.png'></section>",
-    "epicMultiplayer": "If you were playing in <i>Epic Multiplayer Mode</i>, you would gather all cards from the <i>Epic Multiplayer</i> encounter set instead. <i>(Epic Multiplayer Mode is not supported.)</i>",
-    "singleGroup": "Because you are playing in <i>Single Group Mode</i>, gather all cards from the <i>Single Group</i> encounter set, indicated by this icon:<section class='encounter-sets'><img src='{setImgPath}/single-group.png'></section> Remove all cards from the <i>Epic Multiplayer</i> encounter set from the game.",
-    "actDeckGroupA": "Construct the act deck using only the (Group A) versions of acts 1 and 2. Remove each other version of those acts from the game.",
-    "actDeckGroupB": "Construct the act deck using only the (Group B) versions of acts 1 and 2. Remove each other version of those acts from the game.",
-    "actDeckGroupC": "Construct the act deck using only the (Group C) versions of acts 1 and 2. Remove each other version of those acts from the game.",
-    "chamberOfSecrets": "Randomly choose 1 of the 3 copies of Chamber of Secrets to put into play. Remove the other 2 copies from the game. Each investigator begins play in the Chamber of Secrets.",
-    "chamberOfRainAndSorrows": "Put the Chamber of Rain and Chamber of Sorrows locations into play. Randomly choose an investigator to begin play in the Chamber of Rain. Each other investigator begins play in the Chamber of Sorrows.",
-    "chamberOfNightAndRegret": "Put the Chamber of Night and Chamber of Regret locations into play. Each investigator begins play at the Chamber of Night.",
-    "setAside": "Set the following cards aside, out of play: Key of Mysteries, Mysterious Syringe, Eixodolon, Eixodolon's Pet, Rot Diagram, Hunger Diagram, Decay Diagram, both copies of Faceless Abductor, and each other location.",
-    "keyOfMysteries": "Because you are playing in <i>Single Group Mode</i>, put the set-aside Key of Mysteries into play in the Chamber of Secrets.",
-    "hiddenChamberOfSecrets": "Because you are playing in <i>Single Group Mode</i>, randomly choose 1 of the 3 set-aside copies of Chamber of Secrets and place it underneath the scenario reference card, without looking at its revealed side.",
-    "eixodolonsNote": "The lead investigator takes control of Eixodolon's Note.",
-    "addTokens": "Add 2 of this group's chaos tokens to the chaos bag (Group A: Elder Thing, Group B: Tablet, Group C: Cultist)."
+    "gatherSets": "收集<i>The Labyrinths of Lunacy</i>遭遇套牌中的所有卡牌。该套牌由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/in-the-labyrinths-of-lunacy.png'></section>",
+    "epicMultiplayer": "如果你正在进行<i>史诗多人模式</i>，你将改为收集<i>Epic Multiplayer</i>遭遇套牌中的所有卡牌。<i>（史诗多人模式不受支持。）</i>",
+    "singleGroup": "因为你正在进行<i>单组模式</i>，收集<i>Single Group</i>遭遇套牌中的所有卡牌，由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/single-group.png'></section> 将<i>Epic Multiplayer</i>遭遇套牌中的所有卡牌从游戏中移除。",
+    "actDeckGroupA": "仅使用(Group A)版本的act 1和act 2来构建act牌堆。将其他所有版本的这些act从游戏中移除。",
+    "actDeckGroupB": "仅使用(Group B)版本的act 1和act 2来构建act牌堆。将其他所有版本的这些act从游戏中移除。",
+    "actDeckGroupC": "仅使用(Group C)版本的act 1和act 2来构建act牌堆。将其他所有版本的这些act从游戏中移除。",
+    "chamberOfSecrets": "随机选择3张Chamber of Secrets中的1张放入游戏。将其他2张从游戏中移除。每位调查员从Chamber of Secrets开始游戏。",
+    "chamberOfRainAndSorrows": "将Chamber of Rain和Chamber of Sorrows地点放入游戏。随机选择1名调查员从Chamber of Rain开始游戏。其他每位调查员从Chamber of Sorrows开始游戏。",
+    "chamberOfNightAndRegret": "将Chamber of Night和Chamber of Regret地点放入游戏。每位调查员从Chamber of Night开始游戏。",
+    "setAside": "将以下卡牌放置在一旁，移出游戏：Key of Mysteries、Mysterious Syringe、Eixodolon、Eixodolon's Pet、Rot Diagram、Hunger Diagram、Decay Diagram、两张Faceless Abductor，以及其他所有地点。",
+    "keyOfMysteries": "因为你正在进行<i>单组模式</i>，将放置一旁的Key of Mysteries放入Chamber of Secrets中。",
+    "hiddenChamberOfSecrets": "因为你正在进行<i>单组模式</i>，随机选择3张放置一旁的Chamber of Secrets中的1张，将其放置在场景参考卡下方，不要查看其已揭示面。",
+    "eixodolonsNote": "领队调查员获得Eixodolon's Note的控制权。",
+    "addTokens": "将本组的2个混乱标记加入混乱袋（A组：Elder Thing，B组：Tablet，C组：Cultist）。"
   },
   "skull": {
-    "takeDamage": "Take 1 damage",
-    "takeHorror": "Take 1 horror"
+    "takeDamage": "受到1点伤害",
+    "takeHorror": "受到1点恐惧"
   },
   "chamberOfSorrows": {
-    "takeClue": "Take control of 1 clue on an investigator in either Chamber of Sorrows or Chamber of Rain (or from that location if you are the only investigator in the game)."
+    "takeClue": "获得位于Chamber of Sorrows或Chamber of Rain中任一调查员上的1个线索的控制权（如果你是游戏中唯一的调查员，则从该地点获取）。"
   },
   "chamberOfRegret": {
     "label": {
-      "whichLever": "You pull one of the 3 levers (choose one): left, middle, or right. As soon as you do, the gate slams shut behind you. You cannot leave the Chamber of Regret for the remainder of the current act.",
-      "left": "Pull the left lever",
-      "middle": "Pull the middle lever",
-      "right": "Pull the right lever"
+      "whichLever": "你拉动3个拉杆中的1个（选择1个）：左、中或右。一旦你这样做，大门就在你身后砰然关上。在当前act的剩余时间内，你无法离开Chamber of Regret。",
+      "left": "拉动左侧拉杆",
+      "middle": "拉动中间拉杆",
+      "right": "拉动右侧拉杆"
     }
   },
   "labyrinthineHalls": {
-    "chooseDrawCards": "You find an old lockbox in a pile of refuse, and decide to leave something behind. Choose an investigator to draw 2 cards.",
-    "chooseGainResources": "You find the corpse of someone you think you once knew, and wish you could have saved them. Choose an investigator to gain 4 resources.",
-    "chooseAdditionalActions": "You peer through an overgrown mirror and see an unfamiliar reflection. Choose an investigator to take 2 additional actions during their next turn."
+    "chooseDrawCards": "你在一堆垃圾中发现一个旧锁盒，决定留下一些东西。选择1名调查员抽取2张卡牌。",
+    "chooseGainResources": "你发现了一具你认为曾经认识的人的尸体，希望自己当时能救下他们。选择1名调查员获得4个资源。",
+    "chooseAdditionalActions": "你透过一面长满藤蔓的镜子望去，看到一个陌生的倒影。选择1名调查员在其下个回合中执行2个额外行动。"
   },
   "torturedVictim": {
     "label": {
-      "discardRandomCard": "Discard a random card from your hand",
-      "takeAttack": "Tortured Victim makes an immediate attack against you"
+      "discardRandomCard": "从你的手中随机弃置1张卡牌",
+      "takeAttack": "Tortured Victim对你进行一次即时攻击"
     }
   },
   "unnaturalWeariness": {
-    "loseResources": "Lose 3 resources",
-    "loseAction": "Lose 1 action",
-    "discardRandomCard": "Discard a random card from your hand"
+    "loseResources": "失去3个资源",
+    "loseAction": "失去1个行动",
+    "discardRandomCard": "从你的手中随机弃置1张卡牌"
   },
   "sealedIn": {
-    "title": "Success… Or Death",
-    "success": "<p><i>You push the key into the lock, and the wall of the chamber opens up, leading into a dark, narrow corridor of corrugated metal and concrete. The whistling of the pipes all around you dampens to a faint whimper.</i></p><p>The investigators spend 2 clues per investigator, as a group. Remove the Key of Mysteries from the game. Resolve <b>Act 2 Setup</b>.</p>",
-    "failure": "<p><i>A powerful, noxious gas spews forth from the vents and fills the room. Your vision grows hazy and you collapse to the ground. \"The fate that inevitably awaits us all,\" a sinister voice explains. Everything goes dark.</i></p><p>Each investigator in this group is killed.</p>"
+    "title": "成功……或死亡",
+    "success": "<p><i>你将钥匙插入锁孔，房间的墙壁随即打开，通向一条黑暗的狭窄走廊，走廊由波纹金属和混凝土构成。四周管道的呼啸声减弱为微弱的呜咽。</i></p><p>调查员们作为团队，每名调查员花费2个线索。将Key of Mysteries从游戏中移除。执行<b>Act 2 Setup</b>。</p>",
+    "failure": "<p><i>一股强烈的毒气从通风口喷涌而出，充满了房间。你的视线变得模糊，你倒在地上。\"这是终将降临于我们所有人的命运，\"一个阴险的声音解释道。一切都陷入了黑暗。</i></p><p>本组每位调查员被杀死。</p>"
   },
   "wateryGrave": {
-    "title": "A Slow Death",
-    "success": "<p><i>You breathe a sigh of relief as the water drains harmlessly.</i></p><p>Investigators at the same location spend 2 clues per investigator, as a group. Resolve <b>Act 2 Setup</b>.</p>",
-    "failure": "<p><i>The water level continues to rise. It fills the tank and then your lungs. You struggle in futility against the glass. Freedom is so close, and yet so far.</i></p><p>Each investigator loses each of his or her clues. The investigator in the Chamber of Rain is killed. Resolve <b>Act 2 Setup</b>.</p>"
+    "title": "缓慢的死亡",
+    "success": "<p><i>当水无害地排干时，你松了一口气。</i></p><p>位于同一地点的调查员们作为团队，每名调查员花费2个线索。执行<b>Act 2 Setup</b>。</p>",
+    "failure": "<p><i>水位持续上升。它填满了水箱，然后涌入你的肺部。你徒劳地挣扎着想冲破玻璃。自由如此之近，却又如此遥远。</i></p><p>每位调查员失去其所有线索。位于Chamber of Rain的调查员被杀死。执行<b>Act 2 Setup</b>。</p>"
   },
   "theLevers": {
-    "title": "Which Lever?",
-    "match": "<p>The investigator who pulled the lever examines the Chamber of Secrets underneath the scenario reference card. It matches! The gate ascends, and the door in the Chamber of Night opens. Resolve <b>Act 2 Setup</b>.</p>",
-    "noMatch": "<p>The investigator who pulled the lever examines the Chamber of Secrets underneath the scenario reference card. It does not match. Rows of razor-sharp blades emerge from the walls of the chamber, dissecting you with horrifying precision. You are killed. Resolve <b>Act 2 Setup</b>.</p>",
-    "noLever": "<p><i>Time is up. You rush to the levers, but you are too late. Rows of razor-sharp blades emerge from the walls of the chamber, dissecting you with horrifying precision.</i></p><p>The investigator nearest to the Chamber of Regret is killed. <i>(In the event of a tie, the investigators decide.)</i> Resolve <b>Act 2 Setup</b>.</p>"
+    "title": "哪个拉杆？",
+    "match": "<p>拉动拉杆的调查员检查场景参考卡下方的Chamber of Secrets。它匹配上了！大门升起，Chamber of Night中的门打开了。执行<b>Act 2 Setup</b>。</p>",
+    "noMatch": "<p>拉动拉杆的调查员检查场景参考卡下方的Chamber of Secrets。它不匹配。一排排锋利的刀片从房间墙壁中伸出，以骇人的精准度将你肢解。你被杀死。执行<b>Act 2 Setup</b>。</p>",
+    "noLever": "<p><i>时间到了。你冲向拉杆，但为时已晚。一排排锋利的刀片从房间墙壁中伸出，以骇人的精准度将你肢解。</i></p><p>离Chamber of Regret最近的调查员被杀死。<i>（如果出现平局，由调查员们决定。）</i> 执行<b>Act 2 Setup</b>。</p>"
   },
   "distortionsInTime": {
-    "title": "Reverse Rhythm",
-    "success": "<p><i>You spin the dial on the device to its maximum value, struggling to keep hold of it as your muscles tighten and you begin to decay. The dial stops with a click, then slowly you are able to continue turning it in the same direction. You are in intense pain as it slowly turns, round and round, finally making its way back where it began. The air thins, and time returns to its original pace.</i></p><p>Resolve <b>Act 3 Setup</b>.</p>",
-    "failure": "<p><i>Your muscles and skin tighten, and you feel your body draining of energy. You try to scream, but no air escapes your throat. Your organs shrivel and decay. \"The fate that inevitably awaits us all,\" a sinister voice explains. Within minutes, you are naught but dust.</i></p><p>Each investigator in this group is killed.</p>"
+    "title": "逆转节律",
+    "success": "<p><i>你将装置上的旋钮转到最大值，努力抓住它，因为你的肌肉紧绷，你开始腐烂。旋钮停住并发出咔哒声，然后你慢慢地能够继续朝同一方向转动它。随着它缓慢地转动，一圈又一圈，最终回到起点，你承受着剧烈的疼痛。空气变稀薄了，时间恢复了原来的节奏。</i></p><p>执行<b>Act 3 Setup</b>。</p>",
+    "failure": "<p><i>你的肌肉和皮肤紧绷，你感觉身体的能量正在流失。你想尖叫，但没有空气从你的喉咙中逸出。你的器官萎缩并腐烂。\"这是终将降临于我们所有人的命运，\"一个阴险的声音解释道。几分钟内，你就化为了尘埃。</i></p><p>本组每位调查员被杀死。</p>"
   },
   "seepingDeath": {
-    "title": "The Pit of Poison",
-    "injected": "<p>You have \"been injected\"—the sludge is disgusting but harmless. Resolve <b>Act 3 Setup</b>.</p>",
-    "notInjected": "<p>You have not \"been injected\"—the poison seeps through your skin, devouring your organs from inside. You are killed. Resolve <b>Act 3 Setup</b>.</p>",
-    "noValve": "<p><i>The floors and walls of the entire labyrinth shift and turn, and you lose your balance. Sliding along the floor as gravity twists, you are knocked into the poisonous pit.</i></p><p>Move each investigator to the Chamber of Poison. Each investigator in this group who has not \"been injected\" is killed. Resolve <b>Act 3 Setup</b>.</p>"
+    "title": "毒液深渊",
+    "injected": "<p>你\"已被注射\"——这污泥令人作呕但无害。执行<b>Act 3 Setup</b>。</p>",
+    "notInjected": "<p>你\"未被注射\"——毒液渗透你的皮肤，从内部吞噬你的器官。你被杀死。执行<b>Act 3 Setup</b>。</p>",
+    "noValve": "<p><i>整个迷宫的地板和墙壁开始移动和旋转，你失去了平衡。随着重力扭曲，你沿着地板滑动，被撞进了毒液深坑。</i></p><p>将每位调查员移动到Chamber of Poison。本组每位\"未被注射\"的调查员被杀死。执行<b>Act 3 Setup</b>。</p>"
   },
   "thePet": {
-    "title": "Endless Hunger",
-    "victory": "<p><i>You breathe a sigh of relief as the creature crumples lifelessly to the ground.</i></p><p>Resolve <b>Act 3 Setup</b>.</p>",
-    "breaksFree": "<p><i>The creature smashes through the glass of its terrarium and lashes out hungrily at anyone nearby.</i></p><p>Move Eixodolon's Pet to Chamber of Hunger. It attacks each investigator in the Chamber of Hunger, in player order. Resolve <b>Act 3 Setup</b>.</p>"
+    "title": "无尽的饥饿",
+    "victory": "<p><i>当那生物无力地倒在地上时，你松了一口气。</i></p><p>执行<b>Act 3 Setup</b>。</p>",
+    "breaksFree": "<p><i>那生物撞碎了饲养箱的玻璃，饥饿地向附近的任何人猛扑过去。</i></p><p>将Eixodolon's Pet移动到Chamber of Hunger。它按照玩家顺序攻击Chamber of Hunger中的每位调查员。执行<b>Act 3 Setup</b>。</p>"
   },
   "resolutions": {
     "label": {
-      "endScenario": "End the scenario here",
-      "playAnotherGroup": "Continue the mini-campaign as another group"
+      "endScenario": "在此结束场景",
+      "playAnotherGroup": "以另一组身份继续迷你战役"
     },
     "resolution1": {
-      "title": "Resolution 1",
-      "body": "<p><b>Resolution 1</b>: <i>In the wrong hands, your anguish is a powerful weapon. Your blood fuels the arcane glyph carved into the cement floor at the labyrinth's core. For the cruel mastermind who trapped you here, it is a moment of triumph and vindication. The entire world will feel this pain. This fear. This despair.</i></p><p>The investigators lose.</p>"
+      "title": "结局1",
+      "body": "<p><b>结局1</b>：<i>在错误的手中，你的痛苦是一件强大的武器。你的血液为刻在迷宫核心水泥地板上的神秘符文提供能量。对于将你困在这里的残忍主谋来说，这是一个胜利和辩护的时刻。整个世界都将感受到这份痛苦。这份恐惧。这份绝望。</i></p><p>调查员们失败。</p>"
     },
     "resolution2": {
-      "title": "Resolution 2",
-      "body": "<p><b>Resolution 2</b>: <i>The mastermind falls to his knees, his mask cracked. Blood drips from his open wounds onto the cement floor. \"Do you really think you can escape?\" he wheezes. His distorted voice is pained but triumphant. \"Do you really think… I would ever let you leave this place?\" His body collapses to the ground. Seeing an opportunity to escape, you rush to the iron doors sealing you in the warehouse. With a desperate effort, you are finally able to break the padlock and push open the heavy doors.</i></p><p><i>A sudden gust of cold evening air sweeps over you. You are surprised to see wooden docks on the side of the Miskatonic River. A few ducks quack in surprise and swim away from the nearest dock. Water sloshes along the shore. You hear dockworkers going about their business, their work day almost finished as the sun sets to your left. After taking a few steps, you collapse to the ground. You are too exhausted and injured to go on. \"Who's that?\" a dockworker calls out. \"Someone is hurt—quick, let's get them to St. Mary's!\" You drift into unconsciousness just as a muscled man lifts you into his arms.</i></p><p><i>You wake up and realize you are in a strange place, with no memory of how you arrived. Your muscles are weak and uncooperative. Your vision is blurred. Simply rising to your feet takes a tremendous effort. Your legs are wobbly and can barely support your weight. A note on the ground nearby reads:</i></p><blockquote><i>Greetings. I have gathered you here as an experiment. Think of this as a test of human will. You will survive. Or you will die…</i></blockquote><p>The investigators survived, but in another timeline, the labyrinth has a new guest.</p>"
+      "title": "结局2",
+      "body": "<p><b>结局2</b>：<i>主谋跪了下来，他的面具裂开了。鲜血从他敞开的伤口滴落到水泥地板上。\"你真的以为你能逃脱吗？\"他喘着气说。他扭曲的声音痛苦但得意。\"你真的以为……我会让你们离开这个地方吗？\"他的身体倒在地上。看到逃跑的机会，你冲向将你密封在仓库里的铁门。经过一番绝望的努力，你终于打破了挂锁，推开了沉重的门。</i></p><p><i>一阵突如其来的冷冽晚风扫过你的脸颊。你惊讶地看到米斯卡托尼克河边的木制码头。几只鸭子惊讶地嘎嘎叫着，从最近的码头游开。水拍打着河岸。你听到码头工人正在忙碌，他们的工作日即将结束，太阳在你左侧落下。走了几步后，你倒在地上。你太累、伤得太重，无法继续前行。\"那是谁？\"一个码头工人喊道。\"有人受伤了——快，我们送他们去圣玛丽医院！\"就在一个肌肉发达的男人将你抱入怀中时，你陷入了昏迷。</i></p><p><i>你醒来，意识到自己身处一个陌生的地方，完全不记得是如何到达这里的。你的肌肉软弱无力，不听使唤。你的视线模糊不清。仅仅是站起来就需要巨大的努力。你的双腿摇摇晃晃，几乎无法支撑你的体重。附近地上的一张纸条写着：</i></p><blockquote><i>问候。我把你们聚集在这里，是为了进行一项实验。把这看作是对人类意志的考验。你们会活下来。或者你们会死去……</i></blockquote><p>调查员们幸存了下来，但在另一个时间线中，迷宫迎来了一位新客人。</p>"
     },
     "resolution3": {
-      "title": "Resolution 3",
-      "body": "<p><b>Resolution 3</b>: <i>The mastermind falls to his knees, his mask cracked. Blood drips from his open wounds onto the cement floor. \"Do you really think you can kill me?\" he wheezes. His distorted voice is pained but proud. \"I am everywhere and everywhen. This vessel is but one. There are others. And if even one of them is proven right, I will never truly die.\" His body falls limply to the ground. Seeing an opportunity to escape, you rush to the iron doors sealing you in the warehouse. With a desperate effort, you are finally able to break the padlock and push open the heavy doors.</i></p><p><i>You have somehow made it out of your captor's hellish labyrinth, but his dying words haunt your thoughts. What did he mean by \"others\"? You recall the strange visions you saw in his maze, and a terrible thought seeps into your mind. The kidnapper had mentioned other groups, but you were never able to find them, and you have no idea if they made it out alive. You tell the police there are others and insist that they search the docks, but there is no trace of the warehouse you had escaped, nor of the mastermind who trapped you there…</i></p><p>The investigators survived, but Eixodolon lives on.</p>"
+      "title": "结局3",
+      "body": "<p><b>结局3</b>：<i>主谋跪了下来，他的面具裂开了。鲜血从他敞开的伤口滴落到水泥地板上。\"你真的以为你能杀死我吗？\"他喘着气说。他扭曲的声音痛苦但自豪。\"我无处不在，无时不有。这个躯壳只是其中之一。还有其他躯壳。如果其中哪怕一个被证明是正确的，我就永远不会真正死去。\"他的身体无力地倒在地上。看到逃跑的机会，你冲向将你密封在仓库里的铁门。经过一番绝望的努力，你终于打破了挂锁，推开了沉重的门。</i></p><p><i>你不知怎么地从你绑架者的地狱迷宫中逃了出来，但他临终的话语萦绕在你的思绪中。他说的\"其他躯壳\"是什么意思？你回想起在他的迷宫中看到的奇怪幻象，一个可怕的想法渗入了你的脑海。绑架者提到过其他小组，但你从未能找到他们，也不知道他们是否活着逃了出来。你告诉警察还有其他人，并坚持要求他们搜查码头，但你逃出来的仓库没有任何踪迹，那个将你困在那里的主谋也没有任何踪迹……</i></p><p>调查员们幸存了下来，但Eixodolon仍然活着。</p>"
     },
     "resolution4": {
-      "title": "Resolution 4",
-      "body": "<p><b>Resolution 4</b>: <i>The mastermind falls to his knees, his mask cracked. Blood drips from his open wounds onto the cement floor. The outline of his body twists and blurs, like a wrinkle in the fabric of space and time. \"So, the ritual has failed!\" His bitter cackle descends into a cry of pain. \"Perhaps humanity has a chance after all. This agony, this suffering! Such power is not meant for humans to wield. It is for the ones beyond!\" He gasps and wheezes, collapsing to the ground. \"Do not follow the path I followed,\" he begs, \"it leads only to… despair.\" His breathing stops.</i></p><p><i>You have somehow defeated your captor, but many questions remain. Deciding to explore the labyrinth further, you find a way to break open the iron doors leading into the other sections of the complex. To your surprise, you find no other victims trapped in the labyrinth—only signs of their struggles, and of their survival.</i></p><p><i>It takes only one solid strike to break open the padlock sealing the warehouse's iron doors. The sound of metal slamming against metal is tripled in its volume. You do not believe your kidnapper meant for you to ever leave, but somehow you have defied the odds stacked against you. You wonder if the others are opening these heavy doors at this very moment, too.</i></p><p><i>A sudden gust of cold evening air sweeps over you. You are surprised to see wooden docks on the side of the Miskatonic River. A few ducks quack in surprise and swim away from the nearest dock. Water sloshes along the shore. You hear dockworkers going about their business, their work day almost finished as the sun sets to your left. You watch the sun disappear under the horizon, and the others watch in turn.</i></p><p>The investigators win!</p>"
+      "title": "结局4",
+      "body": "<p><b>结局4</b>：<i>主谋跪了下来，他的面具裂开了。鲜血从他敞开的伤口滴落到水泥地板上。他身体的轮廓扭曲并模糊，就像时空织物中的一个褶皱。\"所以，仪式失败了！\"他苦涩的笑声变成了痛苦的叫喊。\"也许人类毕竟还有机会。这种痛苦，这种苦难！这样的力量不适合人类来掌控。它属于那些超越者！\"他喘着气，倒在地上。\"不要走我走过的道路，\"他恳求道，\"它只通向……绝望。\"他的呼吸停止了。</i></p><p><i>你不知怎么地打败了你的绑架者，但许多问题仍然悬而未决。决定进一步探索迷宫，你找到了打开通往迷宫其他部分的铁门的方法。令你惊讶的是，你在迷宫中没有发现其他受害者被困——只有他们挣扎的痕迹，以及他们生存的痕迹。</i></p><p><i>只需一次有力的击打就能打破密封仓库铁门的挂锁。金属撞击金属的声音震耳欲聋，音量放大了三倍。你不相信你的绑架者曾打算让你离开，但不知何故，你战胜了重重困难。你想知道其他人是否也在此刻打开了这些沉重的门。</i></p><p><i>一阵突如其来的冷冽晚风扫过你的脸颊。你惊讶地看到米斯卡托尼克河边的木制码头。几只鸭子惊讶地嘎嘎叫着，从最近的码头游开。水拍打着河岸。你听到码头工人正在忙碌，他们的工作日即将结束，太阳在你左侧落下。你看着太阳消失在地平线下，其他人也依次看着。</i></p><p>调查员们获胜！</p>"
     }
   },
   "tokens": {
     "easyStandard": {
-      "skull": "-1. Reveal another token.",
-      "cultist": "-3. If you fail, place 1 of your clues on your location.",
-      "tablet": "-4. If you fail, lose 2 resources.",
-      "elderThing": "-4. If you fail, discard a random card from your hand."
+      "skull": "-1。再揭示1个标记。",
+      "cultist": "-3。如果你失败，将你的1个线索放置在你的地点上。",
+      "tablet": "-4。如果你失败，失去2个资源。",
+      "elderThing": "-4。如果你失败，从你的手中随机弃置1张卡牌。"
     },
     "hardExpert": {
-      "skull": "-1. Reveal another token. If you fail, you must either take 1 damage or 1 horror.",
-      "cultist": "-3. Place 1 of your clues on your location.",
-      "tablet": "-4. Lose 2 resources.",
-      "elderThing": "-4. Discard a random card from your hand."
+      "skull": "-1。再揭示1个标记。如果你失败，你必须选择受到1点伤害或1点恐惧。",
+      "cultist": "-3。将你的1个线索放置在你的地点上。",
+      "tablet": "-4。失去2个资源。",
+      "elderThing": "-4。从你的手中随机弃置1张卡牌。"
     }
   }
 }

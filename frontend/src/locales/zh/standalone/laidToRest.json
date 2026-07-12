@@ -1,5 +1,5 @@
 {
-  "heading": "Challenge Scenario",
+  "heading": "挑战剧本",
   "specialRules": [
     {
       "title": "@:standalone.laidToRest.theSpectralEncounterDeck.title",
@@ -7,7 +7,7 @@
     },
     {
       "title": "Haunted",
-      "body": "<p class='basic'>Haunted is an ability that appears on some locations. Each time an investigator fails a skill test while investigating a location, after applying all results for that skill test, that investigator must resolve all “Haunted –” abilities on that location. A location is “haunted” for the purposes of other card effects if it has at least one “Haunted –” ability (printed or otherwise).</p>"
+      "body": "<p class='basic'>Haunted是出现在某些地点上的一种能力。每当调查员在调查一个地点时技能检定失败，在处理完该技能检定的所有结果后，该调查员必须结算该地点上的所有“Haunted –”能力。如果一个地点拥有至少一个“Haunted –”能力（印刷的或其他方式），则该地点被视为“haunted”，以用于其他卡牌效果。</p>"
     },
     {
       "title": "@:standalone.laidToRest.theBeyondAndTheSpiritDeck.title",
@@ -15,94 +15,94 @@
     },
     {
       "title": "Patrol",
-      "body": "<p class='basic'>Some enemies have the patrol keyword. During the enemy phase (in framework step 3.2), each ready, unengaged enemy with the patrol keyword moves to a connecting location along the shortest path toward the designated location (as described in parentheses next to the word patrol).</p><ul><li>If there are multiple locations that qualify as the designated location, the lead investigator may choose which location the enemy moves toward.</li><li>If an enemy with patrol would be compelled to move to a location that is blocked by a card ability, the enemy does not move.</li></ul>"
+      "body": "<p class='basic'>某些敌人带有patrol关键词。在敌人阶段（框架步骤3.2）期间，每个准备中、未交战的带有patrol关键词的敌人会沿着朝向指定地点的最短路径移动到一个连接地点（patrol后面的括号中描述了指定地点）。</p><ul><li>如果有多个地点符合指定地点的条件，主角调查员可以选择敌人朝哪个地点移动。</li><li>如果带有patrol的敌人将被强制移动到一个被卡牌能力封锁的地点，该敌人不进行移动。</li></ul>"
     }
   ],
   "theSpectralEncounterDeck": {
-    "title": "The Spectral Encounter Deck",
-    "body": "<p class='basic'>During the setup of this scenario, two encounter decks are constructed: a “standard” encounter deck and a “spectral” encounter deck. Generally speaking, whenever an investigator would interact with the encounter deck, that investigator should use the standard encounter deck.</p><p class='basic'>However, during this scenario, locations may flip over to their _Spectral_ side. While an investigator is at a location with the _Spectral_ trait, that investigator should use the spectral encounter deck instead of the standard encounter deck for all purposes, unless otherwise noted. This includes drawing cards from the encounter deck, as well as searching, looking at, revealing, or otherwise interacting with the encounter deck (or encounter discard pile) in any way. This also includes abilities that trigger when the encounter deck runs out of cards. If an effect specifically refers to the standard encounter deck or spectral encounter deck, it interacts with the specified deck regardless of the investigator’s location.</p><p class='basic'>Each of the two encounter decks has its own discard pile. Whenever an encounter card with the _Spectral_ trait would be discarded, it is placed in the discard pile for the spectral encounter deck. All other encounter cards are discarded to the discard pile for the standard encounter deck.</p>"
+    "title": "幽灵遭遇牌堆",
+    "body": "<p class='basic'>在本剧本的设置期间，需构建两个遭遇牌堆：一个“标准”遭遇牌堆和一个“幽灵”遭遇牌堆。一般而言，每当调查员与遭遇牌堆进行互动时，该调查员应使用标准遭遇牌堆。</p><p class='basic'>然而，在本剧本期间，地点可能会翻至其_Spectral_面。当调查员位于带有_Spectral_特征的地点时，该调查员应使用幽灵遭遇牌堆而非标准遭遇牌堆来进行所有目的，除非另有说明。这包括从遭遇牌堆抽牌，以及搜索、查看、揭示或以其他方式与遭遇牌堆（或遭遇弃牌堆）进行互动。这也包括当遭遇牌堆没牌时触发的能力。如果一个效果特别指代标准遭遇牌堆或幽灵遭遇牌堆，则无论调查员所在地点如何，它都会与指定的牌堆进行互动。</p><p class='basic'>两个遭遇牌堆各有一个弃牌堆。每当带有_Spectral_特征的遭遇卡将被弃置时，它被放入幽灵遭遇牌堆的弃牌堆。所有其他遭遇卡被弃置到标准遭遇牌堆的弃牌堆。</p>"
   },
   "theBeyondAndTheSpiritDeck": {
-    "title": "The Beyond and The Spirit Deck",
-    "body": "<p class='basic'>The double-sided The Beyond signature asset included in this set allows Jim Culver to attach _Ally_ assets from the spirit deck to it, as spirits. The spirit deck is a separate deck that is shuffled facedown next to The Beyond when the game begins. It is immune to all player card effects except for the forced effect on The Beyond.</p><p class='basic'>Spirits are in play but only retain their names and text boxes. Spirits do not take up any slots and do not have health or sanity values. When a unique spirit enters play, discard any assets that share its name. If an attached spirit would be discarded, it is placed on the <b>bottom</b> of the spirit deck, instead.</p>"
+    "title": "The Beyond与精灵牌堆",
+    "body": "<p class='basic'>本套牌中包含的双面The Beyond专属支援允许Jim Culver将精灵牌堆中的_Ally_支援附属于其上，作为精灵。精灵牌堆是一个单独的牌堆，在游戏开始时面朝下洗匀并放置于The Beyond旁边。它免疫所有玩家卡效果，除了The Beyond上的强制效果。</p><p class='basic'>精灵视为在场，但仅保留其名称和文本框。精灵不占用任何槽位，也没有生命值或理智值。当一个唯一的精灵进入游戏时，弃置所有与其名称相同的支援。如果一张附属的精灵将被弃置，改为将其放置于精灵牌堆的<b>底部</b>。</p>"
   },
   "tokens": {
     "easyStandard": {
-      "skull": "-X. X is 1 more than the number of copies of Unfinished Business in the victory display.",
-      "cultist": "-X. X is the number of cards attached to The Beyond.",
-      "tablet": "-X. X is the number of _Spectral_ locations in play.",
-      "elderThing": "-2. If there is a _Geist_ enemy at your location, reveal another token."
+      "skull": "-X。X比胜利区中Unfinished Business的副本数多1。",
+      "cultist": "-X。X是附属在The Beyond上的卡牌数量。",
+      "tablet": "-X。X是在场_Spectral_地点的数量。",
+      "elderThing": "-2。如果你的地点有_Geist_敌人，再揭示一个标记。"
     },
     "hardExpert": {
-      "skull": "-X. X is 2 more than the number of copies of Unfinished Business in the victory display.",
-      "cultist": "-X. X is twice the number of cards attached to The Beyond.",
-      "tablet": "-X. X is twice the number of _Spectral_ locations in play.",
-      "elderThing": "-3. If there is a _Geist_ enemy at your location, you automatically fail."
+      "skull": "-X。X比胜利区中Unfinished Business的副本数多2。",
+      "cultist": "-X。X是附属在The Beyond上的卡牌数量的两倍。",
+      "tablet": "-X。X是在场_Spectral_地点数量的两倍。",
+      "elderThing": "-3。如果你的地点有_Geist_敌人，你自动失败。"
     }
   },
   "label": {
-    "upgradeJimsTrumpet": "Upgrade Jim's Trumpet to its advanced version",
-    "downgradeFinalRhapsody": "Downgrade the advanced version of Final Rhapsody to its original version",
-    "upgradeFinalRhapsody": "Upgrade Final Rhapsody to its advanced version",
-    "downgradeJimsTrumpet": "Downgrade the advanced version of Jim's Trumpet to its original version",
-    "doNotSwap": "Do not swap"
+    "upgradeJimsTrumpet": "将Jim's Trumpet升级为其高级版本",
+    "downgradeFinalRhapsody": "将Final Rhapsody的高级版本降级为其原始版本",
+    "upgradeFinalRhapsody": "将Final Rhapsody升级为其高级版本",
+    "downgradeJimsTrumpet": "将Jim's Trumpet的高级版本降级为其原始版本",
+    "doNotSwap": "不交换"
   },
   "tooltips": {
     "jeanDevereuxSeekingClosure": {
-      "parley": "Draw a facedown card beneath Jean Devereux's location and choose a Heretic attached to The Beyond: <b>Parley.</b> Jim Culver draws the chosen Heretic, flips it, and resolves its text."
+      "parley": "在Jean Devereux所在地点下抽取一张面朝下的卡牌，并选择一张附属在The Beyond上的Heretic：<b>Parley。</b>Jim Culver抽取所选Heretic，将其翻面，并结算其文本。"
     },
     "jeanDevereuxPossessed": {
-      "parley": "<b>Parley.</b> Test {'{'}willpower{'}'} (3). This test gets +1 difficulty for each copy of Unfinished Business in the victory display. If you succeed, heal all damage from Jean Devereux and flip him (he is no longer engaged)."
+      "parley": "<b>Parley。</b>进行{'{'}willpower{'}'}(3)检定。此检定难度+1，每有一张Unfinished Business在胜利区中。如果你成功，治愈Jean Devereux的所有伤害并将其翻面（他不再交战）。"
     },
     "gatheringMists": {
-      "parley": "Spend 2{'{'}perPlayer{'}'} clues, as a group: <b>Parley.</b> You banish a spirit. Discard the top card of the Spirit deck. (Hint: Draw Heretics out of the Beyond and summon them with Jean's help!)"
+      "parley": "作为团队花费2{'{'}perPlayer{'}'}线索：<b>Parley。</b>你放逐一个精灵。弃置精灵牌堆顶部的卡牌。（提示：从The Beyond中抽取Heretic，并在Jean的帮助下召唤它们！）"
     },
     "laidToRest": {
-      "moveEnemy": "Either exhaust Jim's Trumpet, or spend 1{'{'}perPlayer{'}'} clues, as a group: Choose an enemy to move once toward Jim Culver's location.",
-      "flipLocation": "Spend 1{'{'}perPlayer{'}'} clues, as a group: Flip your location. (Group limit once per round per location.)"
+      "moveEnemy": "横置Jim's Trumpet，或作为团队花费1{'{'}perPlayer{'}'}线索：选择一个敌人，将其向Jim Culver所在地点移动一次。",
+      "flipLocation": "作为团队花费1{'{'}perPlayer{'}'}线索：翻转你的地点。（每个地点每轮团队限制一次。）"
     }
   },
   "intro": {
-    "title": "Challenge Scenario: Laid to Rest",
-    "body": "<p><i>The dead don't rest. No matter where you go, you hear them talking, whispering, weeping, screaming. Sometimes to each other, sometimes alone. They ramble on about the people they loved, or their job, or the money they hid under the floorboards before they died. Usually it's about food or drink. The dead are always hungry. Sometimes when they realize you can hear them, they crowd 'round real close and whisper in your ear. Last wishes and such. You try to help when you can, but usually the folks they want you to take care of are dead, too. You make a lot of empty promises, but at least it keeps them quiet.</i></p><p><i>It wasn't always this way. The dead started talking the day your father died in his shotgun house in the French Quarter. You saw him standing over his own body in the living room when you came home; he vanished before you could say a word. From then on, whenever you played your father's trumpet, you could hear a cacophany of voices. Some of them were human. But there were others, too. Piercing wails from inhuman lips. Gutteral cries. And a crowd of shimmering, spectral faces peering out from the shadows.</i></p><p><i>Jean helped you make sense of it all. He stopped to listen to you busking on a Bourbon Street corner and noticed the long look you gave to the ghost lying at your feet. He saw it too. Jean introduced himself as a medium and told you to meet him at his shop in Broadmoor. He told you all about the dead, and the things beyond the grave, and the price you'd pay if you kept company with 'em for too long.</i></p><p><i>It was the dead who led you to Arkham. You eke out a living playing your father's trumpet. The dead get louder when you play. Sometimes they even compliment your music. Last night, Jean found you busking outside the Clover Club, almost like the first time you met. You could tell something was wrong: his face was haggard, and he looked like he hadn't slept for days. Jean tells you that your father wants to see you, and that you need to go where the boundary between here and thereafter is thin. You tell him you know just the place. Hangman's Hill is rife with spirits. Maybe if you do them a few favors, they'll do you one in return.</i></p><p class='basic right'>Proceed to <b>Setup</b>.</p>"
+    "title": "挑战剧本：Laid to Rest",
+    "body": "<p><i>死者不得安息。无论你走到哪里，都能听到他们在说话、低语、哭泣、尖叫。有时是对彼此，有时是独自。他们喋喋不休地谈论他们爱的人，或者他们的工作，或者他们在死前藏在地板下的钱。通常是关于食物或饮料。死者总是饥饿的。有时当他们意识到你能听到他们时，他们会靠得很近，在你耳边低语。遗愿之类的。你尽力帮忙，但通常他们想让你照顾的人也已经死了。你许下很多空头承诺，但至少这能让他们安静。</i></p><p><i>并非总是如此。死者开始说话的那天，你的父亲在French Quarter的矮屋里去世了。当你回到家时，你看到他站在自己尸体上方；他还未等你开口就消失了。从那以后，每当你吹奏父亲的喇叭，你就能听到一阵嘈杂的声音。其中一些是人类的声音。但还有其他声音。来自非人嘴唇的刺耳哀嚎。喉音般的呼喊。以及一群闪烁着光芒的幽灵面孔从阴影中窥视。</i></p><p><i>Jean帮助你理解这一切。他在Bourbon Street的拐角处停下来听你街头卖艺，注意到你低头看着脚边鬼魂时的长久凝视。他也看到了。Jean自我介绍说他是个灵媒，叫你去Broadmoor他的店里见面。他告诉了你关于死者的一切，关于坟墓之外的东西，以及如果你与他们相处太久将要付出的代价。</i></p><p><i>是死者引领你来到Arkham。你靠吹奏父亲的喇叭勉强维生。死者在你演奏时变得更响亮。有时他们甚至会称赞你的音乐。昨晚，Jean发现你在Clover Club外街头卖艺，几乎就像你们第一次见面时一样。你能看出有些不对劲：他面容憔悴，看起来像是好几天没合眼了。Jean告诉你，你的父亲想见你，你需要去一个生与死之间界限薄弱的地方。你告诉他你知道正是那个地方。Hangman's Hill充斥着幽灵。也许如果你帮他们几个忙，他们也会回报你一个人情。</i></p><p class=\"basic right\">进入<b>设置</b>。</p>"
   },
   "buildSpiritDeck": {
-    "title": "Build the Spirit Deck",
-    "instructions": "Choose {count} different <strong>Ally</strong> assets (any class, level 0–2) to form Jim Culver's spirit deck.",
+    "title": "构建精灵牌堆",
+    "instructions": "选择{count}张不同的<strong>Ally</strong>支援（任意职业，等级0–2）来组成Jim Culver的精灵牌堆。",
     "counter": "{selected} / {count}",
-    "confirm": "Confirm Spirit Deck",
-    "search": "Search ally assets…",
-    "allClasses": "All",
-    "noResults": "No ally assets match your filters.",
-    "selectedHeading": "Spirit Deck"
+    "confirm": "确认精灵牌堆",
+    "search": "搜索Ally支援…",
+    "allClasses": "全部",
+    "noResults": "没有符合筛选条件的Ally支援。",
+    "selectedHeading": "精灵牌堆"
   },
   "setup": {
-    "spiritDeck": "Regardless of which version of Jim Culver is being played in this scenario, construct the spirit deck using the deckbuilding requirements on the parallel version of Jim Culver's investigator card. Put The Beyond signature asset along with the spirit deck into play in Jim Culver's play area.",
-    "gatherSets": "Gather all cards from the following encounter sets: *Laid to Rest*, *The Wages of Sin*, *Anette’s Coven*, *City of Sins*, *Inexorable Fate*, *Realm of Death*, *Trapped Spirits*, and *Witchcraft*. Each of these sets except for Laid to Rest can be found in The Circle Undone Campaign Expansion. These sets are indicated by the following icons:<section class='encounter-sets'><img src='{setImgPath}/laid-to-rest.png'/><img src='{setImgPath}/the-wages-of-sin.png'/><img src='{setImgPath}/anettes-coven.png'/><img src='{setImgPath}/city-of-sins.png'/><img src='{setImgPath}/inexorable-fate.png'/><img src='{setImgPath}/realm-of-death.png'/><img src='{setImgPath}/trapped-spirits.png'/><img src='{setImgPath}/witchcraft.png'/></section>",
-    "removeCards": "Remove the original scenario reference card, acts, agendas, and Spectral Web story assets from *The Wages of Sin* encounter set from the game. Use the new scenario reference card, acts, and agendas provided in the downloadable *Laid to Rest* encounter set when setting up the game.",
-    "placeLocations": "Randomly choose one of the two The Gallows locations, one of the two Heretics' Graves locations, and one of the two Chapel Crypt locations and put them into play, along with Chapel Attic (<span class='set-icon-font'>C</span>176a). Remove the other versions of The Gallows, Heretics' Graves, Chapel Crypt, and Chapel Attic (<span class='set-icon-font'>C</span>175a) from the game. Then, put Haunted Fields, Abandoned Chapel, and Hangman's Brook into play.",
-    "nonSpectral": "Put each location into play on its non-_Spectral_ side. *Note: Flipping a location over from one side to another during this scenario does not “reveal” the new location.*",
-    "clues": "Place clues on each location without clues until each location has at least 1{'{'}perPlayer{'}'} clues on it.",
-    "startAt": "Each investigator begins play in Hangman's Brook.",
-    "heretics": "Remove two of the Heretic enemies from the game at random. Shuffle each remaining Heretic enemy into the spirit deck, enemy side faceup.",
-    "jeanDevereux": "Spawn the double-sided Jean Devereux enemy at Hangman's Brook, (Seeking Closure) side faceup.",
-    "ravenousSpirits": "Place a Ravenous Spirit enemy facedown beneath the following locations: The Gallows, Heretics' Graves, Chapel Attic, and Chapel Crypt.",
-    "encounterDecks": "This scenario utilizes two separate encounter decks.",
-    "spectralDeck": "Separate each of the remaining cards with the _Spectral_ trait and shuffle them together to build the spectral encounter deck.",
-    "standardDeck": "Shuffle each of the remaining cards without the _Spectral_ trait together to build the standard encounter deck."
+    "spiritDeck": "无论在本剧本中使用哪个版本的Jim Culver，均使用平行版本Jim Culver调查员卡上的组牌要求来构建精灵牌堆。将The Beyond专属支援与精灵牌堆一起放入Jim Culver的游戏区域。",
+    "gatherSets": "从以下遭遇集收集所有卡牌：*Laid to Rest*、*The Wages of Sin*、*Anette's Coven*、*City of Sins*、*Inexorable Fate*、*Realm of Death*、*Trapped Spirits*和*Witchcraft*。除Laid to Rest外，这些遭遇集均可在The Circle Undone Campaign Expansion中找到。这些集由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/laid-to-rest.png'/><img src='{setImgPath}/the-wages-of-sin.png'/><img src='{setImgPath}/anettes-coven.png'/><img src='{setImgPath}/city-of-sins.png'/><img src='{setImgPath}/inexorable-fate.png'/><img src='{setImgPath}/realm-of-death.png'/><img src='{setImgPath}/trapped-spirits.png'/><img src='{setImgPath}/witchcraft.png'/></section>",
+    "removeCards": "从游戏中移除*The Wages of Sin*遭遇集中的原版剧本参考卡、Act、Agenda和Spectral Web故事支援。设置游戏时，使用可下载的*Laid to Rest*遭遇集中提供的新剧本参考卡、Act和Agenda。",
+    "placeLocations": "随机选择两个The Gallows地点之一、两个Heretics' Graves地点之一，以及两个Chapel Crypt地点之一，并将它们放入游戏，同时放入Chapel Attic（<span class='set-icon-font'>C</span>176a）。从游戏中移除其他版本的The Gallows、Heretics' Graves、Chapel Crypt和Chapel Attic（<span class='set-icon-font'>C</span>175a）。然后，将Haunted Fields、Abandoned Chapel和Hangman's Brook放入游戏。",
+    "nonSpectral": "将每个地点以其非_Spectral_面放入游戏。*注意：在本剧本期间，将地点从一面翻至另一面不会“揭示”新地点。*",
+    "clues": "在没有线索的地点上放置线索，直到每个地点上至少有1{'{'}perPlayer{'}'}个线索。",
+    "startAt": "每位调查员在Hangman's Brook开始游戏。",
+    "heretics": "随机从游戏中移除两个Heretic敌人。将每个剩余的Heretic敌人以敌人面朝上洗入精灵牌堆。",
+    "jeanDevereux": "将双面的Jean Devereux敌人在Hangman's Brook生成，(Seeking Closure)面朝上。",
+    "ravenousSpirits": "将Ravenous Spirit敌人面朝下放置于以下地点下：The Gallows、Heretics' Graves、Chapel Attic和Chapel Crypt。",
+    "encounterDecks": "本剧本使用两个独立的遭遇牌堆。",
+    "spectralDeck": "将剩余所有带有_Spectral_特征的卡牌分开，并洗匀以构建幽灵遭遇牌堆。",
+    "standardDeck": "将剩余所有不带有_Spectral_特征的卡牌洗匀，以构建标准遭遇牌堆。"
   },
   "resolutions": {
     "noResolution": {
-      "title": "No Resolution",
-      "body": "<p class='basic'>_If no resolution was reached (each investigator resigned or was defeated)_: Proceed to _Resolution 2_.</p>"
+      "title": "未达成结局",
+      "body": "<p class='basic'>_如果未达成结局（每位调查员均已撤退或被击败）_：进入_结局 2_。</p>"
     },
     "resolution1": {
-      "title": "Resolution 1",
-      "body": "<p>_Resolution 1_: Phantasmagoric shapes form and recede in the mist around you. As you take Jean's hands, the medium falls into a dead faint. In the dark, you glimpse your father's face: his laugh lines, his kind eyes, his smile. Your father is with you at last.</p><p>The moment is broken by a sudden, gasping breath as Jean awakens. Before you can react, your father's face winks out of sight, leaving you alone. Despite the knot in your stomach, you feel a sense of relief in knowing that your father was here, however briefly, and that he saw you. As you help Jean to his feet, you hear your father's voice in your ear, whispering encouragement over the riot of ghosts bickering in your ears. You hope he never goes quiet.</p><ul><li>Jim Culver earns {jimXp} experience, equal to the combined Victory X value of each enemy in the victory display.</li><li>Each other investigator earns {xp} experience, equal to the combined Victory X value of each location in the victory display.</li><li>Jim Culver may either upgrade Jim's Trumpet to its advanced version, or downgrade the advanced version of Final Rhapsody to its original version.</li></ul>"
+      "title": "结局 1",
+      "body": "<p>_结局 1_：幻影般的形状在周围的雾气中形成又退去。当你握住Jean的手时，灵媒昏倒在地。在黑暗中，你瞥见父亲的面容：他的笑纹、他慈祥的眼睛、他的微笑。你的父亲终于与你同在。</p><p>这一刻被突然的喘息声打破，Jean醒了过来。在你反应过来之前，你父亲的面容消失了，留下你独自一人。尽管胃里打了个结，但知道父亲曾经在这里，哪怕只是短暂的一瞬，并且他看到了你，你感到一丝安慰。当你扶Jean起身时，你听到父亲在你耳边低语，在嘈杂的鬼魂争吵声中给你鼓励。你希望他从不要安静下来。</p><ul><li>Jim Culver获得{jimXp}经验，等于胜利区中每个敌人的Victory X值之和。</li><li>其他每位调查员获得{xp}经验，等于胜利区中每个地点的Victory X值之和。</li><li>Jim Culver可以将Jim's Trumpet升级为其高级版本，或将Final Rhapsody的高级版本降级为其原始版本。</li></ul>"
     },
     "resolution2": {
-      "title": "Resolution 2",
-      "body": "<p>_Resolution 2_: Jean cusses as you stumble away from Hangman's Hill, head hung low. “Sorry, my friend,” he says. “The dead speak, but they don't always listen.” A mordant call from inhuman lips sweeps across the expanse, underscoring the medium's words.</p><ul><li>Jim Culver earns {jimXp} experience, equal to the combined Victory X value of each enemy in the victory display.</li><li>Each other investigator earns {xp} experience, equal to the combined Victory X value of each location in the victory display.</li><li>Jim Culver must either upgrade Final Rhapsody to its advanced version, or downgrade the advanced version of Jim's Trumpet to its original version.</li></ul>"
+      "title": "结局 2",
+      "body": "<p>_结局 2_：Jean骂骂咧咧，当你从Hangman's Hill跌跌撞撞地离开，垂头丧气。\"抱歉，我的朋友，\"他说。\"死者会开口，但他们并不总是倾听。\"一阵来自非人嘴唇的凄厉叫声横扫过广阔的空间，印证了灵媒的话。</p><ul><li>Jim Culver获得{jimXp}经验，等于胜利区中每个敌人的Victory X值之和。</li><li>其他每位调查员获得{xp}经验，等于胜利区中每个地点的Victory X值之和。</li><li>Jim Culver必须将Final Rhapsody升级为其高级版本，或将Jim's Trumpet的高级版本降级为其原始版本。</li></ul>"
     }
   }
 }

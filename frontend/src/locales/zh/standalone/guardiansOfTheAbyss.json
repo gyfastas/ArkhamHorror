@@ -1,80 +1,80 @@
 {
   "label": {
-    "lookAtExplorationDeck": "Look at the top cards of the exploration deck",
-    "lookAtEncounterDeck": "Look at the top cards of the encounter deck",
+    "lookAtExplorationDeck": "查看探索牌堆顶部的卡牌",
+    "lookAtEncounterDeck": "查看遭遇牌堆顶部的卡牌",
     "nassor": {
-      "addStrength": "Add 1 strength to the abyss",
-      "extraDamage": "Nassor deals +{count} damage and +{count} horror for this attack"
+      "addStrength": "向深渊添加 1 点强度",
+      "extraDamage": "Nassor 本次攻击造成 +{count} 伤害和 +{count} 恐惧"
     },
     "theBlackWind": {
-      "addStrength": "Add 1 strength to the abyss and add The Black Wind to the victory display.",
-      "discard": "Discard The Black Wind and draw the top card of the encounter deck to replace it. You get -1 to all skills for the remainder of this round."
+      "addStrength": "向深渊添加 1 点强度，并将 The Black Wind 加入胜利区。",
+      "discard": "弃置 The Black Wind 并抽取遭遇牌堆顶部的卡牌来替代它。在本回合剩余时间内，你的所有技能值 -1。"
     },
     "fateOfTheDreamers": {
-      "removeStrength": "Remove 2 strength from the abyss.",
-      "addStrength": "Add 2 strength to the abyss."
+      "removeStrength": "从深渊移除 2 点强度。",
+      "addStrength": "向深渊添加 2 点强度。"
     },
     "prisonersOfConquest": {
-      "freeTheCreatures": "Test {agility} (4) to free the creatures.",
-      "slayTheCreatures": "Test {combat} (4) to slay the creatures."
+      "freeTheCreatures": "进行 {agility} 检定（4）来释放这些生物。",
+      "slayTheCreatures": "进行 {combat} 检定（4）来杀死这些生物。"
     },
     "ruinsOfSarkomand": {
-      "speakToTheDenizens": "Test {intellect} (3) to speak to the almost-humanoid creatures that dwell in these ruins.",
-      "blockTheTrapdoor": "Test {combat} (3) to block the trapdoor."
+      "speakToTheDenizens": "进行 {intellect} 检定（3）来与栖息于这些废墟中的类人 creatures 交谈。",
+      "blockTheTrapdoor": "进行 {combat} 检定（3）来堵住活板门。"
     },
     "effigyOfNodens": {
-      "entreatForAid": "Test {willpower} (2) to entreat the entity depicted in this statue for aid.",
-      "overthrowTheStatue": "Test {combat} (2) to overthrow the statue."
+      "entreatForAid": "进行 {willpower} 检定（2）来向这座雕像所描绘的实体祈求援助。",
+      "overthrowTheStatue": "进行 {combat} 检定（2）来推翻雕像。"
     },
     "usurpTheNight": {
-      "proceed": "Proceed to Resolution 3",
-      "flipBack": "Flip this card back to its enemy side",
-      "acceptMercy": "Accept Xzharah's mercy and immediately resign",
-      "refuse": "Refuse"
+      "proceed": "前往结局 3",
+      "flipBack": "将此卡牌翻回其敌人面",
+      "acceptMercy": "接受 Xzharah 的怜悯并立即撤退",
+      "refuse": "拒绝"
     },
     "theHourOfJudgment": {
-      "destroyNeith": "Destroy Neith once and for all. By choosing this option, you believe those still under the curse of eternal slumber will be freed.",
-      "spareNeith": "Spare Neith and listen to what she has to say. By choosing this option, you believe you can learn more about the one Neith refers to as Xzharah."
+      "destroyNeith": "一劳永逸地消灭 Neith。选择此选项，你相信那些仍在永恒沉睡诅咒之下的人将获得自由。",
+      "spareNeith": "饶恕 Neith 并听听她要说些什么。选择此选项，你相信你可以从 Neith 称之为 Xzharah 的那位存在身上了解更多。"
     },
     "defeatingXzharah": {
-      "proceed": "Proceed to Resolution 2",
-      "flipBack": "Flip this act back to its \"a\" side"
+      "proceed": "前往结局 2",
+      "flipBack": "将此行动翻回其 \"a\" 面"
     }
   },
   "intoTheGate": {
-    "ankh": "<p>*Your Ankh amulet glows with a blinding light, causing Xzharah to recoil. \"So, Neith has abandoned us!\" Xzharah hisses.*</p>"
+    "ankh": "<p>*你的安卡护身符发出刺目的光芒，使 Xzharah 退缩。“原来如此，Neith 抛弃了我们！” Xzharah 嘶声说道。*</p>"
   },
-  "removeStrengthFromTheAbyss": "Remove 1 strength from the abyss.",
+  "removeStrengthFromTheAbyss": "从深渊移除 1 点强度。",
   "theTranslatorsEvidence": {
-    "benefit": "<p>*You bring the tablet to Dr. El Masri, and she translates it to the best of her ability. \"When the Choice is made, He shall be empowered by a thousand sacrifices from the sacred land.\" She blinks a few times, trying to process what it means. \"How many coma patients are there right now?\" she asks, wide-eyed.*</p>"
+    "benefit": "<p>*你把石板带给 El Masri 博士，她尽其所能地翻译了它。“当抉择做出之时，他将因来自圣地的一千个祭品而得到力量。”她眨了几次眼，试图理解这意味着什么。“现在有多少昏迷病人？”她瞪大眼睛问道。*</p>"
   },
   "theSupplicantsEvidence": {
-    "benefit": "<p>*You manage to corner Dr. Moore as he tries to escape the city on foot. \"Very clever,\" he admits. \"But you're already out of time. Lock me up, it doesn't matter. The dreamers will be sacrificed, and our Chosen will lead us to a new age.\" But after several hours, he is begging to be let out of the city. \"Please, the reaper is coming! Neith is coming for us all. We'll all be sacrificed, don't you understand? You and me both! All of us need to flee the city while we still can!\"*</p>"
+    "benefit": "<p>*你设法在 Moore 博士试图徒步逃离城市时堵住了他。“非常聪明，”他承认道。“但你们已经来不及了。把我关起来吧，那无所谓。梦境者们将被献祭，我们选中之子将引领我们进入一个新时代。”但几个小时后，他乞求被放出城。“求你了，收割者来了！Neith 来找我们所有人了。我们都会成为祭品，你明白吗？你和我都是！我们所有人都需要在还有时间的时候逃离这座城市！”*</p>"
   },
   "thePriestesssEvidence": {
-    "benefit": "<p>*Using the key Nadia gave you, you enter the marked residence. To your surprise, there is nobody inside - only the faint stench of rot and aged leather. The basement of the residence is littered with old books, records kept by the Brotherhood and its many agents. They will take some time to peruse, but a lead is a lead.*</p>"
+    "benefit": "<p>*使用 Nadia 给你的钥匙，你进入了那处标记的住宅。令你惊讶的是，里面空无一人——只有隐约的腐烂和旧皮革的气味。住宅的地下室里散落着旧书籍，是兄弟会及其众多代理人保存的记录。它们需要一些时间来细读，但有线索总比没有好。*</p>"
   },
   "theSalesmansEvidence": {
-    "benefit": "<p>*Farid grins wide as he scoops golden idols into his rucksack. You press him for information before he gets too excited. \"Look, they promised me wealth beyond my wildest dreams. Even I have my price, you know?\" He throws up his hands, resigned. \"Let me show you my records. I've done a lot of 'business' in the last few months. That'll point you in the right direction.\"*</p>"
+    "benefit": "<p>*Farid 咧嘴笑着，把金色神像舀进他的背包。你趁他还没太兴奋之前向他逼问情报。“听着，他们向我承诺了超乎我狂野梦想的财富。即使我也有我的价钱，你知道吧？”他举起双手，一副认命的样子。“让我给你看看我的记录。过去几个月我做了很多‘生意’。那会把你们指向正确的方向。”*</p>"
   },
   "theAssassinsEvidence": {
-    "benefit": "<p>*Despite his mortal wounds, the assassin grins wickedly. \"The Day is coming,\" he says between a fit of coughs. \"You think killing me will stop it? Fools! The Beast will devour you all!\" He cackles with his final breath, then falls silent.*</p><p>*You are quick to search his belongings before any bystanders spot the body. Among the many strange curios on his person, you find a small leather-bound journal with a cryptic inscription:*</p><p class='center'><span class='wolgast' style='line-height:1em;'>*Our tribute soaks the abyssal blade<br>A thousand souls never to wake<br>With this our Chosen shall arise<br>And the day is ever nigh!*</span></p>"
+    "benefit": "<p>*尽管身负重伤，刺客仍邪恶地咧嘴笑着。“那一天就要来了，”他在一阵咳嗽之间说道。“你以为杀了我就能阻止它？蠢货！那头野兽会把你们全部吞噬！”他最后笑了一声，然后归于沉寂。*</p><p>*你在任何路人发现尸体之前迅速搜查了他的随身物品。在他身上的众多古怪奇物中，你发现了一本小型的皮革装订日记，上面有一段神秘的铭文：*</p><p class='center'><span class='wolgast' style='line-height:1em;'>*Our tribute soaks the abyssal blade<br>A thousand souls never to wake<br>With this our Chosen shall arise<br>And the day is ever nigh!*</span></p>"
   },
   "theProfessorsEvidence": {
-    "benefit": "<p>*You set the trinket down on the professor's desk. He puts on his monocle and examines it carefully. \"Intriguing!\" he exclaims. \"This could only have come from a particular tomb in the royal crypts. Most scholars don't believe it exists.\" He rises to his feet and shakes your hand. \"Give me some time to study this further. Perhaps if we both make it out of this alive, I can resubmit my thesis,\" he says with a morbid chuckle.*</p>"
+    "benefit": "<p>*你把小饰品放在教授的桌上。他戴上单片眼镜，仔细地检查它。“有趣！”他惊呼道。“这只能来自皇家墓穴中某个特定的陵墓。大多数学者不相信它存在。”他站起身来与你握手。“给我一些时间进一步研究这个。也许如果我们都能活着走出这一切，我可以重新提交我的论文，”他带着一种病态的笑声说道。*</p>"
   },
   "rules": {
     "storyCards": {
-      "title": "Story Cards",
-      "body": "<p class='basic'>Story cards are a new cardtype in this scenario. These cards serve as an avenue for additional narrative and typically appear as the reverse side of another scenario card. When you are instructed to resolve a story card, simply read its story text and resolve its game text, if any.</p><p class='basic'>(Note: When a location or enemy that is in play is flipped over to a story card on its other side, that location or enemy is still considered to be in play while that story card is being resolved.)</p>"
+      "title": "故事卡",
+      "body": "<p class='basic'>故事卡是此场景中的一种新卡牌类型。这些卡牌作为额外叙事的一种途径，通常作为另一张场景卡牌的背面出现。当你被指示结算一张故事卡时，只需阅读其故事文本并结算其游戏文本（如果有）。</p><p class='basic'>（注意：当一个在场地点或敌人被翻转到其另一面的故事卡时，该地点或敌人在故事卡被结算期间仍被视为在场。）</p>"
     },
     "strengthOfTheAbyss": {
-      "title": "Strength of the Abyss",
-      "body": "<p class='basic'>During this scenario, resources on the scenario reference card represent the current strength of the abyss. When you are instructed to add strength to the abyss or remove strength from the abyss, adjust the number of resource tokens on the scenario reference card accordingly. The strength of the abyss has no inherent game effect on its own, though certain encounter card effects may grow stronger or change depending on the current strength of the abyss. Beware—as the abyss grows in strength, so too will the forces set against you. Should it grow too powerful, you will surely fail as Guardians of the Abyss.</p>"
+      "title": "深渊的强度",
+      "body": "<p class='basic'>在此场景中，剧本参考卡上的资源代表当前深渊的强度。当你被指示向深渊添加强度或从深渊移除强度时，相应调整剧本参考卡上的资源标记数量。深渊的强度本身没有固有的游戏效果，尽管某些遭遇卡效果可能会随着深渊强度的增强而变得更强或发生变化。当心——随着深渊强度的增长，反对你的力量也会变得更加强大。如果它变得过于强大，作为深渊守护者，你们必将失败。</p>"
     },
     "takenByTheAbyss": {
-      "title": "\"Taken by the Abyss\"",
-      "body": "<p class='basic'>If an effect states that a defeated investigator or _Ally_ asset has been \"taken by the abyss,\" that character has been afflicted by a curse which puts them in a comatose state. When an investigator or _Ally_ asset is taken by the abyss, first add 1 strength to the abyss. Then, if that card was unique, record in the campaign log that \"(card name) was taken by the abyss.\" An investigator who has been taken by the abyss is treated as if he or she was killed or driven insane. Additionally, for the remainder of the campaign, players cannot play copies of any unique _Ally_ asset who has been taken by the abyss.</p>"
+      "title": "\"被深渊吞噬\"",
+      "body": "<p class='basic'>如果一个效果表明一位被击败的调查员或 _Ally_ 支援已被“被深渊吞噬”，该角色已被一种诅咒所 afflict，使其陷入昏迷状态。当一位调查员或 _Ally_ 支援被深渊吞噬时，首先向深渊添加 1 点强度。然后，如果该卡牌是唯一的，在剧本日志中记录“（卡牌名称）被深渊吞噬了。”被深渊吞噬的调查员被视为已死亡或已发疯。此外，在战役剩余部分，玩家不能打出任何已被深渊吞噬的唯一 _Ally_ 支援的复制。</p>"
     }
   },
   "specialRules": [

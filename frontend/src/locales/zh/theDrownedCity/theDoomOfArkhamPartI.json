@@ -1,35 +1,35 @@
 {
   "blankPrintedText": "<p>空白印刷文本</p>",
-  "moveStarSpawn": "移动 a Star 生成 enemy once in any direction.",
+  "moveStarSpawn": "向任意方向移动一个Star-Spawn敌人一次。",
   "tokens": {
     "easyStandard": {
-      "skull": "-X. X is half the number of locations with no scenario cards beneath them (rounded up).",
-      "cultist": "-3. If this test fails, place 1 doom on the nearest enemy with no doom on it.",
-      "tablet": "-3. If this test fails, place 1 of your clues on your location.",
-      "elderThing": "-2. If your location is flooded, reveal another token."
+      "skull": "-X。X为下方没有冒险卡牌的地点数量的一半(向上取整)。",
+      "cultist": "-3。如果本次检定失败，在最近的没有毁灭标记的敌人上放置1个毁灭标记。",
+      "tablet": "-3。如果本次检定失败，在你的地点上放置1个你的线索。",
+      "elderThing": "-2。如果你的地点被淹没，再揭示1个标记。"
     },
     "hardExpert": {
-      "skull": "-X. X is the number of locations with no scenario cards beneath them.",
-      "cultist": "-5. If this test fails, place 1 doom on the nearest enemy with no doom on it.",
-      "tablet": "-5. If this test fails, place 1 of your clues on your location.",
-      "elderThing": "-4. If your location is flooded, reveal another token."
+      "skull": "-X。X为下方没有冒险卡牌的地点数量。",
+      "cultist": "-5。如果本次检定失败，在最近的没有毁灭标记的敌人上放置1个毁灭标记。",
+      "tablet": "-5。如果本次检定失败，在你的地点上放置1个你的线索。",
+      "elderThing": "-4。如果你的地点被淹没，再揭示1个标记。"
     }
   },
   "resolutions": {
     "xp": {
-      "bonus": "for recovering the artifacts"
+      "bonus": "因为回收了遗物"
     },
     "resolution1": {
       "title": "结局 1",
-      "body": "<p>_Resolution 1_: \"I have worked too hard to see my plans undone,\" Randall seethes. Nightmarish shapes form around the antiquarian's head and shoulders as he grasps at you weakly. Pulse pounding, you run for the shop exit and barrel out into the street. When you turn to look, the shop door has vanished yet again.</p>"
+      "body": "<p>_结局 1_: \"我辛苦准备了这么久，不能眼看计划功亏一篑，\"兰德尔咬牙切齿地说道。噩梦般的形体在这位古董商的头和肩膀周围成形，他虚弱地伸手抓向你。你心跳如鼓，奔向店铺出口，一头冲到了大街上。当你转身回望时，那店门再次消失无踪。</p>"
     },
     "resolution2": {
       "title": "结局 2",
-      "body": "<p>_Resolution 2_: \"You're too late!\" Randall wheezes, clutching his side. \"The destruction of Arkham is at hand and you are powerless to stop it.\" Tchotchkes and ancient tomes fly off the shelves and hang suspended mid-air. Your vision blurs, then you find yourself back on the street. The shop has vanished yet again.</p>"
+      "body": "<p>_结局 2_: \"你们太迟了！\"兰德尔喘着粗气，捂着肋部。\"阿卡姆的毁灭已迫在眉睫，你们无力阻止。\"小摆设和古籍从架子上飞起，悬停在半空中。你的视线模糊起来，随后你发现自己回到了大街上。那店铺再次消失无踪。</p>"
     },
     "noResolution": {
-      "title": "No 结局",
-      "body": "<p>_If no resolution was reached_: The phantom shop slips from your grasp, taking its secrets—and the antiquarian—with it. You are left empty-handed in the storm-lashed streets as the doom of Arkham draws near.</p>"
+      "title": "未达成结局",
+      "body": "<p>_如果未达成任何结局_: 幽灵店铺从你手中溜走，带走了它的秘密——以及那位古董商——一并离去。你在暴风雨肆虐的街头空手而归，而阿卡姆的厄运日益逼近。</p>"
     }
   }
 }

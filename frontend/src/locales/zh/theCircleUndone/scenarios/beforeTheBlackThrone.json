@@ -16,47 +16,47 @@
   },
   "tooltips": {
     "cosmicIngress": {
-      "ability": "Shuffle this location into the Cosmos, moving each investigator and enemy that was at this location to Cosmic Ingress"
+      "ability": "将此地点洗入宇宙，将每位位于此地点的调查员和敌人移动至宇宙入口"
     },
     "hideousPalace": {
-      "ability": "Shuffle this location into the Cosmos, moving each investigator and enemy that was at this location to Hideous Palace"
+      "ability": "将此地点洗入宇宙，将每位位于此地点的调查员和敌人移动至憎恶宫殿"
     },
     "courtOfTheGreatOldOnes": {
-      "ability": "Shuffle this location into the Cosmos, moving each investigator and enemy that was at this location to Court of the Great Old Ones"
+      "ability": "将此地点洗入宇宙，将每位位于此地点的调查员和敌人移动至旧日支配者皇廷"
     },
     "theBlackThrone": {
-      "haunted": "You must either place 1 doom on Azathoth, or Azathoth attacks you"
+      "haunted": "你必须在阿撒托斯上放置1个毁灭标记，或让阿撒托斯攻击你"
     },
     "windingGulf": {
-      "haunted": "Take 1 damage and 1 horror"
+      "haunted": "受到1点伤害和1点恐惧"
     }
   },
   "label": {
-    "nightgauntSteed": "Remove 2 resources from the scenario reference card to have each investigator begin the game with a Nightgaunt Steed story asset in play?",
-    "itMustBeDone": "It must be done.",
-    "iRefuse": "I refuse.",
-    "moveUp": "Move Up",
-    "moveDown": "Move Down",
-    "moveLeft": "Move Left",
-    "moveRight": "Move Right",
-    "moveToLeftLocation": "Move to the location to your left",
-    "moveYourLocationLeftOnce": "Move the placement of your location once to the left",
-    "connectToTheRight": "Connect to the Right",
-    "connectAbove": "Connect Above",
-    "connectBelow": "Connect Below",
+    "nightgauntSteed": "从冒险参考卡上移除2资源，让每位调查员以一张夜魇坐骑故事支援开始游戏？",
+    "itMustBeDone": "必须这么做。",
+    "iRefuse": "我拒绝。",
+    "moveUp": "向上移动",
+    "moveDown": "向下移动",
+    "moveLeft": "向左移动",
+    "moveRight": "向右移动",
+    "moveToLeftLocation": "移动到你左边的地点",
+    "moveYourLocationLeftOnce": "将你的地点摆放位置向左移动一格",
+    "connectToTheRight": "向右连接",
+    "connectAbove": "向上连接",
+    "connectBelow": "向下连接",
     "dancersMist": {
-      "choice": "Lose 2 resources and connect to an adjacent location in a direction of your choice"
+      "choice": "失去2资源，并向任意方向与一个相邻地点连接"
     },
     "flightIntoOblivion": {
-      "choice": "Take 2 horror and connect to the topmost revealed location in a direction of your choice" 
+      "choice": "受到2点恐惧，并向任意方向与最顶部的已揭示地点连接"
     },
-    "chooseWhereToConnect": "Choose where to connect",
+    "chooseWhereToConnect": "选择连接位置",
     "theBlackThrone": {
       "doom": "在阿撒托斯放置1个毁灭标记。",
       "attack": "阿撒托斯攻击你。"
     },
     "infinityOfDarkness": {
-      "choice": "Take 2 damage and connect to the bottommost revealed location in a direction of your choice"
+      "choice": "受到2点伤害，并向任意方向与最底部的已揭示地点连接"
     },
     "ultimateChaos": {
       "doom": "在阿撒托斯放置1个毁灭标记。",
@@ -67,7 +67,7 @@
       "attack": "阿撒托斯攻击你。"
     },
     "windingGulf": {
-      "move": "Move to Winding Gulf",
+      "move": "移动至蜿蜒海湾",
       "doNotMove": "在阿撒托斯放置1个毁灭标记。"
     },
     "whatMustBeDone": {
@@ -120,7 +120,7 @@
     },
     "resolution3": {
       "title": "结局 3",
-      "body": "<p>_结局 3_: 你无法容许这头怪物摧毁你所爱的一切。你找齐仪式需要的所有东西——从女巫斗篷上获取的一点幽暗精华、从你驱逐的鬼魂身上取到的一缕鬼灵迷雾，还有你钻研阿卡姆的历史所得到的的知识。你缓缓地、静静地编织着壁障，用鲜血缝入黑暗，用灵魂缝入鲜血，用缟玛瑙石缝入灵魂。这需要花上很长的时间。你完成壁障后，得到的回报是遗忘。这是一种静止与宁静，如此的纯净，如此的完美，一切干扰都无法穿透。这道壁障无法阻止阿撒托斯——实际上任何事物都做不到这一点——不过，当地球上有傻瓜呼唤其名讳，或是取用其力量的时候，这道壁障或许还能让阿撒托斯不为所动。任务完成后，你转身面对黑暗，召唤你的坐骑。是时候回家了。</p><ul><li>在剧本日志中，记录下*阿撒托斯睡着了……暂时是的*。</li><li>每位调查员取得经验值，数量等于胜利区所有卡牌的胜利X数值之和。因为拯救了世界，使世界免受吞噬，每位调查员取得5点奖励经验值。</li><li>每位调查员承受2点肉体创伤，因为其由于噩梦般的归家旅程而身受重伤。</li><li>The investigators win the campaign!</li></ul>"
+      "body": "<p>_结局 3_: 你无法容许这头怪物摧毁你所爱的一切。你找齐仪式需要的所有东西——从女巫斗篷上获取的一点幽暗精华、从你驱逐的鬼魂身上取到的一缕鬼灵迷雾，还有你钻研阿卡姆的历史所得到的的知识。你缓缓地、静静地编织着壁障，用鲜血缝入黑暗，用灵魂缝入鲜血，用缟玛瑙石缝入灵魂。这需要花上很长的时间。你完成壁障后，得到的回报是遗忘。这是一种静止与宁静，如此的纯净，如此的完美，一切干扰都无法穿透。这道壁障无法阻止阿撒托斯——实际上任何事物都做不到这一点——不过，当地球上有傻瓜呼唤其名讳，或是取用其力量的时候，这道壁障或许还能让阿撒托斯不为所动。任务完成后，你转身面对黑暗，召唤你的坐骑。是时候回家了。</p><ul><li>在剧本日志中，记录下*阿撒托斯睡着了……暂时是的*。</li><li>每位调查员取得经验值，数量等于胜利区所有卡牌的胜利X数值之和。因为拯救了世界，使世界免受吞噬，每位调查员取得5点奖励经验值。</li><li>每位调查员承受2点肉体创伤，因为其由于噩梦般的归家旅程而身受重伤。</li><li>调查员剧本胜利！</li></ul>"
     },
     "resolution4": {
       "title": "结局 4",
@@ -132,7 +132,7 @@
     },
     "resolution6": {
       "title": "结局 6",
-      "body": "<p>_结局 6_: This is it. The end of all things, and the nighted throne of the being known as Azathoth. You know there is no sense in harming it—if such a thing can even suffer harm—so you set about finding another way to prevent it from waking. You understand now that the spirits you saw in Hangman’s Hill were trying to warn you. Trying to drive you away from same path Keziah led them down so many years ago. Anette’s incantation served as this creature’s alarm, and so you shall transform it into a lullaby.</p><p>It takes ages for you to find within these vast timeless halls the spirit that knows how to reverse the incantation. And it takes even longer to drag the words from its hollow throat. But together, you speak aloud the rite that ends Keziah’s work once and for all. Azathoth slumbers once more, though you know it will not last forever. With your task complete, you turn and face the darkness, summoning your steed. It is time to go home.</p><ul><li>In your Campaign Log, record *Azathoth slumbers…for now*.</li><li>Each investigator earns experience equal to the Victory X value of each card in the victory display. Each investigator earns 5 bonus experience, as they have saved the universe from being devoured.</li><li>Each investigator suffers 1 physical trauma and 1 mental trauma, as their nightmarish work takes its toll on their bodies and minds.</li><li>The investigators win the campaign!</li></ul>"
+      "body": "<p>_结局 6_: 就是这里了。万物的终焉，那位被称为阿撒托斯的存在的暗夜王座。你知道攻击它毫无意义——如果这种存在甚至能够受到伤害的话——于是你开始寻找另一种方法来阻止它苏醒。你现在明白了，你在绞刑山看到的那些幽灵是在试图警告你。试图将你从凯夏多年前引它们走上的那条道路上赶走。安妮特的咒语曾是这头生物的闹钟，而你要将它变成一首摇篮曲。</p><p>你花了不知多久，才在这些广阔而永恒的厅堂中找到那个知道如何逆转咒语的灵魂。而从它空洞的喉咙中撬出那些话语，则花了更久的时间。但最终，你们一起大声念诵了终结凯夏作品的仪式。阿撒托斯再次陷入沉睡，虽然你知道这不会永远持续下去。任务完成后，你转身面对黑暗，召唤你的坐骑。是时候回家了。</p><ul><li>在剧本日志中，记录下*阿撒托斯睡着……暂时是的*。</li><li>每位调查员取得经验值，数量等于胜利区所有卡牌的胜利X数值之和。因为拯救了世界，使世界免受吞噬，每位调查员取得5点奖励经验值。</li><li>每位调查员承受1点肉体创伤和1点精神创伤，因为那噩梦般的工作对他们的身心造成了伤害。</li><li>调查员剧本胜利！</li></ul>"
     }
   }
 }

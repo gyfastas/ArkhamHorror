@@ -1,77 +1,77 @@
 {
   "specialRules": [
     {
-      "title": "Searching for Dad",
-      "body": "<p class='basic'>In this scenario, Wendy is searching Innsmouth for any sign of her father. The Leads deck contains each of the 6 _Suspect_ enemies and the 6 _Hideout_ locations. As _Suspect_ and _Hideout_ cards leave play, Wendy must draw new leads from the Leads deck. The objective is to empty the Leads deck before agenda 2b is reached. The fewer cards that remain in the Leads deck, the better.</p>"
+      "title": "寻找父亲",
+      "body": "<p class='basic'>在本场冒险中，温蒂正在印斯茅斯寻找她父亲的踪迹。线索牌组包含6张_嫌疑人_敌人和6张_藏身处_地点。随着_嫌疑人_和_藏身处_卡牌离场，温蒂必须从线索牌组中抽取新的线索。目标是在到达密谋2b之前抽空线索牌组。线索牌组中剩余的卡牌越少越好。</p>"
     },
     {
-      "title": "Mysterious Photo",
-      "body": "<p class='basic'>_Suspect_ and _Hideout_ cards cannot be added to the victory display except by using the double-sided Mysterious Photo story asset under Wendy's control. Its front side lets Wendy parley with _Suspect_ enemies and add clueless _Suspects_ at her location to the victory display by spending clues as a group. Its back side does the same for _Hideout_ locations via investigation. Each card added to the victory display this way improves the experience gained at the end of the scenario.</p>"
+      "title": "神秘照片",
+      "body": "<p class='basic'>_嫌疑人_和_藏身处_卡牌不能加入胜利区，除非使用温蒂控制的双面神秘照片故事支援。其正面允许温蒂与_嫌疑人_敌人谈判，并将她所在地点没有线索的_嫌疑人_通过团队花费线索加入胜利区。其背面通过调查对_藏身处_地点执行同样的操作。每以此方式加入胜利区的卡牌都会提高本场冒险结束时获得的经验值。</p>"
     }
   ],
   "tokens": {
     "easyStandard": {
-      "skull": "-X. X is half the number of _Suspect_ and _Hideout_ cards in the victory display (rounded up).",
-      "cultist": "-2. (-4 instead if you are parleying with a _Suspect_ enemy or investigating a _Hideout_ location).",
-      "tablet": "-3. If you succeed, look at the top card of the Leads deck. You may choose to shuffle the Leads deck.",
-      "elderThing": "-1. If you fail, shuffle the top card of the encounter deck into the Leads deck."
+      "skull": "-X。X为胜利区中_嫌疑人_和_藏身处_卡牌数量的一半（向上取整）。",
+      "cultist": "-2。（如果你正在与_嫌疑人_敌人谈判或调查_藏身处_地点，则改为-4）。",
+      "tablet": "-3。如果你成功，查看线索牌组顶部的卡牌。你可以选择洗切线索牌组。",
+      "elderThing": "-1。如果你失败，将遭遇牌堆顶部的卡牌洗入线索牌组。"
     },
     "hardExpert": {
-      "skull": "-X. X is the number of _Suspect_ and _Hideout_ cards in the victory display.",
-      "cultist": "-3. (-5 instead if you are parleying with a _Suspect_ enemy or investigating a _Hideout_ location).",
-      "tablet": "-4. If you succeed, look at the top card of the Leads deck. You may choose to shuffle the Leads deck.",
-      "elderThing": "-2. If you fail, shuffle the top card of the encounter deck into the Leads deck."
+      "skull": "-X。X为胜利区中_嫌疑人_和_藏身处_卡牌的数量。",
+      "cultist": "-3。（如果你正在与_嫌疑人_敌人谈判或调查_藏身处_地点，则改为-5）。",
+      "tablet": "-4。如果你成功，查看线索牌组顶部的卡牌。你可以选择洗切线索牌组。",
+      "elderThing": "-2。如果你失败，将遭遇牌堆顶部的卡牌洗入线索牌组。"
     }
   },
   "intro": {
-    "title": "Challenge Scenario: Red Tide Rising",
-    "body": "<p>People don't care about the ones who get left behind. That's the first thing you learned on the street, after you left the orphanage. You've had to fend for yourself, do whatever you can to scrape by. So far, with just your wits and the amulet Mama left you before they took her away, you've managed to survive. Occasionally, someone will show some compassion and throw a coin or two into your cup. One glorious morning, a nice lady leaving Velma's gave you her leftover sausage and eggs. But for the most part, you've only had yourself to rely on. The other street rats might be in the same boat as you, but you would hesitate to call any of them friends, save for maybe James, and that is a stretch. No—hunger, loneliness, boredom, and doubt are your best and only friends. And despite all that, it's still somehow better than the orphanage.</p><p>Then the fateful day arrived. It began like any other, with you and James working your way through Rivertown, \"collecting\" anything you might be able to sell to Oliver Thomas. The rest would surely go to Marvin's gang—a bunch of street kids who banded together to bully the rest—but there is one trinket among your earnings that sparks your eye: a photograph. Not just any photograph, but one of your father.</p><p>It is unmistakable. There is no doubt in your mind. In the photo, your father stands in front of a building you don't recognize. The sign behind him looks to be in a different language, so probably someplace far, far away. There's no way of telling how recently the photo was taken. It is worn, dirty, and nicked in several places. You turn it over and there, scrawled in familiar handwriting, you read: \"Soon the Red Tide rises. Stay safe, my little girl.\"</p><p>You beg James to tell you where the photo came from, and he claims a man in a long wool coat and a dark brown derby dropped it in your cup sometime before you ran into Marvin's gang. You set off at once, asking around to find the man in the derby. Your only lead is that he hopped on a bus near Easttown. The decrepit, unmarked bus that runs to the harbor town of Innsmouth. You scrounge up as many coins as you can and board the only bus to the old, forsaken seaport. If Dad is still out there, you have to find him. You have to!<p><p class='basic right'>Proceed to _Setup_.</p>"
+    "title": "挑战剧本：赤潮升起",
+    "body": "<p>人们不在乎那些被抛下的人。这是你离开孤儿院后在街上学到的第一件事。你不得不自力更生，想尽办法勉强度日。到目前为止，仅凭你的智慧和母亲在他们带走她之前留给你的护身符，你设法活了下来。偶尔，有人会发发善心，往你的杯子里扔一两个硬币。一个美好的早晨，一位从维尔玛餐厅出来的好心女士把剩下的香肠和鸡蛋给了你。但大多数情况下，你只能依靠自己。其他街头流浪儿可能和你处境相同，但你很难称他们为朋友，也许除了詹姆斯，但这也很勉强。不——饥饿、孤独、无聊和怀疑是你最好也是唯一的朋友。尽管如此，不知怎的，这仍然比孤儿院要好。</p><p>然后，命运之日到来了。它像其他任何一天一样开始，你和詹姆斯在河滨区穿行，\"收集\"任何你可能卖给奥利弗·托马斯的东西。其余的东西肯定会归马文的手下所有——一群抱团欺负其他孩子的街头小混混——但你的收获中有一件小饰品吸引了你的目光：一张照片。不只是一张照片，而是你父亲的照片。</p><p>毫无疑问。你心中十分确定。在照片中，你的父亲站在一座你不认识的建筑物前。他身后的招牌看起来是另一种语言，所以可能在很远很远的地方。无法判断这张照片是多久前拍的。它破旧、肮脏，还有好几处缺口。你把它翻过来，那里用你熟悉的笔迹潦草地写着：\"赤潮即将升起。保重，我的小女儿。\"</p><p>你恳求詹姆斯告诉你照片是从哪里来的，他声称一个穿长羊毛大衣、戴深棕色圆顶礼帽的男人在那天早上你遇到马文的手下之前，把它扔进了你的杯子。你立刻出发，四处打听戴圆顶礼帽的男人的下落。你听说他在码头区被一个当地帮派追赶。你追了上去，但他似乎已经消失了。没有他的踪迹。你带着沉重的心情回到你通常的街角，手里紧握着那张照片。</p><p>那天晚上，你梦见海浪拍打着阿卡姆的街道，海水血红，吞噬了一切。你醒来时，决心比以往任何时候都更坚定。你必须找到他。你必须找到你的父亲。</p>"
   },
   "setup": {
-    "gatherSets": "Gather all cards from the following encounter sets: *Red Tide Rising*, *The Vanishing of Elina Harper*, *Agents of Dagon*, *Fog over Innsmouth*, *The Locals*, *Chilling Cold*, *Locked Doors*, *Nightgaunts*, and *The Midnight Masks*.<section class='encounter-sets'><img src='{setImgPath}/red-tide-rising.png' /><img src='{setImgPath}/disappearance-of-elina-harper.png' /><img src='{setImgPath}/agents-of-dagon.png' /><img src='{setImgPath}/fog-over-innsmouth.png' /><img src='{setImgPath}/locals.png' /><img src='{setImgPath}/chilling-cold.png' /><img src='{setImgPath}/locked-doors.png' /><img src='{setImgPath}/nightgaunts.png' /><img src='{setImgPath}/midnight-masks.png' /></section>",
-    "midnightMasks": "When gathering *The Midnight Masks* encounter set, only gather the five treachery cards (2x False Lead and 3x Hunting Shadow). Do not gather any of the other cards from that encounter set.",
-    "scenarioReference": "Remove the scenario reference card from *The Vanishing of Elina Harper* encounter set from the game. Use the new scenario reference card provided in the *Red Tide Rising* encounter set.",
-    "actAgendaDeck": "Remove all of the acts and agendas from *The Vanishing of Elina Harper* encounter set from the game. Build the act and agenda decks using only the new act and agenda cards provided in the *Red Tide Rising* encounter set.",
-    "placeLocations": "Put the following locations into play: Innsmouth Square, Marsh Refinery, Innsmouth Harbour, Fish Street Bridge, First National Grocery, Gilman House, and The Little Bookshop.",
-    "leadsDeck": "Prepare the Leads deck: find the 6 unique enemies with the _Suspect_ trait and the 6 single-sided locations with the _Hideout_ trait, and shuffle these 12 cards together to form the Leads deck. Place it near the scenario reference card.",
-    "drawLead": "Draw the top card of the Leads deck, resolving its revelation ability. If it is a location, Wendy Adams begins play at that location. If it is an enemy, Wendy Adams begins play at that enemy's location. Each other investigator begins play at Innsmouth Square.",
-    "setAsideMonsters": "Set each of the following _Monster_ enemies aside, out of play: Winged One and both copies of Hunting Nightgaunt.",
-    "setAsideAngryMob": "Set Angry Mob aside, out of play.",
-    "adjustments": "Depending on the number of investigators (treat the number of investigators as 1 higher if playing Hard difficulty, and 2 higher if playing Expert): 2 investigators, begin with 1 doom on agenda 1; 3 investigators, begin with 2 doom on agenda 1; 4 investigators, shuffle 1 random set-aside _Monster_ enemy into the Leads deck.",
-    "removeStoryAssets": "Remove the Thomas Dawson and Elina Harper story assets from the game.",
-    "mysteriousPhoto": "Put the double-sided Mysterious Photo story asset into play, under the control of Wendy Adams. Wendy Adams may choose which side it enters play on. Mysterious Photo cannot leave play except if Wendy Adams is eliminated.",
-    "shuffleRemainder": "Shuffle the remainder of the encounter cards to build the encounter deck."
+    "gatherSets": "收集以下遭遇集中的所有卡牌：<em>赤潮升起</em>、<em>艾莉娜·哈珀的失踪</em>、<em>达贡的代理人</em>、<em>印斯茅斯迷雾</em>、<em>当地人</em>、<em>刺骨寒冷</em>、<em>锁上的门</em>、<em>夜魇</em>和<em>午夜面具</em>。<section class='encounter-sets'><img src='{setImgPath}/red-tide-rising.png' /><img src='{setImgPath}/disappearance-of-elina-harper.png' /><img src='{setImgPath}/agents-of-dagon.png' /><img src='{setImgPath}/fog-over-innsmouth.png' /><img src='{setImgPath}/locals.png' /><img src='{setImgPath}/chilling-cold.png' /><img src='{setImgPath}/locked-doors.png' /><img src='{setImgPath}/nightgaunts.png' /><img src='{setImgPath}/midnight-masks.png' /></section>",
+    "midnightMasks": "收集<em>午夜面具</em>遭遇集时，只收集5张诡计卡牌（2张错误线索和3张猎影）。不要收集该遭遇集中的其他卡牌。",
+    "scenarioReference": "将<em>艾莉娜·哈珀的失踪</em>遭遇集中的剧本参考卡从游戏中移除。使用<em>赤潮升起</em>遭遇集中提供的新剧本参考卡。",
+    "actAgendaDeck": "将<em>艾莉娜·哈珀的失踪</em>遭遇集中的所有行动和密谋从游戏中移除。仅使用<em>赤潮升起</em>遭遇集中提供的新行动和密谋卡牌构建行动和密谋牌组。",
+    "placeLocations": "将以下地点放置入场：印斯茅斯广场、沼泽精炼厂、印斯茅斯港、鱼街桥、第一国家杂货店、吉尔曼之家和小书店。",
+    "leadsDeck": "准备线索牌组：找出6张带有_嫌疑人_特性的唯一敌人和6张带有_藏身处_特性的单面地点，将这12张卡牌一起洗匀形成线索牌组。将其放置在剧本参考卡旁边。",
+    "drawLead": "抽取线索牌组顶部的卡牌，结算其显现能力。如果它是地点，温蒂·亚当斯在该地点开始游戏。如果它是敌人，温蒂·亚当斯在该敌人的地点开始游戏。每位其他调查员在印斯茅斯广场开始游戏。",
+    "setAsideMonsters": "将以下_怪物_敌人各放置一旁，移出游戏：翼人和两张猎杀夜魇。",
+    "setAsideAngryMob": "将暴民放置一旁，移出游戏。",
+    "adjustments": "根据调查员数量（如果在困难难度下进行游戏，将调查员数量视为增加1人；如果在专家难度下进行游戏，将调查员数量视为增加2人）：2名调查员，在密谋1上放置1个毁灭标记；3名调查员，在密谋1上放置2个毁灭标记；4名调查员，将1张随机放置一旁的_怪物_敌人洗入线索牌组。",
+    "removeStoryAssets": "将托马斯·道森和艾莉娜·哈珀故事支援从游戏中移除。",
+    "mysteriousPhoto": "将双面神秘照片故事支援放置入场，由温蒂·亚当斯控制。温蒂·亚当斯可以选择其入场时哪面朝上。除非温蒂·亚当斯被消灭，否则神秘照片不能离场。",
+    "shuffleRemainder": "将其余遭遇卡牌洗匀构建遭遇牌堆。"
   },
   "label": {
-    "mysteriousPhotoSuspects": "Mysterious Photo enters play with its _Suspect_ side faceup",
-    "mysteriousPhotoHideouts": "Mysterious Photo enters play with its _Hideout_ side faceup",
-    "flipMysteriousPhoto": "Flip Mysterious Photo over",
-    "shuffleLeadsDeck": "Shuffle the Leads deck",
-    "doNotShuffleLeadsDeck": "Do not shuffle the Leads deck"
+    "mysteriousPhotoSuspects": "神秘照片以_嫌疑人_面朝上入场",
+    "mysteriousPhotoHideouts": "神秘照片以_藏身处_面朝上入场",
+    "flipMysteriousPhoto": "翻转神秘照片",
+    "shuffleLeadsDeck": "洗切线索牌组",
+    "doNotShuffleLeadsDeck": "不要洗切线索牌组"
   },
   "resolutions": {
     "noResolution": {
-      "title": "No Resolution",
-      "body": "<p>If no resolution was reached because each investigator resigned: Proceed to _Resolution 1_.</p><p>If no resolution was reached because each investigator was defeated: Proceed to _Resolution 2_.</p>"
+      "title": "未达成结局",
+      "body": "<p>如果未达成结局是因为每位调查员都撤退了：进入_结局1_。</p><p>如果未达成结局是因为每位调查员都被击败了：进入_结局2_。</p>"
     },
     "resolution1": {
-      "title": "Resolution 1",
-      "body": "<p>_Resolution 1:_ You didn't find Dad, but you were able to find the next best thing: the man in the brown derby. You approach casually, hoping he'll ignore you like everyone else tends to do, so you can confront him. You follow him into a dark alley and immediately realize he's leading you somewhere hidden away from prying eyes. \"Didn't think you'd follow me,\" he says once you're alone.</p><p>The questions come pouring out of you. Does he know your father? Where is he? Why the photo? What is the Red Tide? But he simply holds up a finger to his lips. \"Shhh, kid. You're gonna get me killed.\" He sighs, removes his cap, and runs his trembling fingers through oily hair. \"Look, all I can tell you is...your Dad, he fell in with some bad people. Some real scary people. But he wanted out. And the only way out...\" he grimaces and shakes his head. \"You gotta understand. He can't come home. You'd be in danger. So would he. But...he still wanted you to know that he loves you. So...\"</p><p>You wipe a stray tear that threatens to crawl down your cheek. The man looks terrified. He's either a world-class actor, or he's telling the truth. You ask him one last question—who are the bad people Dad fell in with?—but the moment you ask, he shakes his head and backs away. \"I've already said too much!\" is the last thing he says before he flees.</p><ul><li>Ignore the Victory X value of each _Suspect_ and _Hideout_ card in the victory display. Instead, Wendy Adams earns 1 experience for each card in the victory display beyond the 3rd, and each other investigator earns 1 experience for each card in the victory display beyond the 5th.</li><li>If Wendy Adams was defeated, she must either upgrade Abandoned and Alone to its advanced version, or downgrade the advanced version of Wendy's Amulet to its original version.</li><li>If Wendy Adams was not defeated, she may either upgrade Wendy's Amulet to its advanced version, or downgrade the advanced version of Abandoned and Alone to its original version.</li></ul>"
+      "title": "结局1",
+      "body": "<p>_结局1_：你没有找到爸爸，但你找到了次好的东西：戴棕色圆顶礼帽的男人。你漫不经心地走近，希望他会像其他人一样无视你，这样你就可以与他对质。你跟着他走进一条黑暗的小巷，立刻意识到他正在带你去一个远离窥视的地方。\"没想到你会跟来，\"你们独处时他说道。</p><p>问题如洪水般涌出。他认识你父亲吗？他在哪里？为什么有那张照片？赤潮是什么？但他只是把一根手指举到嘴唇前。\"嘘，孩子。你会害死我的。\"他叹了口气，摘下帽子，用颤抖的手指梳理油腻的头发。\"听着，我只能告诉你……你爸爸，他结交了一些坏人。一些非常可怕的人。但他想脱身。而唯一的出路……\"他做了个鬼脸，摇了摇头。\"你得明白。他不能回家。你会有危险。他也会。但是……他还是想让你知道，他爱你。所以……\"</p><p>你擦掉一滴即将滑落脸颊的眼泪。那个男人看起来很害怕。他要么是世界级的演员，要么他说的是实话。你最后问了一个问题——爸爸结交的坏人是谁？——但你一问，他就摇了摇头，往后退。\"我已经说得太多了！\"是他逃走前说的最后一句话。</p><ul><li>忽略胜利区中每张_嫌疑人_和_藏身处_卡牌的Victory X值。改为温蒂·亚当斯获得1点经验（胜利区中超过第3张的每张卡牌），每位其他调查员获得1点经验（胜利区中超过第5张的每张卡牌）。</li><li>如果温蒂·亚当斯被击败，她必须将孤独遗弃升级为其进阶版本，或将温蒂的护身符的进阶版本降级为其原始版本。</li><li>如果温蒂·亚当斯未被击败，她可以将温蒂的护身符升级为其进阶版本，或将孤独遗弃的进阶版本降级为其原始版本。</li></ul>"
     },
     "resolution2": {
-      "title": "Resolution 2",
-      "body": "<p>_Resolution 2:_ You wait for your pursuers to round the corner before making your way stealthily back to the bus stop and getting on the next bus to Arkham. You crumple the sides of Dad's photo in anger. A stray teardrop trails down your cheek. You still have no real leads. Who was the man in the derby and the wool coat that morning? What have you gotten yourself mixed up with? But, glancing once more at the photo, one hope still lingers in your mind: Dad is alive. He has to be.</p><ul><li>Ignore the Victory X value of each _Suspect_ and _Hideout_ card in the victory display. Instead, Wendy Adams earns 1 experience for each card in the victory display beyond the 3rd, and each other investigator earns 1 experience for each card in the victory display beyond the 5th.</li><li>Wendy Adams must either upgrade Abandoned and Alone to its advanced version, or downgrade the advanced version of Wendy's Amulet to its original version.</li></ul>"
+      "title": "结局2",
+      "body": "<p>_结局2_：你等待追捕者转过街角，然后悄然回到公交站，乘坐下一班前往阿卡姆的公交车。你愤怒地将爸爸照片的边缘揉皱。一滴眼泪顺着脸颊滑落。你仍然没有真正的线索。那天早上戴圆顶礼帽和羊毛大衣的男人是谁？你让自己卷入了什么？但是，再次瞥了一眼照片，一个希望仍然萦绕在你的脑海中：爸爸还活着。他必须活着。</p><ul><li>忽略胜利区中每张_嫌疑人_和_藏身处_卡牌的Victory X值。改为温蒂·亚当斯获得1点经验（胜利区中超过第3张的每张卡牌），每位其他调查员获得1点经验（胜利区中超过第5张的每张卡牌）。</li><li>温蒂·亚当斯必须将孤独遗弃升级为其进阶版本，或将温蒂的护身符的进阶版本降级为其原始版本。</li></ul>"
     },
     "xp": {
-      "wendy": "Victory display (1 experience for each card beyond the 3rd)",
-      "other": "Victory display (1 experience for each card beyond the 5th)"
+      "wendy": "胜利区（超过第3张的每张卡牌获得1点经验）",
+      "other": "胜利区（超过第5张的每张卡牌获得1点经验）"
     },
     "label": {
-      "upgradeWendysAmulet": "Upgrade Wendy's Amulet to its advanced version",
-      "downgradeWendysAmulet": "Downgrade the advanced version of Wendy's Amulet to its original version",
-      "upgradeAbandonedAndAlone": "Upgrade Abandoned and Alone to its advanced version",
-      "downgradeAbandonedAndAlone": "Downgrade the advanced version of Abandoned and Alone to its original version",
-      "doNotSwap": "Do not swap any cards"
+      "upgradeWendysAmulet": "将温蒂的护身符升级为其进阶版本",
+      "downgradeWendysAmulet": "将温蒂的护身符的进阶版本降级为其原始版本",
+      "upgradeAbandonedAndAlone": "将孤独遗弃升级为其进阶版本",
+      "downgradeAbandonedAndAlone": "将孤独遗弃的进阶版本降级为其原始版本",
+      "doNotSwap": "不交换任何卡牌"
     }
   }
 }

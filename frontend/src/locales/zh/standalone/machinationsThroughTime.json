@@ -1,91 +1,91 @@
 {
   "intro": {
-    "title": "Machinations Through Time",
-    "body": "<p><i>\"The sciences, each straining in its own direction, have hitherto harmed us little; but some day the piecing together of dissociated knowledge will open up such terrifying vistas of reality, and of our frightful position therein, that we shall either go mad from the revelation or flee from the deadly light into the peace and safety of a new dark age.\"</i><br/>– H.P. Lovecraft, The Call of Cthulhu</p><p>The newspaper headline reads, \"Local scientists win Nobel Prize!\" Below it, two elderly physicists are pictured standing proudly in front of a large telescope. You glance at the newspaper's date, your jaw agape. This issue of the Arkham Advertiser is dated December 5, 1956. But how is this possible?</p><p>Surprised and curious, you eagerly read the entire newspaper and learn of two remarkable scientists, Thomas Corrigan and Mary Zielinski, and their journey to winning a Nobel Prize in physics. Over the years, their research progressed with success after success, culminating in the discovery of teleportation. They published their remarkable findings on February 23, 1955, to much acclaim. And now—or rather, thirty years from now—they are being awarded with the Nobel Prize in Physics.</p><p>Though suspect, your intuition tells you this mysterious newspaper is real. In awe of the future notoriety you go to Miskatonic University to meet them. However, you're informed they are not affiliated with the University and, tragically, both of them disappeared years ago.</p><p>Unbeknownst to the rest of the world, a momentous change has occurred. Prominent scientists have vanished without a trace. Notable inventions have become un-invented. A historic discovery has suddenly been undiscovered. Humanity may never be the same.</p><p>Within the portals that riddle Arkham lies the realm of Tindalos, where countless suspended paths, angular and curved, above and below, wind away in all directions. Prowling along these paths are malevolent minions: ghastly satyrs and Hounds of Tindalos, among other monstrosities. The beasts are eager to savage their prey, or, perhaps worse, abduct and imprison them in Tindalos.</p><p>There has been a distortion in time, and its effects have rippled across the ensuing years. These scientists are two such unfortunate souls, and you'll have to find them and repair the broken timeline. Just remember: traveling through time may cause unintended consequences, some of which will have severe repercussions.</p><p class='basic'>If you are playing in *Single Group Mode*, proceed to _Setup for Single Group Mode_.</p><p class='basic'>If you are playing in *Epic Multiplayer Mode*, proceed to _Setup for Epic Multiplayer Mode_.</p>"
+    "title": "穿越时空的阴谋",
+    "body": "<p><i>\"迄今为止，各门科学在各自的方向上奋力前行，对我们造成的伤害甚微；但总有一天，那些零散的知识会被拼凑在一起，打开如此可怕的现实景象，以及我们在其中所处的可怕位置，以至于我们要么因启示而发疯，要么逃离那致命的光芒，进入新黑暗时代的和平与安全。\"</i><br/>——H.P.洛夫克拉夫特，《克苏鲁的呼唤》</p><p>报纸头条写着：\"本地科学家获得诺贝尔奖！\"其下，两位年迈的物理学家骄傲地站在一台大型望远镜前。你瞥了一眼报纸的日期，下巴惊得合不拢。这期阿卡姆广告报标注的日期是1956年12月5日。但这怎么可能？</p><p>惊讶而好奇，你急切地阅读了整份报纸，了解到两位杰出的科学家——托马斯·科里根和玛丽·齐林斯基——以及他们获得诺贝尔物理学奖的历程。多年来，他们的研究取得了一次又一次的成功，最终发现了传送技术。他们于1955年2月23日发表了引人注目的研究成果，获得了广泛赞誉。而现在——或者说，三十年后——他们被授予诺贝尔物理学奖。</p><p>尽管可疑，但你的直觉告诉你这份神秘的报纸是真实的。怀着对未来声名的敬畏，你前往密斯卡托尼克大学去见他们。然而，你被告知他们与大学没有隶属关系，而且，不幸的是，他们都在多年前失踪了。</p><p>在世人不知情的情况下，一场巨变已经发生。杰出的科学家们消失得无影无踪。著名的发明变成了未发明。一项历史性的发现突然被未发现。人类可能永远不会再一样了。</p><p>在遍布阿卡姆的传送门中，隐藏着廷达罗斯之境，那里无数悬浮的路径，有角度的也有弯曲的，上下交错，向四面八方延伸。在这些路径上游荡着邪恶的仆从：可怕的半人羊……</p>"
   },
   "setup": {
-    "gatherSets": "Gather all cards from the <i>Machinations Through Time</i> and <i>Single Group Mode</i> encounter sets.",
-    "placeLocations": "Put the Tindalos location into play, using the side with the <i>Single Group Mode</i> encounter set icon. Put the remaining fourteen locations into play.",
-    "corriganIndustries": "Set the Corrigan Industries location aside, out of play.",
-    "startAt": "Each investigator begins play at Tindalos.",
-    "nobleLegacy": "Put the A Noble Legacy (Past), A Noble Legacy (Present), and A Noble Legacy (Future) story cards into play, one at a time, and resolve the <b>Setup</b> text on each of them.",
-    "machination": "Choose one of the three <b>Machination</b> story cards at random, put it into play, and resolve its <b>Setup</b> text. Remove the other two <b>Machination</b> story cards from the game.",
-    "plot": "Choose one of the three <b>Plot</b> story cards at random, put it into play, and resolve its <b>Setup</b> text. Remove the other two <b>Plot</b> story cards from the game.",
-    "doom": "Add 1 doom per investigator to agenda 1a. Then, if you are not playing on Standard difficulty, check the difficulty level: if it is Easy difficulty, remove 1 doom from agenda 1a; if it is Hard difficulty, add 1 doom to agenda 1a; if it is Expert difficulty, add 2 doom to agenda 1a."
+    "gatherSets": "收集<em>穿越时空的阴谋</em>和<em>单人模式</em>遭遇集中的所有卡牌。",
+    "placeLocations": "将廷达罗斯地点以带有<em>单人模式</em>遭遇集图标的一面朝上放置入场。将其余十四个地点放置入场。",
+    "corriganIndustries": "将科里根工业地点放置一旁，移出游戏。",
+    "startAt": "每位调查员在廷达罗斯开始游戏。",
+    "nobleLegacy": "将高贵的遗产（过去）、高贵的遗产（现在）和高贵的遗产（未来）故事卡牌依次放置入场，并结算每张卡牌上的<b>设置</b>文本。",
+    "machination": "随机选择三张<b>阴谋</b>故事卡牌中的一张，将其放置入场，并结算其<b>设置</b>文本。将另外两张<b>阴谋</b>故事卡牌从游戏中移除。",
+    "plot": "随机选择三张<b> plot </b>故事卡牌中的一张，将其放置入场，并结算其<b>设置</b>文本。将另外两张<b> plot </b>故事卡牌从游戏中移除。",
+    "doom": "在密谋1a上放置每名调查员1个毁灭标记。然后，如果你不是在标准难度下进行游戏，检查难度等级：如果是简单难度，从密谋1a上移除1个毁灭标记；如果是困难难度，在密谋1a上增加1个毁灭标记；如果是专家难度，在密谋1a上增加2个毁灭标记。"
   },
   "tokens": {
     "easyStandard": {
-      "skull": "-X. X is 1 plus the number of story cards in the victory display.",
-      "cultist": "-1. If you are at Tindalos, you automatically fail.",
-      "tablet": "-2 (-4 instead if a {trait:\"Scientist\"} asset is at your location).",
-      "elderThing": "-3. If you fail, deal 1 damage or 1 horror to an {trait:\"Ally\"} asset at your location."
+      "skull": "-X。X为1加上胜利区中故事卡牌的数量。",
+      "cultist": "-1。如果你在廷达罗斯，你自动失败。",
+      "tablet": "-2（如果{trait:\"Scientist\"}支援在你所在地点，则改为-4）。",
+      "elderThing": "-3。如果你失败，对{trait:\"Ally\"}支援造成1点伤害或1点恐惧。"
     },
     "hardExpert": {
-      "skull": "-X. X is 2 plus the number of story cards in the victory display.",
-      "cultist": "-2. If you are at Tindalos, you automatically fail.",
-      "tablet": "-3 (-6 instead if a {trait:\"Scientist\"} asset is at your location).",
-      "elderThing": "-4. If you fail, deal 1 damage or 1 horror to an {trait:\"Ally\"} asset at your location."
+      "skull": "-X。X为2加上胜利区中故事卡牌的数量。",
+      "cultist": "-2。如果你在廷达罗斯，你自动失败。",
+      "tablet": "-3（如果{trait:\"Scientist\"}支援在你所在地点，则改为-6）。",
+      "elderThing": "-4。如果你失败，对{trait:\"Ally\"}支援造成1点伤害或1点恐惧。"
     }
   },
   "label": {
     "oMalleysWatchShop": {
-      "placeTime": "Exhaust Thomas Corrigan to place 1 resource on the {trait:\"Present\"} Tick-Tock Club, as time"
+      "placeTime": "消耗托马斯·科里根，在{trait:\"Present\"}滴答俱乐部上放置1个资源，作为时间"
     },
     "tickTockClub": {
-      "placeTime": "Exhaust Thomas Corrigan to place 1 resource on the {trait:\"Future\"} Tick-Tock Club, as time"
+      "placeTime": "消耗托马斯·科里根，在{trait:\"Future\"}滴答俱乐部上放置1个资源，作为时间"
     },
     "oldSadieSheldon": {
-      "payTheDebt": "Spend 3 resources per investigator, as a group, to add Old Sadie Sheldon to the victory display"
+      "payTheDebt": "团队共同每名调查员花费3个资源，将老萨迪·谢尔顿加入胜利区"
     },
     "mobTroubles": {
-      "searchDiscard": "Search the encounter discard pile for a Sheldon Gang enemy and add it to the victory display",
-      "searchDeck": "Search the encounter deck for a Sheldon Gang enemy and add it to the victory display"
+      "searchDiscard": "在遭遇弃牌堆中搜寻一张谢尔顿帮敌人，并将其加入胜利区",
+      "searchDeck": "在遭遇牌堆中搜寻一张谢尔顿帮敌人，并将其加入胜利区"
     },
     "uneasyAlliance": {
-      "test": "Test {'{'}intellect{'}'} (4). If you succeed, place 1 more of your clues on Edwin Bennet"
+      "test": "进行{intellect}（4）检定。如果你成功，将1个额外线索放置在埃德温·贝内特上"
     },
     "vanishingHistory": {
-      "discardItem": "Discard a non-story {trait:\"Item\"} asset you control",
-      "discardCards": "Choose and discard 3 non-weakness cards from your hand"
+      "discardItem": "弃置你控制的一张非故事{trait:\"Item\"}支援",
+      "discardCards": "选择并弃置你手中的3张非弱点卡牌"
     },
     "dimensionalBeamMachine": {
-      "investigator": "Move an investigator at your location to any revealed location",
-      "enemy": "Move a non-{trait:\"Elite\"} enemy at your location to any revealed location"
+      "investigator": "将一位在你所在地点的调查员移动到任意已揭示地点",
+      "enemy": "将一位非{trait:\"Elite\"}敌人移动到你所在地点"
     }
   },
   "resolutions": {
     "noResolution": {
-      "title": "No Resolution",
-      "body": "<p><i>Countless Hounds burst through the portals and angles of space, cornering you. Bewildered and terrified, you stare down your demise...</i></p><ul><li>Each remaining investigator in all eras is defeated and suffers 1 mental trauma.</li><li>If the Edwin Bennet asset is in play in any era, proceed to <b>Resolution 2</b>.</li><li>If the Edwin Bennet enemy is in play in any era, proceed to <b>Resolution 3</b>.</li><li>Otherwise, proceed to <b>Resolution 4</b>.</li></ul>"
+      "title": "未达成结局",
+      "body": "<p><i>无数猎犬从空间的传送门和角度中冲出，将你逼入绝境。困惑而恐惧，你凝视着自己的末日……</i></p><ul><li>所有时代中剩余的每位调查员被击败并承受1点精神创伤。</li><li>如果埃德温·贝内特支援在任何时代处于游戏中，进入<b>结局2</b>。</li><li>如果埃德温·贝内特敌人在任何时代处于游戏中，进入<b>结局3</b>。</li><li>否则，进入<b>结局4</b>。</li></ul>"
     },
     "resolution1": {
-      "title": "Resolution 1",
-      "body": "<p><i>The discoveries of Thomas Corrigan and Mary Zielinski are highly influential to the advancement of the Sciences. With their help, you're able to seal all portals leading to Tindalos from Arkham, and Edwin Bennet and his machinations are no longer a threat to the world. You purchase a copy of the newspaper depicting the two scientists, and realization strikes you: there is still one thing left to do. You fire up the machine and place the newspaper on the platform. You have to close the loop, or all of this will have been in vain...</i></p><ul><li>For each of the following assets that are in play (Nikola Tesla, Ezra Graves, and Dimensional Beam Machine), any one investigator may choose to add that asset to their deck. It does not count toward that investigator's deck size.</li><li>Each investigator earns experience equal to the Victory X value of each card in the victory display.</li></ul>"
+      "title": "结局1",
+      "body": "<p><i>托马斯·科里根和玛丽·齐林斯基的发现对科学的进步具有深远影响。在他们的帮助下，你成功封印了所有从阿卡姆通往廷达罗斯的传送门，埃德温·贝内特和他的阴谋对世界不再构成威胁。你买了一份刊登这两位科学家的报纸，突然意识到：还有一件事要做。你启动机器，将报纸放在平台上。你必须闭环，否则一切都将徒劳……</i></p><ul><li>以下每张处于游戏中的支援（尼古拉·特斯拉、埃兹拉·格雷夫斯和维度光束机），任意一位调查员可以选择将其加入自己的牌组。它不计入该调查员的牌组大小。</li><li>每位调查员获得等同于胜利区中每张卡牌Victory X值的经验值。</li></ul>"
     },
     "resolution2": {
-      "title": "Resolution 2",
-      "body": "<p><i>Against all odds, you manage to escape the clutches of the beasts, but with them pursuing you, it is impossible for you to repair the broken timeline. Hope is not forsaken. Although leery, you place your trust in Edwin Bennet to repair all that was broken. He has the ability, but does he have the integrity?</i></p><ul><li>For each of the following assets that are in play (Nikola Tesla, Ezra Graves, and Dimensional Beam Machine), any one investigator may choose to add that asset to their deck. It does not count toward that investigator's deck size.</li><li>Each investigator earns experience equal to the Victory X value of each card in the victory display.</li></ul>"
+      "title": "结局2",
+      "body": "<p><i>尽管几率渺茫，你设法从野兽的魔爪中逃脱，但随着它们的追逐，你无法修复受损的时间线。希望尚未放弃。尽管心存疑虑，你将信任寄托于埃德温·贝内特来修复一切。他有能力，但他有正直的品格吗？</i></p><ul><li>以下每张处于游戏中的支援（尼古拉·特斯拉、埃兹拉·格雷夫斯和维度光束机），任意一位调查员可以选择将其加入自己的牌组。它不计入该调查员的牌组大小。</li><li>每位调查员获得等同于胜利区中每张卡牌Victory X值的经验值。</li></ul>"
     },
     "resolution3": {
-      "title": "Resolution 3",
-      "body": "<p><i>Paralyzed with fear and nauseated by the stench of the baying beasts, you faint. When you next open your eyes, you find yourself in a sickly gloom under a green moon, buried to your neck in fetid soil as permanent residents of Tindalos. Humanity has suffered a profound loss. Thomas Corrigan and Mary Zielinski are also imprisoned on Tindalos, and their lifelong works disappear along with them. Worse still, the conniving Edwin Bennet and his machinations ripple through time, unimpeded. You're repulsed by the thought of what the psychopath is scheming next.</i></p><ul><li>Each surviving investigator is driven <b>insane</b>.</li></ul>"
+      "title": "结局3",
+      "body": "<p><i>因恐惧而瘫痪，因咆哮野兽的恶臭而恶心，你昏了过去。当你再次睁开眼睛时，你发现自己身处一片病态的昏暗中，在绿色的月亮下，脖子以下埋在恶臭的土壤中，成为廷达罗斯的永久居民。人类遭受了巨大的损失。托马斯·科里根和玛丽·齐林斯基也被囚禁在廷达罗斯，他们毕生的工作也随之消失。更糟的是，狡诈的埃德温·贝内特和他的阴谋在时空中不受阻碍地蔓延。你一想到那个精神病患者接下来会策划什么就感到厌恶。</i></p><ul><li>每位幸存的调查员<b>发疯</b>。</li></ul>"
     },
     "resolution4": {
-      "title": "Resolution 4",
-      "body": "<p><i>Against all odds, you manage to escape the clutches of the beasts, but with them pursuing you, it is impossible for you to repair the broken timeline. Humanity has suffered a profound loss. Thomas Corrigan and Mary Zielinski are imprisoned on Tindalos, and their lifelong works disappear along with them. The only saving grace is Edwin Bennet is nowhere to be found. His machinations have ceased and the world is for the better. But deep down, one thought lingers: the possibility of his return.</i></p><ul><li>For each of the following assets that are in play (Nikola Tesla, Ezra Graves, and Dimensional Beam Machine), any one investigator may choose to add that asset to their deck. It does not count toward that investigator's deck size.</li><li>Each investigator earns experience equal to the Victory X value of each card in the victory display.</li></ul>"
+      "title": "结局4",
+      "body": "<p><i>尽管几率渺茫，你设法从野兽的魔爪中逃脱，但随着它们的追逐，你无法修复受损的时间线。人类遭受了巨大的损失。托马斯·科里根和玛丽·齐林斯基被囚禁在廷达罗斯，他们毕生的工作也随之消失。唯一值得庆幸的是埃德温·贝内特下落不明。他的阴谋已经停止，世界因此变得更好。但内心深处，一个念头萦绕不去：他回来的可能性。</i></p><ul><li>以下每张处于游戏中的支援（尼古拉·特斯拉、埃兹拉·格雷夫斯和维度光束机），任意一位调查员可以选择将其加入自己的牌组。它不计入该调查员的牌组大小。</li><li>每位调查员获得等同于胜利区中每张卡牌Victory X值的经验值。</li></ul>"
     }
   },
   "remembered": {
-    "thomasAndMaryHaveMet": "Thomas and Mary have met",
-    "thomasAndMaryAreInspiredByNikolaTesla": "Thomas and Mary have been inspired by Nikola Tesla",
-    "fundingForAnObservatoryHasBegun": "Funding for an observatory has begun",
-    "theObservatoryIsBuilt": "The observatory is built",
-    "teleportationResearchHasBegun": "Teleportation research has begun",
-    "corriganIndustriesHasBeenFounded": "Corrigan Industries has been founded",
-    "thomasAndMaryHaveMadeAHistoricDiscovery": "Thomas and Mary have made a historic discovery",
-    "thomasAndMaryHaveWonANobelPrize": "Thomas and Mary have won a Nobel Prize",
-    "aTreeSeedHasBeenPlanted": "A tree seed has been planted",
-    "thomasAndMaryHaveMarried": "Thomas and Mary have married",
-    "theDebtHasBeenPaid": "The debt has been paid"
+    "thomasAndMaryHaveMet": "托马斯和玛丽已经见过面",
+    "thomasAndMaryAreInspiredByNikolaTesla": "托马斯和玛丽受到尼古拉·特斯拉的启发",
+    "fundingForAnObservatoryHasBegun": "已经开始为天象台筹集资金",
+    "theObservatoryIsBuilt": "天象台已建成",
+    "teleportationResearchHasBegun": "传送研究已经开始",
+    "corriganIndustriesHasBeenFounded": "科里根工业已成立",
+    "thomasAndMaryHaveMadeAHistoricDiscovery": "托马斯和玛丽做出了历史性的发现",
+    "thomasAndMaryHaveWonANobelPrize": "托马斯和玛丽获得了诺贝尔奖",
+    "aTreeSeedHasBeenPlanted": "一颗树种已经种下",
+    "thomasAndMaryHaveMarried": "托马斯和玛丽已经结婚",
+    "theDebtHasBeenPaid": "债务已偿还"
   }
 }

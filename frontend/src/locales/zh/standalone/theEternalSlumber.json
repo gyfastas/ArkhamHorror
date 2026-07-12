@@ -1,54 +1,54 @@
 {
   "tokens": {
     "easyStandard": {
-      "skull": "-X. X is the strength of the abyss.",
-      "cultist": "Reveal another token. If you fail and the strength of the abyss is 3 or lower, add 1 strength to the abyss.",
-      "tablet": "0. For this skill test, ignore all bonuses to your skill value.",
-      "elderThing": "-5. You may add 1 strength to the abyss to automatically succeed, instead."
+      "skull": "-X。X是深渊之力的强度。",
+      "cultist": "揭示另一个标记。如果你失败且深渊之力的强度为3或更低，则给深渊之力增加1点强度。",
+      "tablet": "0。在本次技能检定中，忽略你技能值的所有加值。",
+      "elderThing": "-5。你可以改为给深渊之力增加1点强度以自动成功。"
     },
     "hardExpert": {
-      "skull": "-X. X is 1 more than the strength of the abyss.",
-      "cultist": "Reveal another token. If you fail and the strength of the abyss is 5 or lower, add 1 strength to the abyss.",
-      "tablet": "-2. For this skill test, ignore all bonuses to your skill value.",
-      "elderThing": "-6. You may add 1 strength to the abyss to automatically succeed, instead."
+      "skull": "-X。X比深渊之力的强度多1。",
+      "cultist": "揭示另一个标记。如果你失败且深渊之力的强度为5或更低，则给深渊之力增加1点强度。",
+      "tablet": "-2。在本次技能检定中，忽略你技能值的所有加值。",
+      "elderThing": "-6。你可以改为给深渊之力增加1点强度以自动成功。"
     }
   },
   "label": {
     "elderThing": {
-      "addStrength": "Add 1 strength to the abyss to automatically succeed"
+      "addStrength": "给深渊之力增加1点强度以自动成功"
     }
   },
   "remembered": {
-    "foundADoorMarkedWithBlood": "Found a door marked with blood",
-    "boughtAnOddTrinket": "Bought an odd trinket",
-    "discoveredAnAncientTablet": "Discovered an ancient tablet",
-    "sabotagedTheTrain": "Sabotaged the train",
-    "brokenIntoADesertedTemple": "Broken into a deserted temple"
+    "foundADoorMarkedWithBlood": "发现一扇血痕标记的门",
+    "boughtAnOddTrinket": "买了一件奇怪的饰品",
+    "discoveredAnAncientTablet": "发现一块古老的石碑",
+    "sabotagedTheTrain": "破坏了火车",
+    "brokenIntoADesertedTemple": "闯入一座废弃的庙宇"
   },
   "intro": {
-    "title": "The Eternal Slumber",
-    "body": "<p class='billenia'>*Greetings,*</p><p class='billenia'>*I'm sorry, I know it has been some time since my last correspondence. I am writing to you now because there is nobody I can trust here in Cairo. I don't even know if this letter will make it to you safely. I can only hope it does, for all our sakes.*</p><p class='billenia'>*There's something wrong in this city. It started a few weeks ago. The head curator of the Museum of Egyptian Antiquities fell asleep and simply never awoke. I thought nothing of it at first; just a medical curiosity, a mystery the doctors would solve in due time. But then it happened again… And again. More and more people all across the city started falling into comas. Now it's happening every night… And as I write to you, they are taking my husband John to the hospital.*</p><p class='billenia'>*I'm scared. I don't want to fall asleep and never wake up again. But more than that, I'm worried that there are people purposely inflicting this curse on others. And if so, why?*</p><p class='billenia'>*Please, I am begging you. I need your help.*</p><p class='billenia'>*Yours sincerely,*</p><p class='billenia' style='font-weight:500;font-size:1.8em;'>*Jessie Burke*</p>"
+    "title": "永恒长眠",
+    "body": "<p class='billenia'>*你好，*</p><p class='billenia'>*抱歉，我知道距离我上次来信已有一段时间。我现在给你写信，是因为在开罗我没有可以信任的人。我甚至不知道这封信是否能安全送到你手中。我只能希望它能送到，为了我们所有人。*</p><p class='billenia'>*这座城市出了些问题。几周前就开始了。埃及古物博物馆的主馆长睡着了，然后就此再也没有醒来。起初我并未在意；不过是一件医学奇事，一个医生们迟早会解开的谜团。但接着它又发生了……一次又一次。越来越多整座城市的人开始陷入昏迷。现在这每晚都在发生……而且当我给你写信时，他们正在把我丈夫John送往医院。*</p><p class='billenia'>*我很害怕。我不想陷入沉睡后再也无法醒来。但比这更可怕的是，我担心有人故意在对他人施加这个诅咒。如果是这样，为什么？*</p><p class='billenia'>*求求你，我恳求你。我需要你的帮助。*</p><p class='billenia'>*此致，*</p><p class='billenia' style='font-weight:500;font-size:1.8em;'>*Jessie Burke*</p>"
   },
   "setup": {
-    "gatherSets": "Gather the following encounter sets: *The Eternal Slumber*, *Sands of Egypt*, *Brotherhood of the Beast*, and *Abyssal Tribute*. These sets are indicated by the following icons, respectively: <section class='encounter-sets'><img src='{setImgPath}/eternal-slumber.png' /><img src='{setImgPath}/sands-of-egypt.png' /><img src='{setImgPath}/brotherhood-of-the-beast.png' /><img src='{setImgPath}/abyssal-tribute.png' /></section>",
-    "placeLocations": "Put the following locations into play: Streets of Cairo, Outskirts of Cairo, Temple Courtyard, Museum of Egyptian Antiquities, Cairo Bazaar, and Expedition Camp.",
-    "startAt": "Each investigator begins play in the Streets of Cairo.",
-    "setAside": "Set the following cards aside, out of play: Neith, John & Jessie Burke, Ancient Ankh, both copies of Abyssal Revenant, and each of the 7 single-sided locations (Nile River, Sands of Dashur, Dunes of the Sahara, Untouched Vault, Faceless Sphinx, Desert Oasis, and Sandswept Ruins).",
-    "brotherhood": "Find the 6 double-sided _Brotherhood_ enemies (Professor Nathaniel Taylor, Dr. Layla El Masri, Dr. Wentworth Moore, Nadia Nimr, Farid, and Nassor). These enemies have story cards on their reverse sides. For the best experience, do not look at the story cards on their reverse sides. Shuffle these 6 enemies together and place them beneath the scenario reference card.",
-    "strengthOfTheAbyss": "For each investigator in the game, place 1 resource token on the scenario reference card, under \"Strength of the Abyss.\" For the remainder of this scenario, resources on the scenario reference card represent the current strength of the abyss."
+    "gatherSets": "收集以下遭遇牌组：*The Eternal Slumber*、*Sands of Egypt*、*Brotherhood of the Beast*和*Abyssal Tribute*。这些牌组分别由以下图标指示：<section class='encounter-sets'><img src='{setImgPath}/eternal-slumber.png' /><img src='{setImgPath}/sands-of-egypt.png' /><img src='{setImgPath}/brotherhood-of-the-beast.png' /><img src='{setImgPath}/abyssal-tribute.png' /></section>",
+    "placeLocations": "将以下地点放入游戏中：Streets of Cairo、Outskirts of Cairo、Temple Courtyard、Museum of Egyptian Antiquities、Cairo Bazaar和Expedition Camp。",
+    "startAt": "每位调查员从Streets of Cairo开始游戏。",
+    "setAside": "将以下卡牌放到一边，置于游戏外：Neith、John & Jessie Burke、Ancient Ankh、两张Abyssal Revenant，以及7个单面地点（Nile River、Sands of Dashur、Dunes of the Sahara、Untouched Vault、Faceless Sphinx、Desert Oasis和Sandswept Ruins）。",
+    "brotherhood": "找出6个双面_Brotherhood_敌人（Professor Nathaniel Taylor、Dr. Layla El Masri、Dr. Wentworth Moore、Nadia Nimr、Farid和Nassor）。这些敌人背面有故事卡。为了获得最佳体验，不要查看它们背面的故事卡。将这6个敌人洗混，放到场景参考卡下面。",
+    "strengthOfTheAbyss": "每位游戏中的调查员在场景参考卡\"深渊之力\"下放1个资源标记。在本场景的剩余时间内，场景参考卡上的资源代表当前深渊之力的强度。"
   },
   "resolutions": {
     "noResolution": {
-      "title": "No Resolution",
-      "body": "<p>_If no resolution was reached (each investigator resigned or was defeated)_: The city of Cairo sleeps and will never wake. In the west, the Brotherhood rejoices, for their prophecy is about to be fulfilled. And deep in the land of dreams, their Chosen grips his weapon for the first time.</p><ul><li>Each investigator earns experience equal to the Victory X value of each card in the victory display.</li><li>In your Campaign Log, record *dreamers in the abyss (X)*. X is the strength of the abyss when the scenario ended.</li><li>In your Campaign Log, record *Brotherhood Agents Who Escaped*: and list the names of each unique _Cultist_ enemy that was in play or beneath the scenario reference card when the game ended.</li><li>In your Campaign Log, record that *the Brotherhood's schemes continue unabated*.</li></ul>"
+      "title": "无结局",
+      "body": "<p>_如果未达到任何结局（每位调查员均已撤退或被击败）_：开罗城陷入了沉睡，并将永远不会醒来。在西方，Brotherhood正在欢庆，因为他们的预言即将实现。而在梦境的深处，他们选中的战士第一次握住了他的武器。</p><ul><li>每位调查员获得等同于胜利区中每张卡牌上Victory X值的经验。</li><li>在你的剧本日志中，记录<em>深渊中的梦境者（X）</em>。X是场景结束时深渊之力的强度。</li><li>在你的剧本日志中，记录<em>逃脱的Brotherhood特工</em>：列出游戏结束时在场上或在场景参考卡下的每个独特_Cultist_敌人的名称。</li><li>在你的剧本日志中，记录<em>Brotherhood的阴谋仍在继续</em>。</li></ul>"
     },
     "resolution1": {
-      "title": "Resolution 1",
-      "body": "<p>_Resolution 1_: Jessie Burke cries with joy as her husband opens his eyes for the first time in weeks. \"J… Jessie?\" John trembles as he tries and fails to stand. His wife places a hand on his shoulder to steady him. \"I thought you would never wake,\" she admits, wiping tears from her eyes. \"If it weren't for our friends here, you'd still be under.\" John turns to you, his expression dire. \"Then you're the only ones who can stop what is coming,\" he says cryptically. \"In my dreams, I saw him. The one they called Xzharah.\" He swallows hard. \"And he is like nothing we've ever seen before.\"</p><ul><li>In your Campaign Log, record that *the curse of slumber was lifted*. Cross off all *\"(card name) was taken by the abyss\"* notes in your Campaign Log.</li><li>Any one investigator may choose to add John & Jessie Burke to his or her deck. This card does not count toward that investigator's deck size.</li><li>Each investigator earns experience equal to the Victory X value of each card in the victory display.</li><li>In your Campaign Log, record *dreamers in the abyss (X)*. X is the strength of the abyss when the scenario ended.</li><li>In your Campaign Log, record *Brotherhood Agents Who Escaped*: and list the names of each unique _Cultist_ enemy that was in play or beneath the scenario reference card when the game ended.</li></ul>"
+      "title": "结局1",
+      "body": "<p>_结局1_：Jessie Burke喜极而泣，她的丈夫几周来第一次睁开了眼睛。\"杰……杰西？\"John颤抖着想站起来，但没能成功。他的妻子将一只手放在他的肩膀上稳住他。\"我以为你永远不会醒来，\"她一边擦去眼泪，一边承认道。\"如果不是我们在这里的朋友，你还被困在梦境中。\"John转向你们，表情严峻。\"那么你们就是唯一能阻止即将到来的灾难的人，\"他神秘地说道。\"在我的梦中，我看见了他。那个他们称之为Xzharah的存在。\"他艰难地咽了一下口水。\"而且他和我们以前见过的任何东西都不一样。\"</p><ul><li>在你的剧本日志中，记录<em>沉睡的诅咒被解除了</em>。划掉你的剧本日志中所有<em>\"（卡牌名）被深渊吞噬\"</em>的笔记。</li><li>任何一位调查员可以选择将John & Jessie Burke加入他或她的牌组。此卡牌不计入该调查员的牌组容量。</li><li>每位调查员获得等同于胜利区中每张卡牌上Victory X值的经验。</li><li>在你的剧本日志中，记录<em>深渊中的梦境者（X）</em>。X是场景结束时深渊之力的强度。</li><li>在你的剧本日志中，记录<em>逃脱的Brotherhood特工</em>：列出游戏结束时在场上或在场景参考卡下的每个独特_Cultist_敌人的名称。</li></ul>"
     },
     "resolution2": {
-      "title": "Resolution 2",
-      "body": "<p>_Resolution 2_: Neith rises to her feet. Most of her power has been drained, but the strength of several dreamers still sustains her. \"They have planned for centuries. Their day of reckoning is coming. Nothing can stop that. Not I. Certainly not you.\" You notice she speaks as if she were a third party, and you press further. \"Do you think I had a choice?\" She scoffs. \"None can withstand Xzharah. You will see. He will bend your will just as he did mine.\" Her shadow grows and warps, misshapen. \"It is the Abyss he wants. If you wish to stop him, head west. Xzharah awaits beyond the Gate.\" Neith's shadow consumes her body whole, and she vanishes from sight. Only her amulet remains.</p><ul><li>In your Campaign Log, record that *you are aware of Xzharah's plans*.</li><li>Any one investigator may choose to add the Ancient Ankh to his or her deck. It does not count toward that investigator's deck size.</li><li>Each investigator earns experience equal to the Victory X value of each card in the victory display.</li><li>In your Campaign Log, record *dreamers in the abyss (X)*. X is the strength of the abyss when the scenario ended.</li><li>In your Campaign Log, record *Brotherhood Agents Who Escaped*: and list the names of each unique _Cultist_ enemy that was in play or beneath the scenario reference card when the game ended.</li></ul>"
+      "title": "结局2",
+      "body": "<p>_结局2_：Neith站起身来。她大部分的力量已被耗尽，但几个梦境者的力量仍然支撑着她。\"他们策划了数个世纪。他们清算的日子即将到来。没有什么能阻止这一切。不是我。当然也不是你。\"你注意到她说话时仿佛自己是一个第三方，你进一步追问。\"你以为我有选择吗？\"她冷笑道。\"无人能抵挡Xzharah。你们会明白的。他会像扭曲我一样扭曲你们的意志。\"她的影子变得扭曲、畸形。\"他想要的是深渊。如果你想阻止他，向西去。Xzharah在Gate之外等候。\"Neith的影子完全吞噬了她的身体，她从视野中消失了。只留下她的护身符。</p><ul><li>在你的剧本日志中，记录<em>你已知晓Xzharah的计划</em>。</li><li>任何一位调查员可以选择将Ancient Ankh加入他或她的牌组。它不计入该调查员的牌组容量。</li><li>每位调查员获得等同于胜利区中每张卡牌上Victory X值的经验。</li><li>在你的剧本日志中，记录<em>深渊中的梦境者（X）</em>。X是场景结束时深渊之力的强度。</li><li>在你的剧本日志中，记录<em>逃脱的Brotherhood特工</em>：列出游戏结束时在场上或在场景参考卡下的每个独特_Cultist_敌人的名称。</li></ul>"
     }
   },
   "specialRules": [
@@ -65,8 +65,8 @@
       "body": "@:standalone.guardiansOfTheAbyss.rules.takenByTheAbyss.body"
     },
     {
-      "title": "Explore",
-      "body": "<p class='basic'>Some abilities in *Guardians of the Abyss* are identified with an _Explore_ action designator. Such abilities are generally used to find new locations to put into play, and are initiated using the \"activate\" action.</p><p class='basic'>_Explore_ abilities instruct you to draw the top card of the \"exploration deck,\" which is a separate deck that will be constructed during this scenario. This deck consists of several single-sided locations and treachery cards.</p><ul><li>Each _Explore_ ability indicates a particular type of location that you are seeking to draw. _If a location of that type is drawn, it is put into play, and you move to that location._ This is considered a \"successful\" exploration.</li><li>If any other location is drawn, place it next to the exploration deck, and draw the next card from the exploration deck. Repeat this process until a location of the indicated type is drawn, or a treachery is drawn. After this action has ended, shuffle each location next to the exploration deck back into the exploration deck.</li><li>If a treachery card is drawn, it is resolved as normal. If it is discarded, place it in the encounter discard pile as you would normally. There is no discard pile for the exploration deck. This is considered an \"unsuccessful\" exploration.</li><li>When a single-sided location is put into play from the exploration deck, place clues on that location equal to its clue value.</li></ul>"
+      "title": "探索",
+      "body": "<p class='basic'>在*Guardians of the Abyss*中，某些能力带有_探索_行动标识符。这些能力通常用于寻找新的地点放入游戏中，并通过\"激活\"行动来触发。</p><p class='basic'>_探索_能力指示你抽取\"探索牌堆\"顶部的卡牌，这是一个独立的牌堆，将在本场景中构建。该牌堆由数个单面地点和诡计牌组成。</p><ul><li>每个_探索_能力指示你试图抽取的特定类型地点。_如果抽到了该类型的地点，它将被放入游戏中，你移动到该地点。_这被视为一次\"成功\"的探索。</li><li>如果抽到了其他地点，将它放到探索牌堆旁边，然后从探索牌堆中抽取下一张卡牌。重复此过程，直到抽到指示类型的地点，或抽到诡计牌。在此行动结束后，将探索牌堆旁的每个地点洗回探索牌堆。</li><li>如果抽到诡计牌，按正常方式结算。如果它被弃掉，按正常方式将它放入遭遇弃牌堆。探索牌堆没有弃牌堆。这被视为一次\"不成功\"的探索。</li><li>当单面地点从探索牌堆中被放入游戏时，在该地点上放置等同于其线索值的线索。</li></ul>"
     }
   ]
 }

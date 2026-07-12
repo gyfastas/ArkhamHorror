@@ -16,51 +16,51 @@
   },
   "tooltips": {
     "miskatonicRiver": {
-      "resign": "You take your rowboat back to the shore of the Miskatonic River, leaving the mysterious island behind."
+      "resign": "你划着划艇回到米斯卡塔尼克河岸，将那座神秘岛屿抛在身后。"
     },
     "forbiddingShore": {
-      "haunted": "You must either lose 1 action or lose 2 resources"
+      "haunted": "你必须失去1个行动或失去2个资源。"
     },
     "unvisitedIsleStandingStones": {
-      "haunted": "Until the end of the round, increase the difficulty of each skill test during a _circle_ action by 2."
+      "haunted": "直到本轮结束，每个在_阵法_行动期间执行的技能检定难度增加2。"
     },
     "unvisitedIsleMistyClearing": {
-      "haunted": "You must either place 1 doom on this location, or take 1 damage and 1 horror"
+      "haunted": "你必须在此地点放置1个毁灭标记，或受到1点伤害和1点恐惧。"
     },
     "unvisitedIsleForsakenWoods": {
-      "haunted": "You must either search the encounter deck and discard pile for a Whippoorwill and spawn it at this location, or the nearest Whippoorwill attack you."
+      "haunted": "你必须搜索遭遇牌堆和弃牌堆，查找1只夜鹰并在此地点生成它，或最近的夜鹰攻击你。"
     },
     "unvisitedIsleMossCoveredSteps": {
-      "haunted": "Your next move action this round costs 1 additional action"
+      "haunted": "你本回合的下一个移动行动额外花费1个行动。"
     },
     "unvisitedIsleHauntedSpring": {
-      "haunted": "You must either discard an asset you control, or take 1 damage"
+      "haunted": "你必须弃置你控制的1个支援，或受到1点伤害。"
     },
     "unvisitedIsleDecayedWillow": {
-      "haunted": "Choose and discard 1 card from your hand."
+      "haunted": "选择并弃置你手中的1张卡牌。"
     }
   },
   "label": {
     "unvisitedIsleMistyClearing": {
-      "doom": "Place 1 doom on this location"
+      "doom": "在此地点放置1个毁灭标记"
     },
     "unvisitedIsleForsakenWoods": {
-      "search": "Search the encounter deck and discard pile for a Whippoorwill and spawn it at this location",
-      "attack": "The nearest Whippoorwill attacks you"
+      "search": "搜索遭遇牌堆和弃牌堆，查找1只夜鹰并在此地点生成它",
+      "attack": "最近的夜鹰攻击你"
     },
     "spectralRaven": {
-      "haunted": "Resolve each haunted ability on your location",
-      "modify": "Spectral Raven gets +2 fight and +2 evade until the end of the investigation phase"
+      "haunted": "结算你所在地点的所有Haunted能力",
+      "modify": "Spectral Raven在调查阶段结束前获得+2 fight和+2 evade"
     },
     "watchersGaze": {
-      "yourLocation": "Resolve the Haunted ability on your location",
-      "watchersLocations": "Resolve the Haunted ability on The Spectral Watcher's location"
+      "yourLocation": "结算你所在地点的Haunted能力",
+      "watchersLocations": "结算Spectral Watcher所在地点的Haunted能力"
     }
   },
   "intro": {
     "title": "冒险VI：聚合幻灭",
     "body": "<p>未访之岛坐落在米斯卡塔尼克河中央。两座桥梁横跨河面，将其与阿卡姆的商业区和河岸城连接起来。岛上长满了藤蔓、荆棘和诡异的灌木丛，此地无人居住，动物也稀少。一排排神秘的石柱如哨兵一般伫立在岛上，比树冠还高。尽管众说纷纭，但无一人能够确定这些石柱有何作用，是谁人所建。胆敢登上这座神秘岛屿来探险的人少之又少，其中有人探险归来后讲述了古怪的故事：夜晚至暗时刻树林里燃起篝火——数座石祭坛上深深镌刻着无法翻译的铭文——空荡荡的树林里死气沉沉，只有通体漆黑的乌鸦和夜鹰还栖身在树枝上，用渴望的目光注视着入侵者。不幸的是，要注意到这么多危险的讯号，对你来说已经是件危险的事。</p><p>阿卡姆的街道从未像现在这样空旷、寂静。整座城市被一团熟悉的灰雾所笼罩。你越靠近河边，雾气就变得越发浓重。你匆匆行进，不希望在前往仪式场所的路上遇见任何人，不论是活人还是死人。你发现码头边上停着几艘划艇，便登上了其中一艘。水面呈现出诡异的平静，几乎没有水流推动这艘小艇，看来划到那座岛去不是么难事。即便如此，浓雾让你难以辨清方向。不久，灰雾完全包围你，使你既看不见河的两岸，也看不见岛屿的边界。雾中显现出一些人影。水面泛起了涟漪。看守人正凝视着你。</p><p>就在这时，一道光能直刺天穹，即便在浓雾之中也如同白日一般清晰可见。人影齐刷刷地转向这座灯塔，而你感觉到，看守人的视线离开了你的灵魂。仪式开始了。凭藉光芒的指引，你加快了划艇的速度。是时候最终决定你到这儿来的目的了——你是来这儿帮助银暮秘社的吗？还是说是为了阻止他们？</p><p class='basic'>已经没法回头——之后你就没有机会改变主意了。调查员必须决定(选择以下一项)：</p><ul><li>*“我们得帮助秘社完成仪式。”* 完成仪式就能绑缚幽灵看守人，阻止它继续作恶。<ul><li>在剧本日志中，记录下*调查员支持秘社*。</li><li>进入_冒险设置_。</li></ul></li><li>*“我们得阻止秘社的仪式。”* 破坏仪式应该能够解放幽灵看守人，让它不再拘锁于尘世。<ul><li>在剧本日志中，记录下*调查员支持女巫集会*。</li><li>进入_冒险设置_。</li></ul></li></ul>",
-    "additionalIntro": "<p>_Additional Intro_: Erynn considers your words carefully as you tell her that you intend to side with her coven and help them stop the Lodge’s ritual despite what you have learned about her high priestess. “I don’t know,” she admits. “Is this truly what you want?” She sighs, looking more exhausted and troubled than ever before. “All right. If this is what you intend to do, so be it. But I hope you understand what you are doing…”</p>",
+    "additionalIntro": "<p>_额外序幕_: 艾瑞恩仔细考虑着你的话语，当你告诉她你打算支持她的女巫集会并帮助她们阻止修道会的仪式，尽管你已经了解到关于她的高阶女祭司的事情。\"我不知道，\"她承认。\"这真的是你想要的吗？\"她叹了口气，看起来比以往任何时候都更加疲惫和困扰。\"好吧。如果你打算这样做，那就这样吧。但我希望你明白你在做什么……\"</p>",
     "label": {
       "complete": "“我们得帮助秘社完成仪式。”",
       "stop": "“我们得阻止秘社的仪式。”"
@@ -113,7 +113,7 @@
     },
     "returnToResolution4": {
       "title": "结局 4",
-      "body": "<p>_结局 4_: 安妮特走上前来，面对着亡灵那缥缈的身体。“姐姐！是我们将你从遥远的地方呼唤到这儿的。”撕裂的亡灵注意到了安妮特，其他女巫也投去了期盼的目光。</p><p>“你在干什么？你这蠢货！这个鬼魂已经不止是女巫了！”卡尔·桑福德大声吼道。但已经太晚了。安妮特不顾桑福德的叫喊，继续对那鬼魂说：“这些年来我们遭受了一次又一次的不公。把你的秘密分享给我吧，姐姐。来吧，让我们合二为一，精神、肉体、灵魂都融于一体，重新开始。</p><p>那幽灵对她伸出一根瘦长的枯骨手臂。安妮特的姐妹们呼吸急促，看着自己的女祭司步上前去，跪在鬼魂面前，献出自己的肉体。一股力量突然涌出，那鬼魂被安妮特吸入体内。她精神受到冲击，一阵眩晕倒在地上。她身体痛苦地扭动着，但其他女巫没有一人上前施救，而是全都看着她，面带恐惧与陶醉。最后，安妮特站起身来，眼睛闪耀着神秘力量的光芒。她说话时已不是她原来的嗓音。“姐妹们。庆祝我的重生吧。”凯夏说道。</p><p>卡尔·桑福德用手杖轻轻碰你。你被眼前发生的事情惊呆了，全然没有注意到秘社的成员正悄悄离开这片空地。一名秘社核心圈成员举起左轮手枪，想要开枪，但女祭司只注视着他，他的手臂便在你眼前萎缩、腐烂。他手枪咔嗒掉落在地，发出最后一声嚎叫，最后他归于虚无，只在地上剩下一个腐烂的躯壳。“我们必须马上离开这里。”桑福德坚定地说，“那鬼魂掌握着高于生死本身的力量。我们再也没法伤她分毫。</p><p>安妮特——不，是凯夏——转向你，双眼闪耀着光芒。“你看起来很_熟悉_，孩子。来吧，过来。别害怕。你不需要害怕我。”她居心叵测地狞笑着，声音像是尖刀一般刺进你的灵魂…but perhaps this is the chance you have been waiting for?</p><ul><li>*Step forward and accept Keziah’s offering*. Skip to _Resolution 9_. You may choose this option only if an investigator has the Black Book in their deck and *Erynn joined the investigators*.</li><li>*Flee with Sanford and the Lodge*. Skip to _Resolution 10_。</li></ul>"
+      "body": "<p>_结局 4_: 安妮特走上前来，面对着亡灵那缥缈的身体。\"姐姐！是我们将你从遥远的地方呼唤到这儿的。\"撕裂的亡灵注意到了安妮特，其他女巫也投去了期盼的目光。</p><p>\"你在干什么？你这蠢货！这个鬼魂已经不止是女巫了！\"卡尔·桑福德大声吼道。但已经太晚了。安妮特不顾桑福德的叫喊，继续对那鬼魂说：\"这些年来我们遭受了一次又一次的不公。把你的秘密分享给我吧，姐姐。来吧，让我们合二为一，精神、肉体、灵魂都融于一体，重新开始。</p><p>那幽灵对她伸出一根瘦长的枯骨手臂。安妮特的姐妹们呼吸急促，看着自己的女祭司步上前去，跪在鬼魂面前，献出自己的肉体。一股力量突然涌出，那鬼魂被安妮特吸入体内。她精神受到冲击，一阵眩晕倒在地上。她身体痛苦地扭动着，但其他女巫没有一人上前施救，而是全都看着她，面带恐惧与陶醉。最后，安妮特站起身来，眼睛闪耀着神秘力量的光芒。她说话时已不是她原来的嗓音。\"姐妹们。庆祝我的重生吧。\"凯夏说道。</p><p>卡尔·桑福德用手杖轻轻碰你。你被眼前发生的事情惊呆了，全然没有注意到秘社的成员正悄悄离开这片空地。一名秘社核心圈成员举起左轮手枪，想要开枪，但女祭司只注视着他，他的手臂便在你眼前萎缩、腐烂。他手枪咔嗒掉落在地，发出最后一声嚎叫，最后他归于虚无，只在地上剩下一个腐烂的躯壳。\"我们必须马上离开这里。\"桑福德坚定地说，\"那鬼魂掌握着高于生死本身的力量。我们再也没法伤她分毫。</p><p>安妮特——不，是凯夏——转向你，双眼闪耀着光芒。\"你看起来很_熟悉_，孩子。来吧，过来。别害怕。你不需要害怕我。\"她居心叵测地狞笑着，声音像是尖刀一般刺进你的灵魂……但也许这正是你一直在等待的机会？</p><ul><li>*上前接受凯夏的奉献*。跳至_结局 9_。仅当某位调查员的牌库中有黑皮书，且*艾瑞恩加入了调查员*时，你才能选择本选项。</li><li>*与桑福德和秘社一起逃离*。跳至_结局 10_。</li></ul>"
     },
     "resolution5": {
       "title": "结局 5",
@@ -140,11 +140,11 @@
     },
     "resolution9": {
       "title": "结局 9",
-      "body": "<p>_结局 9:_ You step forward and meet Keziah’s gaze. This is what you have prepared for. All your research, all the mysteries you have uncovered, it has all led you here. To power. To immortality. Keziah nods knowingly. A sinister smirk frolics on her lips. “Come, sisters. Now is the time to reap the reward for your loyalty.”</p><p>Outmatched, Carl Sanford and the Lodge members flee into the woods, leaving you and the coven alone. One by one, you and your new allies each sign the Black Book of Azathoth. Keziah grants you each a shred of her knowledge, of her power, and then she tells you what your loyalty has bought. She speaks of the Great Old Ones, of immortality, of the Messenger and their daemonic wisdom. From henceforth, you are forever changed...</p><ul><li>In your Campaign Log, record *the coven of Keziah holds the world in its grasp*.</li><li>The coven wins the campaign. (Investigators who are truly loyal to the coven win the campaign.)</li></ul>"
+      "body": "<p>_结局 9:_ 你走上前去，迎接凯夏的目光。这正是你一直在准备的时刻。你所有的研究，你所有解开的谜团，一切都引领你来到这里。为了力量。为了永生。凯夏会意地点点头。她嘴角浮现一抹 sinister smirk。\"来吧，姐妹们。现在是收获你们忠诚回报的时候了。\"</p><p>卡尔·桑福德和秘社成员寡不敌众，逃入树林，留下你和女巫们独自在此。一个接一个，你和你新的盟友们各自在阿撒托斯的黑皮书上签下名字。凯夏将她的知识、她的力量分赐给你们每人一小片，然后她告诉你们，你们的忠诚买到了什么。她讲述着旧日支配者、永生、信使及其恶魔般的智慧。从今以后，你们永远改变了……</p><ul><li>在剧本日志中，记录下*凯夏的女巫集会掌控了世界*。</li><li>女巫集会赢得战役。（真正忠于女巫集会的调查员赢得战役。）</li></ul>"
     },
     "resolution10": {
       "title": "结局 10",
-      "body": "<p>_结局 10:_ You hate to admit it, but Sanford is right. You cannot play a part in this folly. But the moment such thoughts cross your mind, Keziah’s expression turns to ice. “So be it.” She stretches out her hand. In terror, you flee with the rest of the Lodge, hoping you are fast enough to escape the witch’s magic.</p><p>Your escape is a blur. Witches and spirits chase you relentlessly through the forsaken woods. You are only barely able to make it back to the shore before they catch up to you. Other members of the Lodge are perhaps not so fortunate. Having scattered in many directions, you’re not sure how many of them escaped, and you don’t see Carl Sanford anywhere. Still, you suspect he had a plan for this outcome.</p><ul><li>In your Campaign Log, record *Anette Mason is possessed by evil*.</li><li>Proceed to _Resolution 8_.</li></ul>"
+      "body": "<p>_结局 10:_ 你不得不承认，桑福德是对的。你不能参与这场蠢事。但当你脑海中闪过这样的念头时，凯夏的表情瞬间变得冰冷。\"那就这样吧。\"她伸出手。在恐惧中，你和其他秘社成员一起逃走，只盼自己能跑得够快，从那女巫的魔力之下逃脱。</p><p>你的逃脱是一片混乱。女巫和幽灵在荒凉的树林中无情地追赶着你。你勉强跑到岸边，险些就要被他们追上。其他秘社成员或许就没这么幸运了。大家四散奔逃，你不知道有多少人逃了出来，到处都看不见卡尔·桑福德的踪影。不过，你猜他对这样的结局早有对策。</p><ul><li>在剧本日志中，记录下*安妮特·梅森被邪恶附身*。</li><li>转至_结局 8_。</li></ul>"
     }
   }
 }

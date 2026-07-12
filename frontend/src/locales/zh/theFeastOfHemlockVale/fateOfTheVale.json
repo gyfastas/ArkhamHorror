@@ -1,230 +1,230 @@
 {
   "intro": {
     "title": "冒险: Fate of the Vale",
-    "body": "<p>Head spinning, you stand up in an iridescent cavern. Smooth polished walls flicker with cool blue light, reflecting nightmarish images. Twisted stalagmites furl and unfurl into spirals, reaching up toward the ceiling like the stalks of some antediluvian flora. Screams fill the air: the cavern floor is covered in revelers clutching their limbs or heads. Cracks of shining light form on their skin and grow in intensity. Everything in the shining chamber is distorted by a gelid phosphorescence. You feel as though you are breathing heavy smoke in the thick warm air.</p><p>Ephemeral forms whorl around an empyrean brilliance at the center of the chamber. Silhouetted in front of the core of pure white light is Mother Rachel, her hair unbound and floating as if in deep water. Your head pounds as you stare into the brilliance, and you look down at the cavern floor. The injured revelers have stopped moving, and have gone gray and powdery. A few are clear as glass, refracting the clear light of the abyss into prismatic arrays. Others stand, petrified, holding their arms out toward the brilliance, each face frozen in a ghoulish smile.</p><p>The sound of Mother Rachel's laughter echoes through the chamber as the matron stares into the abyss, holding her arms up overhead. Smoke gathers around her as her body dissolves into gas. Unsure of what is happening, you run up a hill of petrified human forms toward Mother Rachel and the abyss. Bones and dessicated corpses crack underfoot as you clamber to the top. Mother Rachel looks at you, exultant, before her body sublimates into pale fire.</p><p>An all-too-familiar euphoria floods your senses as the alien light pulses and bends the chamber around it. You feel an invisible hand on your shoulder; you brush it away. Something feels different. You hold up one hand to see a small, spidery crack of light form on your palm. The fissure lengthens to creep up your wrist, then your arm. The accompanying pain sends you into a dead faint.</p><p>You wake up and you see yo urs e lfst an d in ga ttheed geo fab road chasms ta rin g dOwn yoU sEe y our sel Fin the bod yof abl ack ca Tan dAsaq UeEnaswim Mi nGth Inga CrAwlIngchA otIc dA rkNes Sw Hoare youaNdWHYaRe yOuhEre?</p><p class='basic right'>Proceed to _Setup_.</p>"
+    "body": "<p>你头晕目眩地站起身来，发现自己身处一个虹彩闪耀的洞穴中。光滑抛光的岩壁闪烁着幽蓝的冷光，映照出噩梦般的景象。扭曲的石笋蜷曲又舒展，螺旋着伸向洞顶，宛如某种远古植物的茎秆。尖叫声充斥空气：洞穴地面上满是狂欢者，他们抱着自己的四肢或头颅。闪亮的裂痕在他们皮肤上形成，并不断加剧。在这闪耀的洞室中，一切都被冰冷的磷光扭曲。你感觉自己仿佛在温热的浓雾中呼吸着厚重的烟雾。</p><p>缥缈的形态围绕着洞室中央的苍穹光辉旋绕。在纯白光芒的核心前方，Mother Rachel的剪影隐约可见，她的长发散开，如同在深水中漂浮。你凝视着那光芒，头痛欲裂，低头看向洞穴地面。受伤的狂欢者已不再动弹，变得灰白如粉末。有些变得如玻璃般透明，将深渊的清澈光芒折射成棱镜阵列。另一些人僵立原地，石化一般，双臂伸向那光辉，每张脸都凝固在骇人的微笑中。</p><p>Mother Rachel的笑声在洞室中回荡，这位女族长凝视着深渊，双臂高举过头。烟雾在她周围聚集，她的身体溶解为气体。你不确定发生了什么，沿着一堆石化的人形跑向Mother Rachel和深渊。骨骼和干枯的尸体在你脚下碎裂，你攀上顶端。Mother Rachel看向你，满脸狂喜，随后她的身体升华成苍白的火焰。</p><p>随着那异星光芒脉动着扭曲洞室，一种过于熟悉的欣快感淹没了你的感官。你感到一只无形的手搭在肩上，你将其拂开。感觉有些不同。你抬起一只手，看到掌心形成了一道细小的、蛛网般的光裂。裂痕延伸，爬上你的手腕，然后是手臂。随之而来的痛苦让你昏死过去。</p><p>你醒来，看见你 自 己站 在 宽 阔裂 谷的边 缘，俯 视 深 渊，你 看 见 你 自 己在 一 只黑 猫的身 体里，又 像一 位女 王，一个游 泳的 东西，一个爬 行的混 沌 黑 暗，你 是谁？为 什 么你 在 这 里？</p><p class='basic right'>进行至_Setup_。</p>"
   },
   "remembered": {
-    "bertieIsFleeing": "Bertie is fleeing",
-    "theInvestigatorsFoundGas": "The investigators found gas",
-    "theInvestigatorsFoundTheosTruck": "The investigators found Theo's truck",
-    "theRoadIsClear": "The road is clear",
-    "theSamplesWereFound": "The samples were found",
-    "theSurveyNotesWereRecovered": "The survey notes were recovered"
+    "bertieIsFleeing": "Bertie正在逃跑",
+    "theInvestigatorsFoundGas": "调查员们找到了气体",
+    "theInvestigatorsFoundTheosTruck": "调查员们找到了Theo的卡车",
+    "theRoadIsClear": "道路已清空",
+    "theSamplesWereFound": "样本已被找到",
+    "theSurveyNotesWereRecovered": "勘测笔记已被找回"
   },
   "interlude": {
     "title": "冒险 幕间: Fate of the Vale",
     "label": {
-      "letsEndThis": "Let's end this.",
-      "saveTheVale": "Save the Vale!",
-      "burnItAll": "Burn it all.",
-      "escape": "Escape with our lives."
+      "letsEndThis": "了结这一切吧。",
+      "saveTheVale": "拯救山谷！",
+      "burnItAll": "烧毁一切。",
+      "escape": "逃出生天。"
     },
-    "fateOfTheVale1": "<p>_Fate of the Vale 1:_ Dr. Marquez stares at the delicate filigree patterns that form and fade in the glassy chamber. \"It's devouring us. If we don't do something, it'll destroy this island, and everything on it. But I have an idea,\" she holds up an iridescent shard and smiles cockily. \"Do you trust me?\"</p><ul><li>If the Dr. Marquez story asset is not in play, search each investigator's deck and all out-of-play areas for Dr. Marquez and put her into play under the control of an investigator. She does not take up an ally slot for the remainder of this scenario.</li><li>Flip The Abyss story card to its location side.</li><li>Flip each Cosmic Emissary enemy to its _Shattered_ side (*breaking their formation*). Place the Cosmic Emissary (*The Abyss*) enemy at The Abyss location. Place each other Cosmic Emissary enemy at the Mirror Nest location it was physically bordering.</li><li>Put Act 3a—Fate of the Vale (v.I) into play. Remove each other act from the game.</li><li>Resume playing.</li></ul>",
-    "fateOfTheVale2": "<p>_Fate of the Vale 2:_ With Dr. Marquez's help, you clamber out of the sinkhole to find Hemlock Vale engulfed in blood-red mist. After scouring the village for survivors, you find several friends. \"We have to save as many people as we can,\" Dr. Marquez says. As you begin your search, the shining entity emerges from the sinkhole, refracted like shattered glass.</p>",
-    "removeEachMirrorNestAndCave": "移除 each Mirror Nest and _Cave_ location from the game.",
-    "putEachSetAsideHemlockValeLocationIntoPlay": "Put each set-aside *Hemlock Vale* location into play on its (*Night*) side.",
-    "moveEachInvestigatorToTheCrossroads": "移动 each investigator to The Crossroads.",
-    "checkYourCampaignLog": "Check your 战役日志.",
-    "ifThePetersFamilyWasReunited": "*If the Peters family was reunited*, search all in- and out-of-play areas for Helen Peters and Theo Peters and put each into play under the control of any investigator(s), asset side faceup.",
-    "ifTheHemlocksMadeATruce": "*If The Hemlocks made a truce*, search all in- and out-of-play areas for River Hawthorne and William Hemlock and put each into play under the control of any investigator(s), asset side faceup.",
-    "putAct3aFateOfTheValeV1IntoPlay": "Put Act 3a—Fate of the Vale (v.I) into play. 移除 each other act from the game.",
-    "placeCards": "Search the *Day of the Feast* encounter set for 2 copies of Frenzied Reveler, shuffle them with each set-aside _Resident_ card, and place them, enemy side faceup, at each location except The Crossroads, distributed as evenly as possible.",
-    "flipCosmicEmissaryEnemies": "Flip each Cosmic Emissary enemy to its _Shattered_ side. Place Cosmic Emissary (*The Abyss*) at The Crossroads. Shuffle the remaining Cosmic Emissary enemies and place one of each at The Boarding House, The Commons, and The Atwood House.",
-    "resumePlaying": "Resume playing.",
-    "fateOfTheVale3": "<p>_Fate of the Vale 3:_ With Dr. Marquez's help, you clamber out of the sinkhole to find Hemlock Vale engulfed in blood-red mist. If this alien presence is feeding off the people, flora, and fauna of the island, you may still be able to deprive it of a meal. The village is full of fireworks. Perhaps it is enough to set the island ablaze…</p><ul><li>Put Act 3a—Fate of the Vale (v.III) into play. Remove each other act from the game.</li><li>Skip to _Fate of the Vale 5._</li></ul>",
-    "fateOfTheVale4": "<p>_Fate of the Vale 4:_ With Dr. Marquez's help, you clamber out of the sinkhole to find Hemlock Vale engulfed in blood-red mist. The professor presses her hands to her temples as she takes stock. \"We need to find my notes. And Bertie, if he's still alive. I—I don't like it, but we have to escape. South Point Lighthouse might just be far enough away. Maybe we'll be safe there.\"</p><ul><li>Put Act 3a—Fate of the Vale (v.IV) into play. Remove each other act from the game.</li><li>Proceed to _Fate of the Vale 5._</li></ul>",
-    "fateOfTheVale5": "<p>_Fate of the Vale 5:_ Silver light shines through the mist, casting strange shadows. Some of them are figures of frenzied villagers.</p><ul><li>Remove each Mirror Nest and _Cave_ location from the game.</li><li>Put each set-aside _Hemlock Vale_ location into play on its (*Night*) side.<ul><li>Move each investigator to The Crossroads.</li></ul></li><li>Check your Campaign Log.<ul><li>*If Bertie perished*, remove the set-aside Bertie Musgrave story asset from the game. Otherwise, put him into play at The Boarding House, asset side faceup.</li><li>Search the *Day of the Feast* encounter set for 2 copies of Frenzied Reveler, shuffle them with each set-aside _Resident_ card, and place them, enemy side faceup, at each empty location except The Crossroads, distributed as evenly as possible. (If there are no empty locations remaining, immediately stop.)</li><li>Remove each remaining _Resident_ card from the game.</li></ul></li><li>Flip each Cosmic Emissary enemy to its _Shattered_ side (*breaking their formation*). Place Cosmic Emissary (*The Abyss*) at The Crossroads. Shuffle the remaining Cosmic Emissary enemies and place one of each at The Boarding House, The Commons, and The Atwood House.</li><li>Resume playing.</li></ul>"
+    "fateOfTheVale1": "<p>_Fate of the Vale 1:_ Dr. Marquez凝视着玻璃洞室中形成又消散的精致金丝花纹图案。\"它在吞噬我们。如果我们不做些什么，它会毁灭这座岛屿，以及岛上的一切。但我有个主意，\"她举起一块虹彩碎片，得意地笑道。\"你相信我吗？\"</p><ul><li>如果Dr. Marquez故事支援不在场，在每个调查员的牌组和所有场外区域中搜寻Dr. Marquez，并将其置入由一名调查员控制的场中。在本场冒险的剩余时间内，她不占用盟友槽位。</li><li>将The Abyss故事卡牌翻到地点面。</li><li>将每个Cosmic Emissary敌人翻到_Shattered_面（*打破其阵型*）。将Cosmic Emissary（*The Abyss*）敌人放置到The Abyss地点。将每个其他Cosmic Emissary敌人放置到其卡牌物理相邻的Mirror Nest地点。</li><li>将Act 3a—Fate of the Vale (v.I)置入场中。将每个其他act从游戏中移除。</li><li>继续游戏。</li></ul>",
+    "fateOfTheVale2": "<p>_Fate of the Vale 2:_ 在Dr. Marquez的帮助下，你爬出落水洞，发现Hemlock Vale笼罩在血红色的迷雾中。在村庄中搜寻幸存者后，你找到了几位朋友。\"我们必须尽可能多地救人，\"Dr. Marquez说道。当你开始搜寻时，那闪耀的实体从落水洞中浮现，如同碎玻璃般折射着光芒。</p>",
+    "removeEachMirrorNestAndCave": "将每个Mirror Nest和_Cave_地点从游戏中移除。",
+    "putEachSetAsideHemlockValeLocationIntoPlay": "将每个备置的*Hemlock Vale*地点以其(*Night*)面朝上置入场中。",
+    "moveEachInvestigatorToTheCrossroads": "将所有调查员移动到The Crossroads。",
+    "checkYourCampaignLog": "查看你的战役日志。",
+    "ifThePetersFamilyWasReunited": "如果Peters一家团聚了，在所有场内和场外区域中搜寻Helen Peters和Theo Peters，并将每个角色置入由任意调查员控制的场中，支援面朝上。",
+    "ifTheHemlocksMadeATruce": "如果Hemlocks达成了休战，在所有场内和场外区域中搜寻River Hawthorne和William Hemlock，并将每个角色置入由任意调查员控制的场中，支援面朝上。",
+    "putAct3aFateOfTheValeV1IntoPlay": "将Act 3a—Fate of the Vale (v.I)置入场中。将每个其他act从游戏中移除。",
+    "placeCards": "在*Day of the Feast*遭遇套牌中搜寻2张Frenzied Reveler的复制牌，将它们与每个备置的_Resident_卡牌混洗，然后以敌人面朝上放置到除The Crossroads以外的每个地点，尽可能平均分配。",
+    "flipCosmicEmissaryEnemies": "将每个Cosmic Emissary敌人翻到其_Shattered_面。将Cosmic Emissary（*The Abyss*）放置到The Crossroads。洗匀剩余的Cosmic Emissary敌人，并在The Boarding House、The Commons和The Atwood House各放置一个。",
+    "resumePlaying": "继续游戏。",
+    "fateOfTheVale3": "<p>_Fate of the Vale 3:_ 在Dr. Marquez的帮助下，你爬出落水洞，发现Hemlock Vale笼罩在血红色的迷雾中。如果这个外星存在以岛上的人、植物和动物为食，你也许仍能让它饿上一顿。村庄里到处都是烟花。也许足以将整座岛屿点燃……</p><ul><li>将Act 3a—Fate of the Vale (v.III)置入场中。将每个其他act从游戏中移除。</li><li>跳到_Fate of the Vale 5_。</li></ul>",
+    "fateOfTheVale4": "<p>_Fate of the Vale 4:_ 在Dr. Marquez的帮助下，你爬出落水洞，发现Hemlock Vale笼罩在血红色的迷雾中。教授双手按住太阳穴，整理着思绪。\"我们必须找到我的笔记。还有Bertie，如果他还活着的话。我——我不喜欢这样，但我们必须逃跑。South Point Lighthouse也许已经足够远了。也许我们在那里会安全。\"</p><ul><li>将Act 3a—Fate of the Vale (v.IV)置入场中。将每个其他act从游戏中移除。</li><li>进行至_Fate of the Vale 5_。</li></ul>",
+    "fateOfTheVale5": "<p>_Fate of the Vale 5:_ 银色的光芒穿透迷雾，投射出奇怪的阴影。其中一些是疯狂村民的身影。</p><ul><li>将每个Mirror Nest和_Cave_地点从游戏中移除。</li><li>将每个备置的_Hemlock Vale_地点以其(*Night*)面朝上置入场中。<ul><li>将所有调查员移动到The Crossroads。</li></ul></li><li>查看你的战役日志。<ul><li>如果Bertie死亡了，将备置的Bertie Musgrave故事支援从游戏中移除。否则，将其以支援面朝上置入场中，位于The Boarding House。</li><li>在*Day of the Feast*遭遇套牌中搜寻2张Frenzied Reveler的复制牌，将它们与每个备置的_Resident_卡牌混洗，然后以敌人面朝上放置到除The Crossroads以外的每个空置地点，尽可能平均分配。（如果没有剩余的空置地点，立即停止。）</li><li>将每个剩余的_Resident_卡牌从游戏中移除。</li></ul></li><li>将每个Cosmic Emissary敌人翻到其_Shattered_面（*打破其阵型*）。将Cosmic Emissary（*The Abyss*）放置到The Crossroads。洗匀剩余的Cosmic Emissary敌人，并在The Boarding House、The Commons和The Atwood House各放置一个。</li><li>继续游戏。</li></ul>"
   },
   "tokens": {
     "easyStandard": {
-      "skull": "-X. X is 1 more than the current act number.",
-      "cultist": "-4. If you fail, discard 1 card at random from your hand.",
-      "tablet": "-5. You may place 1 doom on your investigator card to treat this token's modifier as 0, instead.",
-      "elderThing": "-2. If this is a fight or evasion attempt against Cosmic Emissary, reveal another token."
+      "skull": "-X。X为当前act编号加1。",
+      "cultist": "-4。如果你失败，随机弃置你手中的1张卡牌。",
+      "tablet": "-5。你可以将1个doom放置到你的调查员卡上，以将此标记的修正值视为0。",
+      "elderThing": "-2。如果这是对Cosmic Emissary的攻击或躲避尝试，额外揭示1个标记。"
     },
     "hardExpert": {
-      "skull": "-X. X is the number of _Colour_ enemies in play.",
-      "cultist": "-6. 弃牌 1 card at random from your hand.",
-      "tablet": "-8. You may place 1 doom on your investigator card to treat this token's modifier as -3, instead.",
-      "elderThing": "-5. If this is a fight or evasion attempt against Cosmic Emissary, you automatically fail instead."
+      "skull": "-X。X为场中_Colour_敌人的数量。",
+      "cultist": "-6。随机弃置你手中的1张卡牌。",
+      "tablet": "-8。你可以将1个doom放置到你的调查员卡上，以将此标记的修正值视为-3。",
+      "elderThing": "-5。如果这是对Cosmic Emissary的攻击或躲避尝试，你改为自动失败。"
     }
   },
   "tooltips": {
     "fateOfTheValeV3": {
-      "placeKindling": "{'{'}action{'}'} Spend X {'{'}perPlayer{'}'} clues: 放置 X resources on your location, as kindling (you may spend 5 resources or discard an _Item_ asset you control to place 1 additional kindling).",
-      "drawFire": "{'{'}action{'}'} If your location has kindling on it equal to or greater than its shroud value, remove all kindling from it: 抽牌 1 set-aside Fire! treachery. (Group limit once per location.)"
+      "placeKindling": "{'{'}action{'}'} 花费X {'{'}perPlayer{'}'} 个clue：在你的地点上放置X个resource作为引火物（你可以花费5个resource或弃置你控制的1张_Item_支援来放置1份额外的引火物）。",
+      "drawFire": "{'{'}action{'}'} 如果你的地点上的引火物数量大于或等于其shroud值，移除其上所有引火物：抽取1张备置的Fire!诡计。（每地点限制一次。）"
     }
   },
   "label": {
-    "spendCluesToAutomaticallySucceed": "Spend clues to automatically succeed",
+    "spendCluesToAutomaticallySucceed": "花费clue以自动成功",
     "tablet": {
-      "easyStandard": "放置 1 doom on your investigator card to treat this token's modifier as 0, instead",
-      "hardExpert": "放置 1 doom on your investigator card to treat this token's modifier as -3, instead"
+      "easyStandard": "将1个doom放置到你的调查员卡上，以将此标记的修正值视为0",
+      "hardExpert": "将1个doom放置到你的调查员卡上，以将此标记的修正值视为-3"
     },
     "euphoria": {
-      "placeAssetOnAbyss": "放置 a non-story asset you control on top of The Abyss"
+      "placeAssetOnAbyss": "将你控制的1张非故事支援放置到The Abyss的顶部"
     },
     "fragmentation": {
-      "placeAssetOnAbyss": "放置 your highest printed cost asset on top of The Abyss",
-      "nearestEmissaryAttacks": "The nearest Cosmic Emissary attacks you"
+      "placeAssetOnAbyss": "将你印刷费用最高的支援放置到The Abyss的顶部",
+      "nearestEmissaryAttacks": "最近的Cosmic Emissary攻击你"
     },
     "sublimation": {
-      "placeHandOnAbyss": "放置 cards in your hand on top of The Abyss",
-      "nearestEmissaryAttacks": "The nearest Cosmic Emissary attacks you"
+      "placeHandOnAbyss": "将你手中的卡牌放置到The Abyss的顶部",
+      "nearestEmissaryAttacks": "最近的Cosmic Emissary攻击你"
     },
     "theSilence": {
-      "shuffleTopCardIntoAbyss": "洗牌 the top card of your deck into The Abyss"
+      "shuffleTopCardIntoAbyss": "将你牌组顶的卡牌洗入The Abyss"
     },
     "theMiasma": {
-      "shuffleTopCardIntoAbyss": "洗牌 the top card of your deck into The Abyss"
+      "shuffleTopCardIntoAbyss": "将你牌组顶的卡牌洗入The Abyss"
     },
     "fateOfTheValeV1": {
-      "letMarquezCarryOutPlan": "Let Dr. Marquez carry out her plan",
-      "doItOurselves": "Do it ourselves"
+      "letMarquezCarryOutPlan": "让Dr. Marquez执行她的计划",
+      "doItOurselves": "我们自己来"
     },
     "fateOfTheValeV3": {
-      "spendResourcesForKindling": "Spend 5 resources to place 1 additional kindling"
+      "spendResourcesForKindling": "花费5个resource来放置1份额外的引火物"
     },
     "shatteredMemories": {
-      "doNotTakeControl": "Do not take control of a resident"
+      "doNotTakeControl": "不控制任何居民"
     },
     "oldMemory": {
-      "chooseInvestigator": "Choose an investigator to draw that card",
-      "cancelRevelation": "Cancel that card's revelation effect and remove it from the game"
+      "chooseInvestigator": "选择1名调查员抽取该卡牌",
+      "cancelRevelation": "取消该卡牌的revelation效果并将其从游戏中移除"
     }
   },
   "setup": {
-    "gatherSets": "Gather all cards from the following encounter sets: *The Final Day*, *Fate of the Vale*, *Day of the Feast*, *Agents of the Colour*, *Fire!*, *Horrors in the Rock*, *Refractions*, *Residents*, *Transfiguration*, and *The Vale*. These sets are indicated by the following icons:<section class='encounter-sets'><img src='{setImgPath}/the-final-day.png' /><img src='{setImgPath}/fate-of-the-vale.png' /><img src='{setImgPath}/day-of-the-feast.png' /><img src='{setImgPath}/agents-of-the-colour.png' /><img src='{setImgPath}/fire.png' /><img src='{setImgPath}/horrors-in-the-rock.png' /><img src='{setImgPath}/refractions.png' /><img src='{setImgPath}/residents.png' /><img src='{setImgPath}/transfiguration.png' /><img src='{setImgPath}/the-vale.png' /></section>",
-    "nightThree": "Put the _Night Three_ Time Marker card into play. You are not alone.",
-    "shatteredSelf": "Replace each player's investigator card with a Shattered Self investigator card (*see* _Shattered Self_). 移除 each other Shattered Self card from the game.",
-    "mirrorNests": "Gather each location from the *Fate of the Vale* encounter set along with each copy of the double-sided Cosmic Emissary enemy.",
-    "shuffleMirrorNests": "Shuffle the 4 Mirror Nest locations so you do not know which is which and put them into play, unrevealed, along with the Cosmic Emissary enemies according to the placement diagram. Each Cosmic Emissary enemy begins play with its _Colour_ side faceup.",
-    "connections": "Note that each Mirror Nest location is connected to the location clockwise and counter-clockwise from it.",
-    "startingLocation": "Each investigator begins play at a different Mirror Nest location of their choice.",
-    "setAside": "Set the following cards aside, out of play: The Abyss story card, each location from The Vale and Horrors in the Rock encounter sets, the Day of the Feast, Residents, and Fire! encounter sets, each copy of Act 3a—Fate of the Vale (v.I-IV), and both Crystal Parasite enemies.",
-    "removeScenarioReference": "移除 the scenario reference card from *The Vale* encounter set from the game.",
-    "createTheAbyss": "After drawing opening hands, create The Abyss (*see* _The Abyss_).",
-    "seedAbyssDeck": "洗牌 each remaining encounter card along with the top 5 cards of each investigator’s deck together.",
-    "shuffleTrueSelves": "Split the shuffled deck in half and set one half aside. 洗牌 each “true” investigator card into one half, and place this half on top of the other half. This is The Abyss.",
-    "placeTheAbyss": "放置 the double-sided The Abyss card on top of The Abyss, story card side faceup."
+    "gatherSets": "收集以下遭遇套牌中的所有卡牌：*The Final Day*、*Fate of the Vale*、*Day of the Feast*、*Agents of the Colour*、*Fire!*、*Horrors in the Rock*、*Refractions*、*Residents*、*Transfiguration*和*The Vale*。这些套牌由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/the-final-day.png' /><img src='{setImgPath}/fate-of-the-vale.png' /><img src='{setImgPath}/day-of-the-feast.png' /><img src='{setImgPath}/agents-of-the-colour.png' /><img src='{setImgPath}/fire.png' /><img src='{setImgPath}/horrors-in-the-rock.png' /><img src='{setImgPath}/refractions.png' /><img src='{setImgPath}/residents.png' /><img src='{setImgPath}/transfiguration.png' /><img src='{setImgPath}/the-vale.png' /></section>",
+    "nightThree": "将_Night Three_时间标记卡置入场中。你并不孤单。",
+    "shatteredSelf": "将每位玩家的调查员卡替换为Shattered Self调查员卡（*参见*_Shattered Self_）。将每个其他Shattered Self卡牌从游戏中移除。",
+    "mirrorNests": "收集*Fate of the Vale*遭遇套牌中的每个地点，以及每张双面Cosmic Emissary敌人。",
+    "shuffleMirrorNests": "将4个Mirror Nest地点洗匀，使你不清楚哪个是哪个，然后将其与Cosmic Emissary敌人一起按照放置图示未揭示地置入场中。每个Cosmic Emissary敌人以_Colour_面朝上开始游戏。",
+    "connections": "注意每个Mirror Nest地点与其顺时针和逆时针方向的地点相连。",
+    "startingLocation": "每个调查员在其选择的不同的Mirror Nest地点开始游戏。",
+    "setAside": "将以下卡牌备置在场外：The Abyss故事卡、The Vale和Horrors in the Rock遭遇套牌中的每个地点、Day of the Feast、Residents和Fire!遭遇套牌、每张Act 3a—Fate of the Vale (v.I-IV)，以及两个Crystal Parasite敌人。",
+    "removeScenarioReference": "将*The Vale*遭遇套牌中的场景参考卡从游戏中移除。",
+    "createTheAbyss": "在抽取起始手牌后，创建The Abyss（*参见*_The Abyss_）。",
+    "seedAbyssDeck": "将每张剩余的遭遇卡牌与每位调查员牌组顶的5张卡牌一起洗匀。",
+    "shuffleTrueSelves": "将洗匀的牌组分成两半，将其中一半备置一旁。将每张\"真实\"调查员卡洗入其中一半，然后将这一半放在另一半的上方。这就是The Abyss。",
+    "placeTheAbyss": "将双面的The Abyss卡牌以故事卡面朝上放置到The Abyss的顶部。"
   },
   "theAbyss": {
     "title": "The Abyss",
-    "body": "<h3>The Abyss</h3><p class='basic'>The double-sided The Abyss card always covers the top of The Abyss, and is never shuffled in. If 1 or more cards are placed on top of The Abyss, they are placed just beneath The Abyss card, on top of all other cards in The Abyss. If 1 or more cards are shuffled into The Abyss, remove The Abyss card, shuffle the cards into The Abyss, then place The Abyss card back on top.</p><p class='basic'>Whenever an investigator would draw 1 or more cards from the encounter deck (e.g. during the mythos phase, or via a card effect), they instead reveal cards from the bottom of The Abyss until a card with an encounter card back is revealed, and draw that card. Each other revealed card is shuffled and placed back on top of The Abyss (beneath The Abyss card).</p><ul><li>Whenever a card is drawn from The Abyss, refer to the double-sided The Abyss story card to determine how to resolve it.</li><li>_Player card and weakness effects that look at, search, add cards to, or discard cards from the encounter deck cannot interact with The Abyss and all fail._</li><li>_When an encounter card would be discarded in this scenario, it is always placed on top of The Abyss._</li></ul>"
+    "body": "<h3>The Abyss</h3><p class='basic'>双面的The Abyss卡牌始终覆盖在The Abyss的顶部，永远不会被洗入。如果1张或更多卡牌被放置到The Abyss的顶部，它们会被放置在The Abyss卡牌的正下方，位于The Abyss中所有其他卡牌的上方。如果1张或更多卡牌被洗入The Abyss，移除The Abyss卡牌，将这些卡牌洗入The Abyss，然后将The Abyss卡牌放回顶部。</p><p class='basic'>每当调查员要从遭遇牌堆中抽取1张或更多卡牌时（例如在神话阶段，或通过卡牌效果），改为从The Abyss的底部揭示卡牌，直到揭示出一张具有遭遇卡背的卡牌，并抽取该卡牌。每张其他被揭示的卡牌被洗匀后放回The Abyss的顶部（在The Abyss卡牌下方）。</p><ul><li>每当从The Abyss中抽取一张卡牌时，参考双面的The Abyss故事卡以确定如何结算。</li><li><i>玩家卡牌和弱点效果中查看、搜寻、添加卡牌到遭遇牌堆，或从遭遇牌堆弃置卡牌的效果无法与The Abyss互动，全部失败。</i></li><li><i>在本场冒险中，当遭遇卡牌将被弃置时，总是将其放置到The Abyss的顶部。</i></li></ul>"
   },
   "cosmicEmissary": {
     "title": "The Cosmic Emissary",
-    "body": "<h3>The Cosmic Emissary</h3><p class='basic'>The Cosmic Emissary is made of multiple Cosmic Emissary enemies.</p><ul><li>Each Cosmic Emissary enemy enters play \"in formation\" as shown in the placement diagram.</li><li>Each Cosmic Emissary enemy must always stay in formation unless otherwise instructed. If the Cosmic Emissary ever breaks formation, each enemy will move independently from one another.</li><li>Each Cosmic Emissary enemy can be fought and evaded separately. (Unless they have a health value, no damage can be dealt to these enemies.)</li><li>While in formation, each Cosmic Emissary enemy is considered to be at the Mirror Nest its card is physically bordering.</li></ul>",
+    "body": "<h3>The Cosmic Emissary</h3><p class='basic'>The Cosmic Emissary由多个Cosmic Emissary敌人组成。</p><ul><li>每个Cosmic Emissary敌人按照放置图示\"成阵型\"入场。</li><li>除非另有指示，每个Cosmic Emissary敌人必须始终保持阵型。如果Cosmic Emissary打破了阵型，每个敌人将彼此独立移动。</li><li>每个Cosmic Emissary敌人可以分别被攻击和躲避。（除非它们具有生命值，否则无法对这些敌人造成伤害。）</li><li>成阵型时，每个Cosmic Emissary敌人被视为位于其卡牌物理相邻的Mirror Nest地点。</li></ul>",
     "prompt": {
-      "title": "The Cosmic Emissary stares back",
-      "body": "You have looked at the Cosmic Emissary enemy for more than 15 seconds. You are driven insane.",
-      "continue": "Continue",
-      "agendaAlt": "Current agenda card"
+      "title": "The Cosmic Emissary凝视着你",
+      "body": "你注视Cosmic Emissary敌人已超过15秒。你陷入了疯狂。",
+      "continue": "继续",
+      "agendaAlt": "当前密谋卡"
     }
   },
   "shatteredSelf": {
     "title": "Shattered Self",
-    "body": "<h3>Shattered Self</h3><p class='basic'>During setup for this scenario, each investigator is instructed to replace their investigator card with a Shattered Self investigator card included in the *Fate of the Vale* encounter set.</p><ul><li>Each investigator's deck remains the same. For a portion of this scenario, investigators must use the Shattered Self investigator card, and cannot use any of their investigator's abilities. Each investigator should still use their investigator mini-card so they can tell who is who. Any effects on your investigator card that direct you to begin play with a specific asset are resolved prior to swapping your investigator card for a Shattered Self investigator card.</li><li>Any trauma that would normally be placed on your investigator is transferred to your Shattered Self investigator card.</li><li>Any cards that were attached or placed underneath your investigator card are attached to or placed underneath your Shattered Self card.</li><li>Any card effects that refer to your \"true\" investigator card refer to your original investigator card and not your Shattered Self card.</li><li>Your Shattered Self card has the same card title as your \"true\" investigator card. (*e.g: If you are playing Kōhaku Narukami, treat the Shattered Self card as if its title were “Kōhaku Narukami.”*)</li><li>If your Shattered Self is defeated during this scenario, you are _driven insane_.</li></ul>"
+    "body": "<h3>Shattered Self</h3><p class='basic'>在本场冒险的设置期间，每位调查员须将其调查员卡替换为*Fate of the Vale*遭遇套牌中附带的Shattered Self调查员卡。</p><ul><li>每位调查员的牌组保持不变。在本场冒险的部分时间内，调查员必须使用Shattered Self调查员卡，且不能使用其调查员的任何能力。每位调查员仍应使用其调查员小卡以便分辨彼此。调查员卡上指示你开始游戏时带有特定支援的任何效果，在将调查员卡替换为Shattered Self调查员卡之前结算。</li><li>任何通常会放置到你的调查员上的创伤会被转移到你的Shattered Self调查员卡上。</li><li>任何附加在你的调查员卡下或放置在其下的卡牌，改为附加在你的Shattered Self卡下或放置在其下。</li><li>任何卡牌效果中提及你的\"真实\"调查员卡，指的是你原始的调查员卡，而非你的Shattered Self卡。</li><li>你的Shattered Self卡具有与\"真实\"调查员卡相同的卡牌名称。（*例如：如果你扮演Kōhaku Narukami，将Shattered Self卡视为其名称是\"Kōhaku Narukami\"。*）</li><li>如果你的Shattered Self在本场冒险中被击败，你<i>陷入疯狂</i>。</li></ul>"
   },
   "resolutions": {
     "xp": {
-      "cosmicEmissary": "Defeated the Cosmic Emissary and the Colour Out of Space.",
-      "savedTheVale": "Saved the people of Hemlock Isle from a terrible fate.",
-      "eradicatedTheColour": "Eradicated the Colour Out of Space…right?",
-      "survivedTheFeast": "Survived the Feast."
+      "cosmicEmissary": "击败了Cosmic Emissary和Colour Out of Space。",
+      "savedTheVale": "从可怕的命运中拯救了Hemlock Isle的人们。",
+      "eradicatedTheColour": "根除了Colour Out of Space……对吧？",
+      "survivedTheFeast": "在盛宴中幸存。"
     },
     "noResolution": {
-      "title": "No 结局",
-      "body": "<div class='resolution'><p>_If no resolution was reached (each investigator resigned or was defeated)_: Your surroundings are swallowed by an unspeakable brilliance. A familiar euphoria grips you as reality itself shatters around you, and you catch a fleeting glimpse of other faces: human, alien, animal. The bliss turns to excruciating pain as your body sublimates into red gas. As you scream, the thousand other faces scream with you in your mind: you realize each of them is another you in other times, other realities. The other faces refract, split in two, and fracture like a broken mirror again, as every version of you is remade into something new. And then, a warmth. A wholeness. There is no you anymore. Only color and light. At last, you have found your place.</p><ul><li>In your Campaign Log, record *the investigators became the true Feast of Hemlock Vale*.</li><li>The investigators are devoured (each investigator is killed).</li><li>The investigators lose the campaign.</li></ul></div>"
+      "title": "无结局",
+      "body": "<div class='resolution'><p><i>如果未达成任何结局（每位调查员撤退或被击败）</i>：你的周围被难以言喻的光辉吞没。一种熟悉的欣快感攫住了你，现实本身在你周围破碎，你瞥见其他面孔一闪而过：人类的、异形的、动物的。极乐转为剧痛，你的身体升华成红色的气体。当你尖叫时，千张其他的面孔也在你脑海中随你一同尖叫：你意识到它们每一个都是在其他时间、其他现实中的另一个你。其他的面孔折射、分裂、再次破碎，如同一面破碎的镜子，每个版本的你都被重塑为某种新的存在。然后，温暖。完整。不再有你。只有色彩与光芒。终于，你找到了你的归宿。</p><ul><li>在你的战役日志中，记录<i>调查员们成为了真正的Feast of Hemlock Vale</i>。</li><li>调查员们被吞噬了（每位调查员死亡）。</li><li>调查员们输掉了战役。</li></ul></div>"
     },
     "resolution1": {
       "title": "结局 1",
-      "body": "<div class='resolution'><p>_Resolution 1_: \"Don't forget me.\" Dr. Marquez climbs up to the cusp of the brilliant void and looks down at you with measured resolve before she flings herself into the corona of light. The smoky human shape within the brilliant ring wavers, then merges into an undimensioned rainbow that shoots upward out of the dying fluorescence. A small shockwave knocks you prone.</p><p>In darkness, the massive undergound chamber feels like a grave. You clamber to the top of the mound and look up through the sinkhole at a sky full of stars. The silver light spirals weakly off into the distance. Your heart is heavy as you clutch Dr. Marquez's satchel: all that is left of the professor, as far as you know.</p><p>\"Is anyone down there?\" calls a shaky voice. You look up to see the silhouette of one of the Vale residents, wearing a tattered white-gold cloak. They have the look of someone who has awoken from a bad dream. You hesitate, but then call back. After a minute, a thick rope drops down, and you are hauled up to stand in the splintered wreckage of Hemlock Vale. The survivors gather around you.</p><p>\"Please, if you can find it in your heart, forgive us,\" one says. Another sheds their mask and tattered cloak. Past the edge of the crowd, you think you see a familiar rabbit mask peeking out from the shadows, but when you turn your head to look, it has already vanished.</p><ul><li>Update your Campaign Log.<ul><li>Cross out the name of each resident that was not under control of an investigator at the end of the game.</li><li>In your Campaign Log, record *Dr. Marquez sacrificed herself for the Vale*.</li></ul></li><li>If Dr. Rosa Marquez is part of an investigator's deck, remove her from that investigator's deck.</li><li>Each investigator suffers 1 physical trauma and 1 mental trauma as they grieve the loss of Dr. Marquez and recover from the degenerative effects of the Colour.</li><li>Each investigator earns experience equal to the Victory X value of each card in the victory display. Each investigator earns 5 bonus experience, as they have defeated the Cosmic Emissary and the Colour Out of Space.<ul><li>_Experience_: {xp}</li></ul></li><li>The investigators win the campaign!</li><li>Proceed to _Epilogue_.</li></ul></div>"
+      "body": "<div class='resolution'><p><i>结局1</i>：\"别忘了我。\" Dr. Marquez爬上辉煌虚空的边缘，带着坚定的决心俯视着你，然后纵身跃入光之冠。光辉圆环中烟雾缭绕的人形摇曳着，随后融入一道无形的彩虹，从垂死的荧光中向上射出。一道小型冲击波将你击倒。</p><p>在黑暗中，巨大的地下洞室宛如坟墓。你攀上土堆顶端，透过落水洞仰望满天繁星。银色的光芒微弱地螺旋着消失在远方。你紧握着Dr. Marquez的背包，心情沉重：据你所知，这是这位教授留下的全部了。</p><p>\"下面有人吗？\"一个颤抖的声音喊道。你抬头看到一位Vale居民的身影，披着破旧的白金色斗篷。他们看起来像是刚从噩梦中醒来。你犹豫了一下，然后回应。片刻后，一根粗绳垂下，你被拉了上去，站在Hemlock Vale的破碎残骸中。幸存者们聚集在你身边。</p><p>\"请，如果你能从心底原谅我们，\"一个人说。另一人脱下面具和破烂的斗篷。在人群边缘之外，你似乎看到一个熟悉的兔子面具从阴影中窥视，但当你转头去看时，它已经消失不见了。</p><ul><li>更新你的战役日志。<ul><li>划掉游戏结束时未被调查员控制的每位居民的名字。</li><li>在你的战役日志中，记录<i>Dr. Marquez为山谷牺牲了自己</i>。</li></ul></li><li>如果Dr. Rosa Marquez在某位调查员的牌组中，将其从该调查员的牌组中移除。</li><li>每位调查员承受1点肉体创伤和1点精神创伤，因为他们哀悼Dr. Marquez的逝去，并从Colour的退化性影响中恢复。</li><li>每位调查员获得等同于胜利区中每张卡牌胜利X值的经验。每位调查员获得5点额外经验，因为他们击败了Cosmic Emissary和Colour Out of Space。<ul><li><i>经验</i>：{xp}</li></ul></li><li>调查员们赢得了战役！</li><li>进行至<i>Epilogue</i>。</li></ul></div>"
     },
     "resolution2": {
       "title": "结局 2",
-      "body": "<div class='resolution'><p>_Resolution 2_: Realizing the professor's intention, you press her satchel back into her arms clamber up the petrified pile of bodies to stand before the blinding abyss. You clutch the prismatic shard in your hand and look back one last time. The professor stares up at you with a look of utter disbelief. She shouts your name as you turn to face the brilliant spiraling maw. Holding the prismatic shard to your chest, you fling yourself into the infinite void.</p><p>A feeling of intense euphoria greets you. Folded into the spiraling light are faces: human, animal, alien. You smile, and a thousand mouths smile along with you: each of them a reflection of you in another time, another place, another reality. You feel a warm kinship with these other selves as you sink deeper into the void. The bliss gives way to calm, then to numbness. The other faces refract, split in two, and refract again, as your very being is sundered.</p><p>A wordless scream registers in your splintered mind, accompanied by excruciating pain. You feel yourself dissolve, along with the abyss. And then, oblivion.</p><ul><li>In your Campaign Log, record *the investigators sacrificed themselves for the Vale*.</li><li>The investigators are devoured (each investigator is killed).</li><li>The investigators win the campaign, but are annihilated.</li><li>Proceed to _Epilogue_.</li></ul></div>"
+      "body": "<div class='resolution'><p><i>结局2</i>：意识到教授的意图，你将她的背包塞回她怀中，然后爬上石化的人堆，站在刺眼的深渊前。你手中紧握棱镜碎片，最后一次回首。教授抬头看着你，满脸难以置信。当你转身面对那辉煌螺旋的巨口时，她呼喊着你的名字。将棱镜碎片贴在胸前，你纵身跃入无尽的虚空。</p><p>强烈的欣快感迎接着你。螺旋光芒中折叠着无数面孔：人类的、动物的、异形的。你微笑着，上千张嘴与你一同微笑：它们每一个都是你在另一个时间、另一个地点、另一个现实中的倒影。当你更深地沉入虚空时，你感到与这些其他自我之间温暖的亲情。极乐转为平静，然后是麻木。其他的面孔折射、分裂、再次折射，因为你的存在本身被撕裂。</p><p>无声的尖叫在你破碎的脑海中回响，伴随着剧痛。你感到自己与深渊一同溶解。然后，湮灭。</p><ul><li>在你的战役日志中，记录<i>调查员们为山谷牺牲了自己</i>。</li><li>调查员们被吞噬了（每位调查员死亡）。</li><li>调查员们赢得了战役，但被湮灭了。</li><li>进行至<i>Epilogue</i>。</li></ul></div>"
     },
     "resolution3": {
       "title": "结局 3",
-      "body": "<div class='resolution'><p>_Resolution 3_: You nearly collapse from exhaustion as soon as you enter the derelict lighthouse. Your motley crew of survivors is composed of many dazed locals, mariners from Akwan, and confused tourists. As you dress their wounds, they look at you helplessly. Outside, the sun colors the sky in vivid hues.</p><p>You step out into the clean morning light and draw your first easy breath in days. The entirety of Hemlock Isle is buried under white snowy ash, giving it the look of early winter. All that remains of the fecund western woods is the great, knotted hollow of an ancient tree, its tangled branches clawing at the sky.</p><p>\"We have plenty to tell the board at Miskatonic University,\" Dr. Marquez sidles up next to you, then lets out a weary sigh. \"But I doubt they'll understand what really happened here.\" You nod, distracted. Across the bay, a brief, gossamer wisp of cloud catches the sunlight. When you blink, it has vanished.</p><ul><li>Update your Campaign Log.<ul><li>Cross out the name of each resident that was in the victory display at the end of the game.</li><li>Record *the Vale was saved*.</li></ul></li><li>Each investigator suffers 2 physical trauma and 2 mental trauma as they grapple with the profound loss of life and the terror that still lives beneath Hemlock Isle.</li><li>Each investigator earns experience equal to the Victory X value of each card in the victory display. Each investigator earns 3 bonus experience, as they have saved the people of Hemlock Isle from a terrible fate.<ul><li>_Experience_: {xp}</li></ul></li><li>The investigators win the campaign!</li><li>Proceed to _Epilogue_.</li></ul></div>"
+      "body": "<div class='resolution'><p><i>结局3</i>：你一进入废弃的灯塔就几乎因疲惫而倒下。你杂乱的幸存者队伍由许多茫然的当地人、来自Akwan的水手，以及困惑的游客组成。当你为他们包扎伤口时，他们无助地看着你。外面，太阳将天空染成鲜艳的色彩。</p><p>你步入清新的晨光中，数日来第一次轻松地呼吸。整个Hemlock Isle被白雪般的灰烬覆盖，宛如初冬。昔日肥沃的西部树林仅剩一棵古老大树那巨大而扭曲的空心树干，其纠缠的枝丫向天空抓挠。</p><p>\"我们有很多事要告诉Miskatonic University的董事会，\"Dr. Marquez溜到你身边，然后疲惫地叹了口气。\"但我怀疑他们不会理解这里真正发生了什么。\"你心不在焉地点头。海湾对岸，一缕轻薄的云丝捕捉到阳光。当你眨眼时，它已消失不见。</p><ul><li>更新你的战役日志。<ul><li>划掉游戏结束时在胜利区中的每位居民的名字。</li><li>记录<i>山谷被拯救了</i>。</li></ul></li><li>每位调查员承受2点肉体创伤和2点精神创伤，因为他们要应对生命的惨重损失，以及仍然潜伏在Hemlock Isle下方的恐怖。</li><li>每位调查员获得等同于胜利区中每张卡牌胜利X值的经验。每位调查员获得3点额外经验，因为他们从可怕的命运中拯救了Hemlock Isle的人们。<ul><li><i>经验</i>：{xp}</li></ul></li><li>调查员们赢得了战役！</li><li>进行至<i>Epilogue</i>。</li></ul></div>"
     },
     "resolution4": {
       "title": "结局 4",
-      "body": "<div class='resolution'><p>_Resolution 4_: The lighthouse is wreathed in a murky gray smoke. You and the remaining survivors try to sleep through the night, but you are plagued by nightmares. A burning tree. A falling star. The ghostly outline of Mother Rachel, pointing accusingly at you with a long ceremonial knife.</p><p>In the morning, you step out into the gray, featureless landscape. Nothing was spared from the blaze. The island is covered in fine gray ash, broken only by a few bent trees.</p><p>\"We have plenty to tell the board at Miskatonic University,\" Dr. Marquez sidles up next to you, then lets out a weary sigh. \"But I doubt they'll understand what really happened here.\" You nod, distracted. Across the bay, a brief, gossamer wisp of cloud catches the sunlight. When you blink, it has vanished.</p><ul><li>Update your Campaign Log.<ul><li>Cross out the name of each resident that was not under control of an investigator at the end of the game.</li><li>In your Campaign Log, record *the Vale burned*.</li></ul></li><li>Each investigator suffers 2 physical trauma and 2 mental trauma as they grapple with the profound loss of life and the terror that still lives beneath Hemlock Isle.</li><li>Each investigator earns experience equal to the Victory X value of each card in the victory display. Each investigator earns 3 bonus experience for eradicating the Colour Out of Space…right?<ul><li>_Experience_: {xp}</li></ul></li><li>The investigators win the campaign?</li><li>Proceed to _Epilogue_.</li></ul></div>"
+      "body": "<div class='resolution'><p><i>结局4</i>：灯塔被灰蒙蒙的烟雾所笼罩。你和剩余的幸存者试图彻夜入睡，但噩梦不断侵扰。一棵燃烧的树。一颗坠落的星。Mother Rachel的幽灵轮廓，用一柄长长的仪式刀指着你。</p><p>清晨，你步入灰色而荒芜的荒原。烈火吞噬了一切，无一幸免。岛屿被细灰覆盖，仅有几棵弯曲的树木打破单调。</p><p>\"我们有很多事要告诉Miskatonic University的董事会，\"Dr. Marquez溜到你身边，然后疲惫地叹了口气。\"但我怀疑他们不会理解这里真正发生了什么。\"你心不在焉地点头。海湾对岸，一缕轻薄的云丝捕捉到阳光。当你眨眼时，它已消失不见。</p><ul><li>更新你的战役日志。<ul><li>划掉游戏结束时未被调查员控制的每位居民的名字。</li><li>在你的战役日志中，记录<i>山谷被焚毁了</i>。</li></ul></li><li>每位调查员承受2点肉体创伤和2点精神创伤，因为他们要应对生命的惨重损失，以及仍然潜伏在Hemlock Isle下方的恐怖。</li><li>每位调查员获得等同于胜利区中每张卡牌胜利X值的经验。每位调查员获得3点额外经验，因为他们根除了Colour Out of Space……对吧？<ul><li><i>经验</i>：{xp}</li></ul></li><li>调查员们赢得了战役？</li><li>进行至<i>Epilogue</i>。</li></ul></div>"
     },
     "resolution5": {
       "title": "结局 5",
-      "body": "<div class='resolution'><p>_Resolution 5_: Dr. Marquez shakes you awake. \"You were talking in your sleep. It didn't sound like you, though. It wasn't any language I've ever heard.\" Your mind is flooded with unfamiliar memories. You, in a smoky speakeasy, speaking in someone else's voice. Skirting the shadows of a street corner as a tabby cat. Drinking in sunlight as a lilac blossom. Weeping into your hands in a chapel.</p><p>Rather than share, you follow the professor outside into the painful mid-morning sun. The light itself reminds you of the spiraling abyss deep below the Vale, and makes you queasy. The entirety of Hemlock Isle is buried under white snowy ash, giving it the look of early winter.</p><p>\"We have plenty to tell the board at Miskatonic University,\" Dr. Marquez sidles up next to you, then lets out a weary sigh. \"But I doubt they'll understand what really happened here.\" You nod along, your vision swirling. Even when you close your eyes, you can still see the impossible brilliance.</p><p>\"Are you alright?\" Dr. Marquez repeats your name. The more you hear it, the more absurd it sounds. You say it back to her, giggling. The world around you shines with a horrible incandescence.</p><p>Try as you might, you can't stop laughing.</p><ul><li>Update your Campaign Log.<ul><li>Cross out the name of each resident that was not under control of an investigator at the end of the game.</li><li>Record *the investigators barely survived the Feast of Hemlock Vale*.</li></ul></li><li>Each investigator suffers 3 physical trauma and 3 mental trauma as they are haunted by the brilliant, maddening effects of the Colour Out of Space.</li><li>Each investigator earns experience equal to the Victory X value of each card in the victory display. Each investigator earns 2 bonus experience for surviving the Feast.<ul><li>_Experience_: {xp}</li></ul></li><li>The investigators win the campaign…but nobody else did.</li><li>Proceed to _Epilogue_.</li></ul></div>"
+      "body": "<div class='resolution'><p><i>结局5</i>：Dr. Marquez将你摇醒。\"你在说梦话。不过听起来不像你。那不是我听过的任何语言。\"你的脑海中涌入陌生的记忆。你，在一家烟雾缭绕的地下酒吧里，用别人的声音说话。在街角阴影中徘徊，如同一只虎斑猫。在阳光下畅饮，如同一朵丁香花。在教堂中双手掩面哭泣。</p><p>你没有分享，而是跟着教授走到外面，步入刺眼的上午阳光中。光线本身让你想起Vale下方螺旋的深渊，令你恶心。整个Hemlock Isle被白雪般的灰烬覆盖，宛如初冬。</p><p>\"我们有很多事要告诉Miskatonic University的董事会，\"Dr. Marquez溜到你身边，然后疲惫地叹了口气。\"但我怀疑他们不会理解这里真正发生了什么。\"你点头附和，视野旋转。即使你闭上眼睛，仍然能看到那不可能的光辉。</p><p>\"你还好吗？\"Dr. Marquez重复着你的名字。你越是听到它，就越觉得荒谬。你把它重复回给她，咯咯笑起来。你周围的世界闪耀着可怕的炽烈光芒。</p><p>尽管你竭尽全力，却无法停止大笑。</p><ul><li>更新你的战役日志。<ul><li>划掉游戏结束时未被调查员控制的每位居民的名字。</li><li>记录<i>调查员们在Feast of Hemlock Vale中勉强幸存</i>。</li></ul></li><li>每位调查员承受3点肉体创伤和3点精神创伤，因为他们被Colour Out of Space的辉煌而疯狂的效果所缠绕。</li><li>每位调查员获得等同于胜利区中每张卡牌胜利X值的经验。每位调查员获得2点额外经验，因为他们从盛宴中幸存。<ul><li><i>经验</i>：{xp}</li></ul></li><li>调查员们赢得了战役……但其他人都没能。</li><li>进行至<i>Epilogue</i>。</li></ul></div>"
     }
   },
   "codex": {
     "leahAtwood": {
       "title": "{'{'}codex{'}'} 法典 2: Leah Atwood",
-      "act2": "<h3>@:theFeastOfHemlockVale.fateOfTheVale.codex.leahAtwood.title </h3><p>_If it is Act 2:_</p><p>\"What on earth?\" Leah gasps in awe and holds one hand up against the light, as if pressing it to a pane of glass. \"It's so incredible.\"</p><p class='basic right'>Search all out-of-play areas for an Item asset and draw it. An investigator may trigger this codex again during a different act.</p>",
-      "act3": "<p>_Otherwise:_</p><p>\"This was our home,\" Leah weeps. \"Rachel, what were you thinking? This is all my fault. I stood by and let this happen.\"</p><p class='basic right'>Each investigator may either draw 2 cards or heal 1 horror.</p>",
+      "act2": "<h3>@:theFeastOfHemlockVale.fateOfTheVale.codex.leahAtwood.title </h3><p><i>如果处于Act 2：</i></p><p>\"这是什么？\"Leah敬畏地喘息着，抬起一只手抵住光芒，仿佛在按压一扇玻璃。\"太不可思议了。\"</p><p class='basic right'>在所有场外区域中搜寻1张Item支援并抽取之。调查员可以在不同的act期间再次触发此法典。</p>",
+      "act3": "<p><i>否则：</i></p><p>\"这里曾是我们的家，\"Leah哭泣着。\"Rachel，你在想什么？这都是我的错。我袖手旁观，让这一切发生了。\"</p><p class='basic right'>每位调查员可以选择抽取2张卡牌或治愈1点恐惧。</p>",
       "label": {
-        "drawTwo": "抽牌 2 cards",
-        "healHorror": "Heal 1 horror",
-        "doNotExtend": "Do not extend the search",
-        "drawItem": "抽牌 an Item asset, or extend the search into a deck"
+        "drawTwo": "抽取2张卡牌",
+        "healHorror": "治愈1点恐惧",
+        "doNotExtend": "不扩大搜寻范围",
+        "drawItem": "抽取1张Item支援，或将搜寻范围扩大至牌组"
       }
     },
     "simeonAtwood": {
       "title": "{'{'}codex{'}'} 法典 3: Simeon Atwood",
-      "act2": "<h3>@:theFeastOfHemlockVale.fateOfTheVale.codex.simeonAtwood.title </h3><p>_If it is Act 2:_</p><p>Simeon looks at the dazzling light with wide eyes. \"This is more beautiful than any fireworks,\" he says, mesmerized.</p><p class='basic right'>Automatically evade each Cosmic Emissary enemy in play. An investigator may trigger this codex again during a different act.</p>",
-      "act3": "<p>_If it is Act 3a: Fate of the Vale (v.III):_</p><p>Simeon jumps on top of a smoldering hay bale, cackling. \"This is amazing! Take that, Auntie Rachel!\" He lobs a firecracker.</p><p class='basic right'>Choose a location and place 3 resources on it, as kindling.</p>",
-      "otherwise": "<p>_Otherwise:_</p><p>\"Have you seen Digby?\" Simeon looks around, seemingly lost.</p><p class='basic right'>Each investigator may either draw 1 card or gain 2 resources.</p>",
+      "act2": "<h3>@:theFeastOfHemlockVale.fateOfTheVale.codex.simeonAtwood.title </h3><p><i>如果处于Act 2：</i></p><p>Simeon瞪大眼睛看着那耀眼的光芒。\"这比任何烟花都美丽，\"他着迷地说。</p><p class='basic right'>自动躲避场中每个Cosmic Emissary敌人。调查员可以在不同的act期间再次触发此法典。</p>",
+      "act3": "<p><i>如果处于Act 3a: Fate of the Vale (v.III)：</i></p><p>Simeon跳上一捆冒烟的干草堆，咯咯笑着。\"太棒了！去你的，Rachel阿姨！\"他扔出一颗鞭炮。</p><p class='basic right'>选择1个地点并在其上放置3个resource作为引火物。</p>",
+      "otherwise": "<p><i>否则：</i></p><p>\"你看到Digby了吗？\"Simeon环顾四周，似乎迷了路。</p><p class='basic right'>每位调查员可以选择抽取1张卡牌或获得2个resource。</p>",
       "label": {
-        "drawOne": "抽牌 1 card",
-        "gainResources": "Gain 2 resources"
+        "drawOne": "抽取1张卡牌",
+        "gainResources": "获得2个资源"
       }
     },
     "williamHemlock": {
       "title": "{'{'}codex{'}'} 法典 4: William Hemlock",
-      "act2": "<h3>@:theFeastOfHemlockVale.fateOfTheVale.codex.williamHemlock.title </h3><p>_If it is Act 2:_</p><p>\"I never imagined something so transcendent and terrible could exist.\" The Hemlock heir stares, transfixed, at the swirling light.</p><p class='basic right'>Each investigator gains 1 clue (from the token pool). An investigator may trigger this codex again during a different act.</p>",
-      "act3": "<p>_If it is Act 3a: Fate of the Vale (v.II):_</p><p>\"Get them all to safety!\" William shouts, brandishing a table leg.</p><p class='basic right'>Draw a Resident card underneath any location and put it into play at that location, exhausted, enemy side faceup.</p>",
-      "otherwise": "<p>_Otherwise:_</p><p>William jots another purple verse in his pocketbook. \"My family's legacy is so like the cup of Socrates. Death lies therein, but so does freedom and release…Oh, and. And…release rhymes with 'feast'…\"</p><p class='basic right'>Each investigator may draw up to 2 cards.</p>",
+      "act2": "<h3>@:theFeastOfHemlockVale.fateOfTheVale.codex.williamHemlock.title </h3><p><i>如果处于Act 2：</i></p><p>\"我从未想过世间竟有如此超凡而可怕的存在。\"Hemlock家族的继承人凝视着旋转的光芒，入了迷。</p><p class='basic right'>每位调查员获得1个clue（从token池）。调查员可以在不同的act期间再次触发此法典。</p>",
+      "act3": "<p><i>如果处于Act 3a: Fate of the Vale (v.II)：</i></p><p>\"把他们都带到安全的地方！\"William大喊着，挥舞着一条桌腿。</p><p class='basic right'>在任意地点下方抽取1张Resident卡牌，并将其以横置、敌人面朝上置入场中，位于该地点。</p>",
+      "otherwise": "<p><i>否则：</i></p><p>William在笔记本中又写下一段紫色的诗句。\"我的家族遗产就像苏格拉底的酒杯。死亡蕴藏其中，但自由与解脱亦在其中……哦，还有。而且……release与feast押韵……\"</p><p class='basic right'>每位调查员可以抽取最多2张卡牌。</p>",
       "label": {
-        "drawNone": "抽牌 no cards",
-        "drawOne": "抽牌 1 card",
-        "drawTwo": "抽牌 2 cards"
+        "drawNone": "不抽取卡牌",
+        "drawOne": "抽取1张卡牌",
+        "drawTwo": "抽取2张卡牌"
       }
     },
     "riverHawthorne": {
       "title": "{'{'}codex{'}'} 法典 5: River Hawthorne",
-      "act2": "<h3>@:theFeastOfHemlockVale.fateOfTheVale.codex.riverHawthorne.title </h3><p>_If it is Act 2:_</p><p>\"Oh, my stars—\" River stares at the glimmering horror at the center of the chamber. For once, they are at a loss for words.</p><p class='basic right'>You may play an Item card from your hand, ignoring all costs. An investigator may trigger this codex again during a different act.</p>",
-      "act3": "<p>_If it is Act 3a: Fate of the Vale (v.II):_</p><p>\"Hurry up. You're slower than an evening with my extended family,\" River herds a local toward you. \"Here, take them!\"</p><p class='basic right'>Draw a Resident card underneath any location and put it into play at that location, exhausted, enemy side faceup.</p>",
-      "otherwise": "<p>_Otherwise:_</p><p>\"Well, this whole thing was a wash.\" River looks at you glumly. \"But I suppose this miserable rock was always a lost cause.\" Their expression turns mischievous. \"At least the Hemlock fortune is where it belongs.\"</p><p class='basic right'>Gain 4 resources.</p>"
+      "act2": "<h3>@:theFeastOfHemlockVale.fateOfTheVale.codex.riverHawthorne.title </h3><p><i>如果处于Act 2：</i></p><p>\"哦，我的天哪——\"River凝视着洞室中央闪烁的恐怖之物。这一次，他们无言以对。</p><p class='basic right'>你可以从手牌中打出1张Item卡牌，忽略所有费用。调查员可以在不同的act期间再次触发此法典。</p>",
+      "act3": "<p><i>如果处于Act 3a: Fate of the Vale (v.II)：</i></p><p>\"快点。你比我大家族的一整个晚上还慢，\"River赶着一位当地人走向你。\"给你，带走他们！\"</p><p class='basic right'>在任意地点下方抽取1张Resident卡牌，并将其以横置、敌人面朝上置入场中，位于该地点。</p>",
+      "otherwise": "<p><i>否则：</i></p><p>\"好吧，这整件事都泡汤了。\"River沮丧地看着你。\"但我猜这座悲惨的岩石一直是个失败的事业。\"他们的表情变得顽皮。\"至少Hemlock的财产回到了它该在的地方。\"</p><p class='basic right'>获得4个resource。</p>"
     },
     "gideonMizrah": {
       "title": "{'{'}codex{'}'} 法典 6: Gideon Mizrah",
-      "act2": "<h3>@:theFeastOfHemlockVale.fateOfTheVale.codex.gideonMizrah.title </h3><p>_If it is Act 2:_</p><p>The many-colored abyss is reflected in the old sailor's eyes. \"T'ain't the first time I seen this,\" he says soberly, but says nothing more.</p><p class='basic right'>Each investigator may take an additional action during their next turn. An investigator may trigger this codex again during a different act.</p>",
-      "act3": "<p>_If it is Act 3a: Fate of the Vale (v.I):_</p><p>Gideon holds up a glassy shard. \"It came from the rock. The one the captain threw down the well. But we weren't rid of it. Ne'er were.\"</p><p class='basic right'>Automatically evade the Cosmic Emissary enemy at your location.</p>",
-      "otherwise": "<p>_Otherwise:_</p><p>\"If I don' make it out of here, find my niece an' give 'er this. She's all I have left,\" Gideon says, handing you a salt-stained journal.</p><p class='basic right'>Remove 1 doom from the current agenda.</p>"
+      "act2": "<h3>@:theFeastOfHemlockVale.fateOfTheVale.codex.gideonMizrah.title </h3><p><i>如果处于Act 2：</i></p><p>五彩深渊倒映在老水手的双眼中。\"这 ain't 我第一次见到这个，\"他严肃地说，但不再多言。</p><p class='basic right'>每位调查员在其下一回合可以执行1个额外行动。调查员可以在不同的act期间再次触发此法典。</p>",
+      "act3": "<p><i>如果处于Act 3a: Fate of the Vale (v.I)：</i></p><p>Gideon举起一块玻璃般的碎片。\"它来自那块岩石。船长扔进井里的那块。但我们没能摆脱它。从来没能。\"</p><p class='basic right'>自动躲避你所在地点的Cosmic Emissary敌人。</p>",
+      "otherwise": "<p><i>否则：</i></p><p>\"如果我没能从这儿出去，找到我的侄女，把这个给她。她是我唯一的亲人了，\"Gideon说着，递给你一本盐渍的日记。</p><p class='basic right'>从当前密谋上移除1个doom。</p>"
     },
     "judithPark": {
       "title": "{'{'}codex{'}'} 法典 7: Judith Park",
-      "act2": "<h3>@:theFeastOfHemlockVale.fateOfTheVale.codex.judithPark.title </h3><p>_If it is Act 2:_</p><p>Judith fires at the shining void, then lowers her rifle and stares at the spirals of light and color. \"What the hell is this thing?\"</p><p class='basic right'>Choose an enemy at any location and automatically evade it. An investigator may trigger this codex again during a different act.</p>",
-      "act3": "<p>_Otherwise:_</p><p>\"If we make it out of this alive, you're buying me a drink. There's a speakeasy in Boston that makes the best hooch.\" She locks eyes with you. \"And no, I'm not taking no for an answer.\"</p><p class='basic right'>Search your deck, hand, and discard pile for a Weapon card and play it, ignoring all costs.</p>"
+      "act2": "<h3>@:theFeastOfHemlockVale.fateOfTheVale.codex.judithPark.title </h3><p><i>如果处于Act 2：</i></p><p>Judith向闪耀的虚空开火，然后放下步枪，凝视着光与色的螺旋。\"这他妈是什么东西？\"</p><p class='basic right'>选择任意地点的1个敌人并自动躲避它。调查员可以在不同的act期间再次触发此法典。</p>",
+      "act3": "<p><i>否则：</i></p><p>\"如果我们能活着出去，你要请我喝一杯。波士顿有一家地下酒吧，酿的酒最棒。\"她与你对视。\"而且，我不接受拒绝。\"</p><p class='basic right'>在你的牌组、手牌和弃牌堆中搜寻1张Weapon卡牌并打出它，忽略所有费用。</p>"
     },
     "theoPeters": {
       "title": "{'{'}codex{'}'} 法典 8: Theo Peters",
-      "act2": "<h3>@:theFeastOfHemlockVale.fateOfTheVale.codex.theoPeters.title </h3><p>_If it is Act 2:_</p><p>\"It's so beautiful,\" Theo looks up at the shimmering light and holds one hand out, as if to touch it. \"Like at least five sunsets' worth of beautiful. I wish Lizzie could see this.\" He pauses. \"Actually, I'm glad she can't.\"</p><p class='basic right'>You may search The Abyss for a location, put it into play, and immediately move to it. An investigator may trigger this codex again during a different act.</p>",
-      "otherwise": "<p>_Otherwise:_</p><p>\"My sister was right,\" Theo says soberly. \"She was right about everything. I just hope I get to see her again.\"</p><p class='basic right'>Disengage from each enemy and move to any location.</p>"
+      "act2": "<h3>@:theFeastOfHemlockVale.fateOfTheVale.codex.theoPeters.title </h3><p><i>如果处于Act 2：</i></p><p>\"太美了，\"Theo抬头望着闪烁的光芒，伸出一只手，仿佛要触碰它。\"至少有五个日落那么美。我真希望Lizzie能看到这个。\"他停顿了一下。\"其实，我很高兴她看不到。\"</p><p class='basic right'>你可以在The Abyss中搜寻1个地点，将其置入场中，并立即移动过去。调查员可以在不同的act期间再次触发此法典。</p>",
+      "otherwise": "<p><i>否则：</i></p><p>\"我姐姐是对的，\"Theo严肃地说。\"她关于一切都是对的。我只希望能再见到她。\"</p><p class='basic right'>与每个敌人脱离交战并移动到任意地点。</p>"
     },
     "drRosaMarquez": {
       "title": "{'{'}codex{'}'} 法典 Θ: Dr. Rosa Marquez",
-      "act1": "<h3>@:theFeastOfHemlockVale.fateOfTheVale.codex.drRosaMarque.title </h3><p>_If it is Act 1:_</p><p>\"Marika?\" The woman with the dark hair looks at you, dazed. You can't remember your name, but Marika doesn't sound right…does it? \"I forgot something, Marika. But I remembered you.\"</p><p class='basic right'>Reveal the bottom 6 cards of The Abyss. You may draw any of them. Place the rest back on top of The Abyss in any order. An investigator may trigger this codex again during a different act.</p>",
-      "act3": "<p>_If it is Act 3a: Fate of the Vale (v.I):_</p><p>\"I understand what it is,\" Dr. Marquez says. \"It's a living being. Some primal species, or something not of this world. It was brought here—perhaps by Captain Hemlock—and burrowed deep underground, where it permeated water, soil, crops. Everything. It is inherently poisonous to everything around it. Sort of a living miasma. A barely sentient numbing sickness. It emerged from Pearl Ridge 20 years ago, but it wasn't ready to…to leave.\" The professor pulls out a phosphorescent shard. \"I think it came from this. One of the original shards that brought it to the island. The being drains its host like a parasite and leaves a crystallized husk behind. Freezes it in time. And then the parasite hatches as a gas from the 'shell,' joining…It.\" She sighs. \"The grant committee is never going to believe this.\"</p><p class='basic right'>Each investigator gains 1 clue (from the token pool).</p>",
-      "otherwise": "<p>_Otherwise:_</p><p>\"We never should have come here. This is all my fault.\" Dr. Marquez says despondently.</p><p class='basic right'>Each investigator gains 1 clue (from the token pool). An investigator may trigger this codex again during a different act.</p>",
+      "act1": "<h3>@:theFeastOfHemlockVale.fateOfTheVale.codex.drRosaMarque.title </h3><p><i>如果处于Act 1：</i></p><p>\"Marika？\"那位黑发女子迷茫地看着你。你记不起自己的名字，但Marika听起来不太对……是吗？\"我忘记了什么，Marika。但我记得你。\"</p><p class='basic right'>揭示The Abyss底部的6张卡牌。你可以抽取其中任意张。将其余卡牌以任意顺序放回The Abyss的顶部。调查员可以在不同的act期间再次触发此法典。</p>",
+      "act3": "<p><i>如果处于Act 3a: Fate of the Vale (v.I)：</i></p><p>\"我明白它是什么了，\"Dr. Marquez说道。\"它是一种活物。某种原始物种，或者某种不属于这个世界的东西。它被带到这里——也许是被Captain Hemlock——然后钻入地下深处，在那里渗透了水源、土壤、庄稼。一切。它天生对周围的一切都有毒。某种活瘴气。一种 barely 有知觉的麻木病态。它20年前从Pearl Ridge出现，但它还没准备好……离开。\"教授掏出一块磷光碎片。\"我想它来自这个。将它带到岛上的原始碎片之一。这个存在像寄生虫一样榨干宿主，然后留下一个结晶化的空壳。将其冻结在时间中。然后寄生虫从'壳'中孵化成气体，加入……它。\"她叹了口气。\"拨款委员会永远不会相信这个。\"</p><p class='basic right'>每位调查员获得1个clue（从token池）。</p>",
+      "otherwise": "<p><i>否则：</i></p><p>\"我们根本不该来这儿。这都是我的错。\"Dr. Marquez沮丧地说。</p><p class='basic right'>每位调查员获得1个clue（从token池）。调查员可以在不同的act期间再次触发此法典。</p>",
       "label": {
-        "doneDrawing": "Done drawing"
+        "doneDrawing": "抽取完毕"
       }
     },
     "bertieMusgrave": {
       "title": "{'{'}codex{'}'} 法典 Ω: Bertie Musgrave",
-      "body": "<h3>@:theFeastOfHemlockVale.fateOfTheVale.codex.bertieMusgrave.title </h3><p>\"It was rather like a trap, wasn't it?\" The young man looks grave at the devastation unfolding throughout the village. \"The infectious bliss was a way for this invisible predator to keep its victims docile.\" He laughs emptily. \"I am a scientist. I suppose I should be jotting notes and taking samples. But all I want to do is go somewhere warm and safe.\"</p><p class='basic right'>Take control of Bertie Musgrave. If it is Act 3a: Fate of the Vale (v.IV), remember that \"Bertie is fleeing.\"</p>"
+      "body": "<h3>@:theFeastOfHemlockVale.fateOfTheVale.codex.bertieMusgrave.title </h3><p>\"这更像是个陷阱，不是吗？\"年轻人看着整个村庄中蔓延的毁灭景象，神情凝重。\"这种传染性的 bliss 是这个隐形捕食者让受害者保持温顺的方式。\"他空洞地笑了笑。\"我是个科学家。我想我应该在做笔记和采集样本。但我只想找个温暖安全的地方去。\"</p><p class='basic right'>控制Bertie Musgrave。如果处于Act 3a: Fate of the Vale (v.IV)，记住\"Bertie正在逃跑。\"</p>"
     }
   }
 }

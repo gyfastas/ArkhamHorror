@@ -1,150 +1,150 @@
 {
   "specialRules": [
     {
-      "title": "Darkness Level",
-      "body": "<p class='basic'>Throughout this scenario, the number of resources under “Darkness Level” on the scenario reference card indicate the current stage of night. As time ticks down, resources are added to the current darkness level, and play continues until the investigators reach a certain darkness level, or are defeated. The darker the forest, the deadlier its snares. The current darkness level has no game effect on its own; however, some encounter card effects may change or become stronger depending on the current darkness level.</p>"
+      "title": "黑暗等级",
+      "body": "<p class='basic'>在本场冒险中，场景参考卡上\"黑暗等级\"下的资源数量表示当前的夜晚阶段。随着时间推移，资源会被添加到当前黑暗等级中，游戏继续进行，直到调查员达到某个黑暗等级，或被击败。森林越黑暗，它的陷阱就越致命。当前的黑暗等级本身没有游戏效果；然而，某些遭遇卡效果可能会根据当前黑暗等级发生变化或变得更强。</p>"
     },
     {
-      "title": "地点 Adjacency in The Twisted Hollow",
-      "body": "<p class='basic'>During this scenario, locations will be arranged in a set pattern, with new locations from the Woods deck emerging adjacent to existing locations, unrevealed side faceup. During this scenario, adjacent locations are connected to one another.</p><ul><li>If a location ever has no shared edges with another location, slide it vertically or horizontally until it is adjacent to the nearest location.</li></ul>"
+      "title": "The Twisted Hollow 中的地点相邻",
+      "body": "<p class='basic'>在本场冒险中，地点将以固定模式摆放，Woods牌堆中的新地点将以未揭示面正面朝上的方式放置在现有地点的相邻位置。在本场冒险中，相邻的地点彼此相连。</p><ul><li>如果一个地点与其他地点没有共享边缘，请垂直或水平滑动它，直到它与最近的地点相邻。</li></ul>"
     },
     {
-      "title": "Pursuit",
-      "body": "<p class='basic'>Some cards in this scenario reference an area called the “pursuit area.” The pursuit area is an out-of-play area next to the act and agenda deck which enemies can enter and leave via card effects. Generally speaking, enemies in play will move to the pursuit area as the night progresses. Although the pursuit area is out of play, whenever an enemy moves to or from the pursuit area, it keeps all tokens and attachments.</p><p class='basic'>Enemies in the pursuit area are considered to be “in pursuit.” Enemies that are in pursuit are considered to be out of play, and cannot be affected by player cards or investigator actions. However, enemies that are in pursuit can re-enter play by a variety of card abilities.</p><p class='basic'>(While enemies are in pursuit, ignore all forced effects on those enemies. Doom on enemies in pursuit is out of play and does not count toward the doom threshold.)</p>"
+      "title": "追击",
+      "body": "<p class='basic'>本场冒险中的某些卡牌会引用一个称为\"追击区域\"的区域。追击区域是一个位于行动牌堆和密谋牌堆旁边的场外区域，敌人可以通过卡牌效果进入和离开该区域。一般来说，随着夜晚推移，场上的敌人会移动到追击区域。尽管追击区域是场外区域，每当敌人移动到追击区域或从追击区域移出时，它保留所有标记和附属物。</p><p class='basic'>追击区域中的敌人被视为\"正在追击\"。正在追击的敌人被视为在场外，无法被玩家卡牌或调查员行动影响。然而，正在追击的敌人可以通过各种卡牌能力重新进入场上。</p><p class='basic'>（当敌人正在追击时，忽略这些敌人上的所有强制效果。追击敌人上的毁灭标记在场外，不计入毁灭阈值。）</p>"
     }
   ],
   "tokens": {
     "easyStandard": {
-      "skull": "-X. X is the current darkness level.",
-      "cultist": "-1. Heal 1 damage from your investigator.",
-      "tablet": "-3. If you fail, find the enemy in pursuit with the highest evade. 生成 it at your location.",
-      "elderThing": "-4. If you fail, take 1 horror."
+      "skull": "-X。X为当前黑暗等级。",
+      "cultist": "-1。治疗你调查员上的1点伤害。",
+      "tablet": "-3。如果你检定失败，找出正在追击中躲避值最高的敌人，在你地点生成它。",
+      "elderThing": "-4。如果你检定失败，受到1点恐惧。"
     },
     "hardExpert": {
-      "skull": "-X. X is twice the current darkness level.",
-      "cultist": "-3. If you succeed, heal 1 damage from your investigator.",
-      "tablet": "-4. Find the enemy in pursuit with the highest evade. 生成 it at your location.",
-      "elderThing": "-5. Take 1 horror."
+      "skull": "-X。X为当前黑暗等级的两倍。",
+      "cultist": "-3。如果你检定成功，治疗你调查员上的1点伤害。",
+      "tablet": "-4。找出正在追击中躲避值最高的敌人，在你地点生成它。",
+      "elderThing": "-5。受到1点恐惧。"
     }
   },
   "intro": {
     "label": {
-      "tellTheTruth": "Tell the truth.",
-      "lie": "Lie to her."
+      "tellTheTruth": "说实话。",
+      "lie": "对她撒谎。"
     },
     "title": "冒险: The Twisted Hollow",
-    "intro1": "<p>_Intro 1_: “I should have known better than to let that little twit go off on his own. I swear on his precious little grave, if I find that boy plucking violets and reciting poetry, I will have him expelled,” Dr. Marquez almost spits the words as she leads you to one of the Vale’s supply sheds. Searching the village yielded no results: Just a pile of books and Bertie’s leather satchel in his room at the boarding house. Nobody seems to have seen him since the morning.</p><p>The professor opens the rickety shed and grabs an old barn lantern from an iron hook. “Look for oil,” she says gruffly. You mention the locals’ warning against going out at night, and the professor raps her cane on an empty oilcan. “All the more reason to find Bertie.”</p><p>A long shadow falls across you both, and you turn to see Mother Rachel silhouetted against the sunset. “You all left so quickly after dinner. Is there something I can help you find?”</p><p class='basic'>The investigators must decide (choose one):</p><ul><li>*Tell the truth*. Proceed to _Intro 2_.</li><li>*Lie to her*. Skip to _Intro 3_.</li></ul>",
-    "intro2": "<p>_Intro 2_: As you share the dire situation, the elderly woman nods gravely. “As I said when you arrived in the Vale, we do not venture out at night. However, your friend will likely not survive the night if left alone.” She eyes Dr. Marquez’s old lantern. “Please, take my lantern. Stay in the light, and you will find the way much safer.” She leads you to the edge of the forest as the sun sets. The forest air is unnaturally thick, and you find it hard to breathe, but you follow the matron nonetheless. Eventually, Mother Rachel leads you to a broad, open field and gestures to the tenebrous shadows. “From here, you take your lives into your own hands. The people of the Vale will pray for your safe return.”</p><p>Hazy lights dance above the meadow’s yarrow and asters. Mother Rachel points into the murky abyss. “If all else fails, return to the fireflies.”</p><ul><li>In your Campaign Log, record *Mother Rachel showed the way*.</li><li>Add 1 {'{'}cultist{'}'} token to the chaos bag for the remainder of the campaign.</li></ul><p class='basic right'>Proceed to _Setup_.</p>",
-    "intro3": "<p>_Intro 3_: Mother Rachel nods along to your paper-thin story. “I see. Understand that the Vale is here to help. I wish you the best on your survey.” After more polite conversation, the matron leaves you and Dr. Marquez to scour the shed. Finally, you find a chipped mason jar with just a fifth of oil. “We can make it if we portion every bit,” the professor says. You follow the dim lantern light into the maw of gnarled trees toward a quiet stream, then further up and further into the dark.</p><p>Eventually, you reach a collapsed bridge and overgrown cobblestones in the ruins of an old village. The trees overhead rustle. “Something’s there,” Dr. Marquez raises her lantern. A pair of beady eyes reflect the light, but quickly vanish in the murk.</p><p>“Watch yourself and keep close. There’s no telling what’s out here.”</p><ul><li>In your Campaign Log, record the investigators lost the path.</li><li>Add 1 {'{'}elderThing{'}'} token to the chaos bag for the remainder of the campaign.</li></ul><p class='basic right'>Proceed to _Setup_.</p>"
+    "intro1": "<p>_序章1_：\"我真不该让那个小笨蛋一个人出去的。我在他那珍贵的小墓前发誓，如果我发现他在摘紫罗兰、朗诵诗歌，我一定开除他。\"Dr. Marquez 几乎咬牙切齿地说着，带领你前往谷仓之一的一个补给棚。搜索村庄没有结果：只有一堆书，以及Bertie留在寄宿房里的皮革挎包。似乎从早上起就没人见过他。</p><p>教授打开摇摇欲坠的棚子，从铁钩上取下一盏旧谷仓提灯。\"找油，\"她粗声说道。你提到当地人警告夜间不要外出，教授用拐杖敲了敲一个空油桶。\"那更要找到Bertie。\"</p><p>一道长长的阴影落在你们身上，你们转身看到Mother Rachel的剪影映衬在夕阳中。\"你们晚饭后走得这么急。有什么我能帮忙找的吗？\"</p><p class='basic'>调查员必须决定（选择一项）：</p><ul><li>*说实话*。继续到 _序章2_。</li><li>*对她撒谎*。跳到 _序章3_。</li></ul>",
+    "intro2": "<p>_序章2_：当你分享了严峻的情况后，老妇人沉重地点了点头。\"就像你们到达山谷时我说的那样，我们不会在夜间外出。然而，如果你们的朋友被独自留下，他可能活不过今晚。\"她看着Dr. Marquez的旧提灯。\"请，带上我的提灯。待在光亮中，你们会发现路途安全得多。\"她带领你们在日落时分来到森林边缘。森林的空气异常厚重，你们感到呼吸困难，但还是跟着这位女长者。最终，Mother Rachel带领你们来到一片开阔的田野，向阴暗的影子里示意。\"从这里开始，你们的性命就掌握在自己手中。山谷的人们会为你们的安全归来祈祷。\"</p><p>朦胧的灯光在牧场的蓍草和紫菀花上方舞动。Mother Rachel指向昏暗的深渊。\"如果一切都失败了，回到萤火虫那里。\"</p><ul><li>在你的战役日志中，记录 *雷切尔母亲指明了道路*。</li><li>在剩余战役中，将1个{'{'}cultist{'}'}标记加入混乱袋。</li></ul><p class='basic right'>继续到 _设置_。</p>",
+    "intro3": "<p>_序章3_：Mother Rachel对你那薄如纸张的故事点头。\"我明白了。请记住，山谷随时愿意帮忙。祝你们的考察顺利。\"在更多客套话之后，这位女长者留下你和Dr. Marquez去搜查棚子。终于，你们找到一个有缺口的梅森罐，里面只剩下五分之一的油。\"如果我们精打细算，应该够用，\"教授说道。你们跟着昏暗的提灯光，走进虬结树木的大口，朝着一条安静的小溪，然后更深入黑暗。</p><p>最终，你们来到一座坍塌的桥和一座老村庄废墟里杂草丛生的鹅卵石路。头顶的树木沙沙作响。\"有什么东西在那里，\"Dr. Marquez举起提灯。一双小眼睛反射着光芒，但很快消失在黑暗中。</p><p>\"小心点，跟紧我。这里不知道有什么东西。\"</p><ul><li>在你的战役日志中，记录调查员们迷路了。</li><li>在剩余战役中，将1个{'{'}elderThing{'}'}标记加入混乱袋。</li></ul><p class='basic right'>继续到 _设置_。</p>"
   },
   "tooltips": {
     "glimmeringWoods": {
-      "resign": "\"I'm sure Bertie's fine!\""
+      "resign": "\"我相信Bertie没事！\""
     }
   },
   "setup": {
-    "gatherSets": "Gather all cards from the following encounter sets: *The First Day*, *The Twisted Hollow*, *The Forest*, and *Myconids*. These sets are indicated by the following icons:<section class='encounter-sets'><img src='{setImgPath}/the-first-day.png' /><img src='{setImgPath}/the-twisted-hollow.png' /><img src='{setImgPath}/the-forest.png' /><img src='{setImgPath}/myconids.png' /></section>",
-    "night": "Put the _Night One_ Time Marker card into play. Make your own path.",
+    "gatherSets": "收集以下遭遇牌组的所有卡牌：*The First Day*、*The Twisted Hollow*、*The Forest* 和 *Myconids*。这些牌组由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/the-first-day.png' /><img src='{setImgPath}/the-twisted-hollow.png' /><img src='{setImgPath}/the-forest.png' /><img src='{setImgPath}/myconids.png' /></section>",
+    "night": "将 _Night One_ 时间标记卡放置入场。开辟你自己的道路。",
     "valeLantern": {
-      "checkCampaignLog": "Check your 战役日志.",
-      "showedTheWay": "*If Mother Rachel showed the way*: Find the Vale Lantern story asset _with_ the _Boon_ trait and put it into play under the control of an investigator, _Lit_ side faceup. Remove the other Vale Lantern from the game. If there is only 1 investigator, the Vale Lantern does not take up a hand slot during this scenario.",
-      "lostThePath": "*If the investigators lost the path*: Find the Vale Lantern story asset _without_ the _Boon_ trait and put it into play under the control of an investigator, _Lit_ side faceup. Remove the other Vale Lantern from the game. If there is only 1 investigator, the Vale Lantern does not take up a hand slot during this scenario."
+      "checkCampaignLog": "查看你的战役日志。",
+      "showedTheWay": "*如果 雷切尔母亲指明了道路*：找到带有 _Boon_ 特性的Vale Lantern故事支援，将其放置入场，由一名调查员控制，_Lit_ 面朝上。将另一张Vale Lantern从游戏中移除。如果只有1名调查员，Vale Lantern在本场冒险中不占用手部槽位。",
+      "lostThePath": "*如果调查员们迷路了*：找到不带 _Boon_ 特性的Vale Lantern故事支援，将其放置入场，由一名调查员控制，_Lit_ 面朝上。将另一张Vale Lantern从游戏中移除。如果只有1名调查员，Vale Lantern在本场冒险中不占用手部槽位。"
     },
-    "removeLocations": "Set the Twisted Hollow and Glimmering Woods locations aside, out of play (both are the revealed side of a Western Woods location). Then, based on the number of investigators in the game, randomly remove the following from the gathered Western Woods locations:",
-    "oneOrTwoInvestigators": "If there are 1 or 2 investigators, remove 2 locations from the game.",
-    "threeOrFourInvestigators": "If there are 3 or 4 investigators, remove 1 location from the game.",
+    "removeLocations": "将Twisted Hollow和Glimmering Woods地点放在一边，场外（两者都是Western Woods地点的揭示面）。然后，根据游戏中的调查员数量，从收集的Western Woods地点中随机移除以下地点：",
+    "oneOrTwoInvestigators": "如果有1或2名调查员，从游戏中移除2个地点。",
+    "threeOrFourInvestigators": "如果有3或4名调查员，从游戏中移除1个地点。",
     "glimmeringWoods": {
-      "checkCampaignLog": "Check your 战役日志.",
-      "showedTheWay": "*If Mother Rachel showed the way*: Put the Glimmering Woods location into play. Each investigator begins play at Glimmering Woods.",
-      "lostThePath": "*If the investigators lost the path*: Put a random Western Woods location that has not been set aside into play, ignoring any forced effects. Each investigator begins play at that location."
+      "checkCampaignLog": "查看你的战役日志。",
+      "showedTheWay": "*如果 雷切尔母亲指明了道路*：将Glimmering Woods地点放置入场。每名调查员从Glimmering Woods开始游戏。",
+      "lostThePath": "*如果调查员们迷路了*：将1个未放在一边的随机Western Woods地点放置入场，忽略其强制效果。每名调查员从该地点开始游戏。"
     },
-    "woodsDeck": "If it is not already in play, shuffle the set-aside Glimmering Woods location along with each remaining Western Woods location to form the “Woods deck.” Draw the top 4 cards of the Woods deck and put them into play above, below, and to the right and left of the starting location.",
-    "residents": "Check your Campaign Log and gather each story asset from the *Residents* encounter set. This set is indicated by the following icon:<section class='encounter-sets'><img src='{setImgPath}/residents.png' /></section>",
-    "theoPeters": "If Theo Peters is at Relationship Level 2 or higher, set him aside, out of play.",
-    "judithPark": "If Judith Park is at Relationship Level 2 or higher, set her aside, out of play.",
-    "drRosaMarquez": "Put Dr. Rosa Marquez under the control of an investigator. For the remainder of this scenario, she does not take up an ally slot.",
-    "bertieMusgrave": "Set Bertie Musgrave aside, out of play.",
-    "rest": "移除 the rest of the Residents encounter set from the game.",
-    "backToTheVale": "Set aside the special agenda: Back to the Vale!",
-    "darknessLevel": "放置 1 resource on the scenario reference card, under “Darkness Level.” For the remainder of the scenario, the number of resources under “Darkness Level” indicates the passage of time."
+    "woodsDeck": "如果它尚未入场，将放在一边的Glimmering Woods地点与每个剩余的Western Woods地点一起洗牌，组成\"Woods牌堆\"。抽取Woods牌堆顶部的4张卡牌，将它们放置入场，位于起始地点的上方、下方、左侧和右侧。",
+    "residents": "查看你的战役日志，收集*Residents*遭遇牌组中的每张故事支援。该牌组由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/residents.png' /></section>",
+    "theoPeters": "如果Theo Peters的关系等级为2或更高，将他放在一边，场外。",
+    "judithPark": "如果Judith Park的关系等级为2或更高，将她放在一边，场外。",
+    "drRosaMarquez": "将Dr. Rosa Marquez放置入场，由一名调查员控制。在本场冒险的剩余时间里，她不占用盟友槽位。",
+    "bertieMusgrave": "将Bertie Musgrave放在一边，场外。",
+    "rest": "将Residents遭遇牌组的其余部分从游戏中移除。",
+    "backToTheVale": "将特殊密谋放在一边：Back to the Vale!",
+    "darknessLevel": "在场景参考卡上\"黑暗等级\"下方放置1个资源。在本场冒险的剩余时间里，\"黑暗等级\"下的资源数量表示时间的流逝。"
   },
   "codex": {
     "judithPark": {
       "title": "{'{'}codex{'}'} 法典 7: Judith Park",
-      "body": "<h3>@:theFeastOfHemlockVale.theTwistedHollow.codex.judithPark.title </h3><p>“Eat this, you son of a bitch!” A familiar voice comes from out of the darkness. Several shots impact the bear’s soft, molting body. The bear looks to its right just as another shot cracks its skull. Screeching in pain, it charges into the undergrowth toward the sound. More shots ring out. After what seems like an eternity, Judith Park emerges from the forest clutching a bleeding arm. You rush to dress the wound, but she waves you off. “I’m fine. Just glad you’re alright.” Judith smiles cockily. “Mother Rachel said you might need some help. She also paid me a twenty to come out.”</p><p class='basic right'>Deal 2 damage to Judith Park.</p><p class='basic right'>In Judith Park’s Notes, record *Judith saved your ass*.</p><p class='basic right'>Proceed to _{'{'}codex{'}'} Codex Σ: The Bear 3_</p>"
+      "body": "<h3>@:theFeastOfHemlockVale.theTwistedHollow.codex.judithPark.title </h3><p>\"吃这个，你这个狗娘养的！\"一个熟悉的声音从黑暗中传来。几发子弹击中那头熊柔软、正在脱落的身体。熊向右看去，又一颗子弹击碎了它的头骨。它痛苦地尖叫着，向声音的方向冲进灌木丛。更多的枪声响起。仿佛过了一个世纪，Judith Park从森林里走出来，捂着流血的手臂。你急忙去包扎伤口，但她挥手示意不用。\"我没事。很高兴你没事。\"Judith自信地微笑着。\"Mother Rachel说你们可能需要帮助。她还付了我二十块钱让我出来。\"</p><p class='basic right'>对Judith Park造成2点伤害。</p><p class='basic right'>在Judith Park的笔记中，记录 *朱迪思救了你*。</p><p class='basic right'>继续到 _{'{'}codex{'}'} Codex Σ: The Bear 3_</p>"
     },
     "theoPeters": {
       "title": "{'{'}codex{'}'} 法典 8: Theo Peters",
-      "body": "<h3>@:theFeastOfHemlockVale.theTwistedHollow.codex.theoPeters.title </h3><p>A barrage of firecrackers fly out of the darkness. “Watch out!” shouts a familiar voice. The bear reels back on its hind legs as more firecrackers follow. Theo emerges from the darkness, grabs your hand, and tears away from the scene. The bear roars somewhere in the dark. “Mother Rachel said you were looking for Billy in the Western Woods,” Theo says breathlessly. “And well, I couldn’t let you go it alone. So I borrowed some of Simeon’s fireworks.” You are too relieved to tell him it’s “Bertie” and not “Billy.”</p><p class='basic right'>Deal 2 horror to Theo Peters.</p><p class='basic right'>In Theo Peters’ Notes, record *Theo distracted the Bear*.</p><p class='basic right'>Proceed to _{'{'}codex{'}'} Codex Σ: The Bear 3_</p>"
+      "body": "<h3>@:theFeastOfHemlockVale.theTwistedHollow.codex.theoPeters.title </h3><p>一串爆竹从黑暗中飞出来。\"小心！\"一个熟悉的声音喊道。熊用后腿站立，更多的爆竹接踵而至。Theo从黑暗中现身，抓住你的手，迅速逃离现场。熊在黑暗中的某处咆哮。\"Mother Rachel说你们在西边树林里找Billy，\"Theo气喘吁吁地说。\"嗯，我不能让你们一个人去。所以我借了Simeon的一些烟花。\"你太欣慰了，以至于没告诉他那是\"Bertie\"而不是\"Billy\"。</p><p class='basic right'>对Theo Peters造成2点恐惧。</p><p class='basic right'>在Theo Peters的笔记中，记录 *西奥分散了熊的注意力*。</p><p class='basic right'>继续到 _{'{'}codex{'}'} Codex Σ: The Bear 3_</p>"
     },
     "drRosaMarquez": {
       "label": {
-        "doNotRevealLocation": "Do not reveal a location."
+        "doNotRevealLocation": "不揭示地点。"
       },
       "title": "{'{'}codex{'}'} 法典 Θ: Dr. Rosa Marquez",
-      "body": "<h3>@:theFeastOfHemlockVale.theTwistedHollow.codex.drRosaMarquez.title </h3><p>Dr. Marquez leans on her cane as she studies a balsam fir with spiraling branches. Glinting lights in the trees offer faint illumination; looking up, you see shining blue nodes. “I’ve never seen something so beautiful,” the professor says, unable to contain her wonder. A moment later, she looks at you sharply. “Don’t you dare tell Bertie I said that, or I’ll tell Armitage you died on the survey.”</p><p class='basic'>Choose any location in play. You may reveal that location, ignoring its Forced effect.</p>"
+      "body": "<h3>@:theFeastOfHemlockVale.theTwistedHollow.codex.drRosaMarquez.title </h3><p>Dr. Marquez拄着拐杖，研究着一棵树枝盘旋的香脂冷杉。树上闪烁的灯光提供微弱的照明；抬头望去，你看到闪亮的蓝色节点。\"我从未见过如此美丽的东西，\"教授说道，无法掩饰她的惊奇。片刻后，她锐利地看着你。\"你敢告诉Bertie我说了这话，我就告诉Armitage你在考察中死了。\"</p><p class='basic'>选择场上的任意地点。你可以揭示该地点，忽略其强制效果。</p>"
     },
     "bertieMusgrave": {
       "label": {
-        "gainClues": "Each investigator gains 1 clue (from the token pool).",
-        "readyValeLantern": "重整 the Vale Lantern asset."
+        "gainClues": "每名调查员获得1个线索（从标记池中）。",
+        "readyValeLantern": "重整Vale Lantern支援。"
       },
       "title": "{'{'}codex{'}'} 法典 Ω: Bertie Musgrave",
-      "body": "<h3>@:theFeastOfHemlockVale.theTwistedHollow.codex.bertieMusgrave.title </h3><p>“What a predicament,” Bertie mutters under his breath. The young man fumbles with his pocketbook and starts sketching. When you tell him this isn’t the time or place for a nature study, he nods. “Oh no, I apologise. It’s a map. Not a good one, mind you—” his hand shakes as he draws one last line. “I was here before. This is the way,” he points through the trees.</p><p class='basic'>Either (choose one): Each investigator gains 1 clue (from the token pool), or ready the Vale Lantern asset.</p>"
+      "body": "<h3>@:theFeastOfHemlockVale.theTwistedHollow.codex.bertieMusgrave.title </h3><p>\"真是困境，\"Bertie低声嘟囔着。这个年轻人在他的袖珍笔记本上摸索着开始素描。当你告诉他现在不是做自然研究的时候，他点了点头。\"哦不，抱歉。这是一张地图。画得不太好，注意——\"他的手颤抖着画了最后一条线。\"我以前来过这里。这是路，\"他指着树林说道。</p><p class='basic'>选择一项：每名调查员获得1个线索（从标记池中），或重整Vale Lantern支援。</p>"
     },
     "sigma": {
       "label": {
-        "physical": "Suffer 1 physical trauma and take 1 direct damage.",
-        "mental": "Suffer 1 mental trauma and take 1 direct horror."
+        "physical": "承受1点肉体创伤并受到1点直接伤害。",
+        "mental": "承受1点精神创伤并受到1点直接恐惧。"
       },
       "title": "{'{'}codex{'}'} 法典 Σ: The Bear",
-      "body": "<p>_Choose the bravest investigator to read the following_</p>",
-      "theBear1": "<h3>@:theFeastOfHemlockVale.theTwistedHollow.codex.sigma.title </h3><p>_The Bear 1_: You find a scrap of torn tweed caught on a branch that is unmistakably Bertie’s. A wretched, wheezing cough sounds behind you, accompanied by the scent of rot. You turn around. A hulking bear glows like ghost fire in the darkness. A colony of shimmering fungus on the creature’s back lights up the murk with an eerie incandescence. The creature roars, then charges.</p><p class='basic'>Check the set-aside cards.<p><ul><li>If either Judith Park or Theo Peters are set aside, choose one of them to put into play under your control and immediately resolve their codex entry.</li><li>Otherwise, proceed to _The Bear 2_.</li></ul>",
-      "theBear2": "<h3>@:theFeastOfHemlockVale.theTwistedHollow.codex.sigma.title </h3><p>_The Bear 2_: Before you can react, the bear swipes at you with razor sharp claws. Its rancid, wheezing breath floods your senses as it presses a gargantuan paw to your chest. Your vision begins to dim as the thing’s weight threatens to snap your ribcage.</p><p class='basic'>You must either (*choose one*), then continue reading:</p><ul><li>Suffer 1 physical trauma and take 1 direct damage.</li><li>Suffer 1 mental trauma and take 1 direct horror.</li></ul><p>Suddenly, a shot rings out, cracking the bear’s exposed skull. It whines in pain as two more shots impact its soft, molting body. The thing lets out a pitiful grunt, then melts into the shadows. You hear Mother Rachel’s voice from somewhere close: “Run!”</p><p class='basic right'>In Mother Rachel’s Notes, record *Mother Rachel intervened*.</p><p class='basic right'>Proceed to _The Bear 3_.</p>",
-      "theBear3": "<h3>@:theFeastOfHemlockVale.theTwistedHollow.codex.sigma.title </h3><p>_The Bear 3_: You flee the scene into a copse of dying trees and hold the lantern up, expecting to see the bear’s ghoulish blue eyes reflected back in the dark. The forest is deathly quiet as you struggle to get your bearings.</p><ul><li>Move each unengaged enemy to the pursuit area.</li><li>Spawn the Ursine Hybrid enemy at your location, exhausted, and deal 1 damage to it.</li><li>If it is not under the control of an investigator, choose an investigator to take control of Vale Lantern.</li><li>Set aside each empty _Dark_ location to remake the Woods deck. To do this, perform the following:<ul><li>Shuffle the set-aside Twisted Hollow location with 3 random Western Woods locations together to form the bottom 4 locations of the Woods deck, Western Woods side faceup.</li><li>Then, place all of the other Western Woods locations on top in a random order. All of the cards in the Woods deck should be showing only the Western Woods side, so that the investigators do not know which is which.</li></ul></li><li>Put locations from the top of the Woods deck into play above, below, and to the left and right of the investigators’ location.</li></ul>"
+      "body": "<p>_选择最勇敢的调查员阅读以下内容_</p>",
+      "theBear1": "<h3>@:theFeastOfHemlockVale.theTwistedHollow.codex.sigma.title </h3><p>_熊之遭遇 1_：你发现一根树枝上挂着一块无疑是Bertie的粗花呢碎片。一阵令人作呕的喘息咳嗽声在你身后响起，伴随着腐烂的气味。你转过身来。一头庞大的熊像鬼火一样在黑暗中发光。生物背上的一片闪闪发光的真菌菌落用一种诡异的荧光照亮了黑暗。生物咆哮着，然后冲了过来。</p><p class='basic'>查看放在一边的卡牌。</p><ul><li>如果Judith Park或Theo Peters中有任何一个被放在一边，选择其中一个放置入场，由你控制，并立即结算其法典条目。</li><li>否则，继续到 _熊之遭遇 2_。</li></ul>",
+      "theBear2": "<h3>@:theFeastOfHemlockVale.theTwistedHollow.codex.sigma.title </h3><p>_熊之遭遇 2_：在你反应过来之前，熊用锋利如剃刀的爪子向你挥来。它腐臭的、喘息的呼吸充斥着你的感官，当它将一个巨大的爪子按在你的胸口上。随着这个生物的重量威胁要折断你的肋骨，你的视野开始变暗。</p><p class='basic'>你必须（*选择一项*），然后继续阅读：</p><ul><li>承受1点肉体创伤并受到1点直接伤害。</li><li>承受1点精神创伤并受到1点直接恐惧。</li></ul><p>突然，一声枪响，击碎了熊暴露的头骨。它痛苦地哀鸣，又有两颗子弹击中它柔软、正在脱落的身体。这个生物发出一声可怜的咕噜声，然后融进阴影中。你听到Mother Rachel从附近传来的声音：\"跑！\"</p><p class='basic right'>在Mother Rachel的笔记中，记录 *雷切尔母亲干预了*。</p><p class='basic right'>继续到 _熊之遭遇 3_。</p>",
+      "theBear3": "<h3>@:theFeastOfHemlockVale.theTwistedHollow.codex.sigma.title </h3><p>_熊之遭遇 3_：你逃离现场，跑进一片垂死树木的小树林，举起提灯，期待在黑暗中看到熊的幽灵般的蓝色眼睛反射回来。当你努力辨认方向时，森林死一般的寂静。</p><ul><li>将每个未交战的敌人移动到追击区域。</li><li>生成Ursine Hybrid敌人到你的地点，已耗竭，并对其造成1点伤害。</li><li>如果它不由调查员控制，选择一名调查员控制Vale Lantern。</li><li>将每个空的 _Dark_ 地点放在一边以重新组成Woods牌堆。为此，执行以下操作：<ul><li>将放在一边的Twisted Hollow地点与3个随机Western Woods地点一起洗牌，组成Woods牌堆底部的4个地点，Western Woods面朝上。</li><li>然后，将所有其他Western Woods地点以随机顺序放在顶部。Woods牌堆中的所有卡牌应只显示Western Woods面，这样调查员们就不知道哪个是哪个。</li></ul></li><li>从Woods牌堆顶部将地点放置入场，位于调查员地点的上方、下方、左侧和右侧。</li></ul>"
     }
   },
   "label": {
     "deepiningDark": {
-      "pursuitEnemy": "抽牌 an enemy in pursuit with the highest evade value"
+      "pursuitEnemy": "抽取一个正在追击中躲避值最高的敌人"
     },
     "deepShadows": {
-      "lantern": "The investigator who controls the Vale Lantern flips it to its _Unlit_ side and places it at a connecting location."
+      "lantern": "控制Vale Lantern的调查员将其翻至 _Unlit_ 面，并将其放置在一个相连地点。"
     },
     "lurkingFear": {
-      "pursuit": "Find the enemy in pursuit with the highest fight and spawn it engaged with you."
+      "pursuit": "找出正在追击中战斗值最高的敌人，在其与你交战的情况下生成它。"
     },
     "stolenLight": {
-      "lantern": "Flip the Vale Lantern to its _Unlit_ side. 放置 the Vale Lantern at the empty location farthest from all investigators."
+      "lantern": "将Vale Lantern翻至 _Unlit_ 面。将Vale Lantern放置在所有调查员最远的空地点。"
     }
   },
   "resolutions": {
     "xp": {
       "bonus": {
-        "insight": "Gained insight into Hemlock Isle’s unique ecosystem.",
-        "bertie": "Resigned with Bertie Musgrave under their control."
+        "insight": "对Hemlock Isle独特的生态系统获得了洞察。",
+        "bertie": "在控制Bertie Musgrave的情况下撤退。"
       }
     },
     "noResolution": {
-      "title": "No 结局",
-      "body": "<p>_If no resolution was reached (each investigator resigned or was defeated)_: Long, spindly branches stretch like grasping hands from the thick canopy overhead. You feel light-headed as strange whispers resound from deep in the surrounding dark. Summoning all your strength, you stagger to the edge of a black lake. The waxing moon is perfectly reflected on the surface of the water, distorted by oily, iridescent whisps of a strange color. Across the lake, a figure stands outlined in the mist. You call out to it, and it moves slowly toward you, over the water. As it approaches, all you can see of its face is a wide, rictus grin.</p><p>“So help me, please wake up!” Dr. Marquez shakes you awake from the nightmare. Her worry quickly turns to annoyance when you open your eyes. “I’m glad you woke up. I wasn’t prepared for the paperwork if we lost you, too.” You are in a flowering field at the edge of the woods. When you ask about Bertie, she brushes a stray hair behind her ear and looks up at the waking dawn. “He’s gone. I lost him.”</p><ul><li>In your Campaign Log, record *Bertie was lost in the woods*.</li><li>Skip to _Resolution 3_.</li></ul>"
+      "title": "无结局",
+      "body": "<p>_如果未达成任何结局（每名调查员撤退或被击败）_：细长多节的树枝像抓取的手一样从茂密的树冠上伸展开来。当奇怪的低语从周围黑暗深处回响时，你感到头晕目眩。你用尽所有力气，蹒跚走到一个黑色湖泊的边缘。渐盈的月亮完美地倒映在水面上，被一种奇怪颜色的油亮、彩虹般的缕缕雾气扭曲。湖对岸，一个身影在薄雾中矗立。你向它呼喊，它缓缓向你移动，越过水面。当它靠近时，你只能看到它脸上一个宽大的、僵硬的狞笑。</p><p>\"求求你，快醒醒！\"Dr. Marquez把你从噩梦中摇醒。当你睁开眼睛时，她的担忧迅速转变为恼怒。\"我很高兴你醒了。如果我们连你也丢了，我可没准备好文书工作。\"你身处森林边缘的一片花田中。当你问起Bertie时，她把一缕散落的发丝拨到耳后，抬头看着正在苏醒的黎明。\"他不见了。我把他弄丢了。\"</p><ul><li>在你的战役日志中，记录 *伯蒂在树林中失踪了*。</li><li>跳到 _结局3_。</li></ul>"
     },
     "resolution1": {
       "title": "结局 1",
-      "body": "<p>_Resolution 1_: Long, spindly branches stretch like grasping hands as you emerge from the forest into a meadow glowing with shimmering blue wildflowers. The sight of the brilliant carpet of blue and white nearly takes your breath away after the oppressive darkness. Perhaps it is just your tired mind, but the heather and flowers seem to pulse. “Look,” Bertie points with a trembling hand. A dozen luminous stalks rise like floating lamps over the meadow, glimmering in the moonlight. “I feel almost as though we are walking amidst the cosmos. That each of us is a little god.” He plucks a glowing bud from its stalk. “And each of these, an even smaller star.”</p><p>Dr. Marquez slaps the flower out of his hand. “That poetic drivel is what got you lost in the woods. We risked life and limb for you! You’ll be lucky if I leave this incident out of the survey report.” Bertie hangs his head in shame as the professor lists a litany of woes and misdemeanors. But still, you can’t help but note the concern in Dr. Marquez’s voice as she excoriates her assistant. As you return to the Vale, the sky stirs with the coming dawn.</p><ul><li>In your Campaign Log, record *Bertie was rescued*.</li><li>Skip to _Resolution 3_.</li></ul>"
+      "body": "<p>_结局 1_：细长多节的树枝像抓取的手一样伸展开来，你从森林中走出，进入一片闪烁着蓝色野花的草地。在经历了压抑的黑暗之后，看到这片灿烂的蓝白花海几乎让你喘不过气来。也许只是你疲惫的头脑，但石南花和花朵似乎在脉动。\"看，\"Bertie用颤抖的手指着。十几根发光的茎秆像漂浮的灯一样在草地上方升起，在月光下闪烁。\"我几乎觉得我们行走在宇宙之间。我们每个人都是一个小神明。而每一朵，都是一颗更小的星星。\"他摘下一根发光的花蕾。</p><p>Dr. Marquez把那朵花从他手中拍掉。\"正是那诗意般的废话让你在树林里迷了路。我们冒着生命危险来救你！如果我不把这件事写进考察报告，你就该庆幸了。\"Bertie羞愧地低下了头，教授列举了一连串的不幸和不当行为。但尽管如此，你还是注意到Dr. Marquez在严厉斥责她的助手时声音中的关切。当你们返回山谷时，天空随着黎明的到来而涌动。</p><ul><li>在你的战役日志中，记录 *伯蒂获救了*。</li><li>跳到 _结局3_。</li></ul>"
     },
     "resolution2": {
       "title": "结局 2",
-      "body": "<p>_Resolution 2_: The canopy of trees presses in, filled with myriad eyes and the noisome beating of insect wings. You emerge into a small moonlit clearing to hear a familiar hacking cough: the bear emerges, snarling, from the darkness behind you. Bertie looks at you with wide, clear eyes. “This is my fault. I’m so sorry I caused you so much trouble. Say a word for me back in the Vale, will you?” Before you can intervene, Bertie snatches the lantern out of your hands and shouts into the darkness: “Come on, you ugly git!”</p><p>The bear roars in response. Glowing blue spores scatter in the darkness around it, wreathing the creature in pale blue light. Bertie lets out a brave yell in response and barrels toward it. Realizing the young man’s sacrifice, you take advantage of the distraction to slip away and get to safety.</p><ul><li>In your Campaign Log, record *Bertie was lost in the woods*.</li><li>Proceed to _Resolution 3_.</li></ul>"
+      "body": "<p>_结局 2_：树冠压迫着，充满了无数的眼睛和昆虫翅膀令人作呕的振翅声。你走进一片月光照耀的小空地，听到一阵熟悉的咳嗽声：熊从你们身后的黑暗中咆哮着出现。Bertie用清澈的大眼睛看着你。\"这是我的错。我很抱歉给你造成了这么多麻烦。回到山谷后替我说句话，好吗？\"在你来得及干预之前，Bertie从你手中抢过提灯，对着黑暗喊道：\"来吧，你这个丑八怪！\"</p><p>熊以咆哮回应。发光的蓝色孢子在黑暗中散落，在生物周围散发淡蓝色的光芒。Bertie发出一声勇敢的呐喊作为回应，向它冲去。意识到这个年轻人的牺牲，你利用分散注意力的机会溜走，前往安全的地方。</p><ul><li>在你的战役日志中，记录 *伯蒂在树林中失踪了*。</li><li>继续到 _结局3_。</li></ul>"
     },
     "resolution3": {
       "title": "结局 3",
-      "body": "<p>_Resolution 3_: “Miskatonic Survey, June 1926. Members Marquez, Musgrave, et alii. An unplanned foray into the Western Woods, at night. Local flora and fauna have evolved highly specialized behavior patterns after dark, likely dictated by extreme circadian rhythms and aggressive predation. A highly toxic environment. Identified a hitherto unknown symbiosis with a new strain of parasitic fungus. Further observation necessary.”</p><ul><li>Each investigator earns 1 bonus experience as they gain insight into Hemlock Isle’s unique ecosystem.<ul><li>Each investigator earns 1 additional experience if an investigator resigned with Bertie Musgrave under their control.</li></ul></li><li>Each investigator earns experience equal to the Victory X value of each card in the victory display. _Each investigator may now spend the experience recorded under “Unspent Experience” in your Campaign Log._</li><li>Update your Campaign Log.<ul><li>If Ursine Hybrid is in the victory display, record *the bear was wounded*.</li><li>In the “Areas Surveyed” section of your Campaign Log, check off *Western Woods*.</li></ul></li><li>Proceed to _Prelude: Dawn of the Second Day_.</li></ul>"
+      "body": "<p>_结局 3_：\"密斯卡托尼克考察，1926年6月。成员：Marquez、Musgrave等人。一次计划外的夜间进入西边树林。当地的动植物在夜间进化出了高度专业化的行为模式，可能由极端的昼夜节律和侵略性捕食决定。一个高度有毒的环境。发现了一种与新型寄生真菌的前所未知的共生关系。需要进一步观察。\"</p><ul><li>每名调查员获得1点额外经验，因为他们对Hemlock Isle独特的生态系统获得了洞察。<ul><li>如果有调查员在控制Bertie Musgrave的情况下撤退，每名调查员额外获得1点经验。</li></ul></li><li>每名调查员获得等于胜利区中每张卡牌的Victory X值的经验。*每名调查员现在可以花费战役日志中\"未花费经验\"下记录的经验。*</li><li>更新你的战役日志。<ul><li>如果Ursine Hybrid在胜利区中，记录 *熊受伤了*。</li><li>在战役日志的\"已考察区域\"部分，勾选 *Western Woods*。</li></ul></li><li>继续到 _Prelude: Dawn of the Second Day_。</li></ul>"
     }
   },
   "poisonedMarsh": {
     "label": {
-      "assets": "Deal 1 damage to each of your assets"
+      "assets": "对每个支援造成1点伤害"
     }
   }
 }

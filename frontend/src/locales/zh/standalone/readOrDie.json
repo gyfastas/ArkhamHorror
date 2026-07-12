@@ -1,80 +1,80 @@
 {
   "specialRules": [
     {
-      "title": "Challenge Scenario",
-      "body": "<p class='basic'>Challenge scenarios are special print-and-play scenarios that utilize existing products in the Arkham Horror: The Card Game collection, along with additional print-and-play cards, to create new content. The Read or Die challenge scenario centers around the investigator Daisy Walker, and therefore has the following prerequisites:</p><ul><li>Daisy Walker must be chosen as one of the investigators when playing this scenario.</li><li>Daisy Walker's deck must include at least 4 _Tome_ assets. _Tome_ weaknesses do not count toward this total.</li></ul>"
+      "title": "挑战场景",
+      "body": "<p class='basic'>挑战场景是特殊的打印即玩场景，利用《诡镇奇谈：卡牌游戏》现有产品以及额外的打印即玩卡牌，创造全新内容。“阅后即死”挑战场景围绕调查员黛西·沃克展开，因此有以下先决条件：</p><ul><li>进行本场景时，必须选择黛西·沃克作为调查员之一。</li><li>黛西·沃克的牌组必须包含至少4张<em>典籍</em>支援。<em>典籍</em>弱点不计入此总数。</li></ul>"
     }
   ],
   "tokens": {
     "easyStandard": {
-      "skull": "-X. X is the number of _Tome_ assets Daisy Walker controls.",
-      "cultist": "Reveal another token. If you fail, discard the top 2 cards of your deck.",
-      "tablet": "-2. If this is an attack or evasion attempt against Namer of the Dead and you do not succeed by at least 2, it attacks you.",
-      "elderThing": "-3. If you fail, Daisy Walker takes 1 horror."
+      "skull": "-X。X为黛西·沃克控制的<em>典籍</em>支援数量。",
+      "cultist": "再揭示1个标记。如果你失败，弃置你牌组顶部的2张卡牌。",
+      "tablet": "-2。如果这是对亡者之名的攻击或躲避尝试，且你未以至少2点成功，它会攻击你。",
+      "elderThing": "-3。如果你失败，黛西·沃克受到1点恐惧。"
     },
     "hardExpert": {
-      "skull": "-X. X is 1 more than the number of _Tome_ assets Daisy Walker controls.",
-      "cultist": "Reveal another token. If you fail, discard the top 3 cards of your deck.",
-      "tablet": "-3. If this is an attack or evasion attempt against Namer of the Dead and you do not succeed by at least 3, it attacks you.",
-      "elderThing": "-5. If you fail, Daisy Walker takes 1 horror."
+      "skull": "-X。X为黛西·沃克控制的<em>典籍</em>支援数量再加1。",
+      "cultist": "再揭示1个标记。如果你失败，弃置你牌组顶部的3张卡牌。",
+      "tablet": "-3。如果这是对亡者之名的攻击或躲避尝试，且你未以至少3点成功，它会攻击你。",
+      "elderThing": "-5。如果你失败，黛西·沃克受到1点恐惧。"
     }
   },
   "intro": {
-    "title": "Challenge Scenario: Read or Die",
-    "body": "<p>You've spent your entire life reading. As a child, it was but a simple interest in harmless stories. Grisly stories, to be sure, but harmless nonetheless. Your fascination with horror and the macabre earned you the nickname \"Spooks\" among your friends and classmates. But as you grew, so too did this fascination, until it bordered on obsession. Your appetite for horror evolved from mystery and make-believe to something more. Something real.</p><p>When you discovered John Dee's translation of The Necronomicon, you knew you'd finally found the true horror you had been secretly yearning for. If only you'd known what would be in store for you once you'd read that dreadful tome. You would have locked it back up in Henry Armitage's restricted collection in the Orne Library and never opened it again.</p><p>Or so you like to think. But even you cannot doubt the allure of the Kitab al-Azif. The Book of the Dead. That is why, when Dr. Armitage summoned you to the Orne Library, the dread in your bones predicted precisely what had occurred.</p><p>\"I don't understand how this could have happened,\" Dr. Armitage says as he surveys the destruction. The entire restricted collection is in tattered disarray. The Necronomicon lies open on a nearby table, its metal clasps broken apart. You run your fingers along its leathery, skin-like pages. Your eyes flit along the words in a familiar dance:</p><p class='basic center'>\"They walk unseen and foul in lonely places where the Words have been spoken and the Rites howled through at their Seasons. The wind gibbers with Their voices, and the earth mutters with Their consciousness.\"</p><p>Your throat tightens as you realize what must have occurred. Something has been unleashed, and you are the only one who can figure out how to stop it…</p><p class='basic right'>Proceed to _Setup_.</p>"
+    "title": "挑战场景：阅后即死",
+    "body": "<p>你一生都在阅读。孩童时期，这不过是对无害故事的简单兴趣。诚然，那些故事阴森恐怖，但终究无害。你对恐怖与阴森事物的着迷为你赢得了朋友和同学赐予的绰号——“幽灵”。但随着你成长，这份着迷也日益增长，直到近乎偏执。你对恐怖的渴望从神秘与虚构演变成了别的。更真实的存在。</p><p>当你发现约翰·迪翻译的《死灵之书》时，你知道自己终于找到了内心暗自渴望的真实恐怖。如果你当时就知道读完那本可怕典籍后会发生什么，你一定会把它重新锁回奥恩图书馆亨利·阿米蒂奇的限制馆藏中，永不翻开。</p><p>你总喜欢这么想。但即便如此，你也无法否认《基塔布·阿兹夫》的诱惑力。《死者之书》。正因如此，当阿米蒂奇博士召唤你前往奥恩图书馆时，你骨子里的恐惧精准地预见到了发生的事情。</p><p>“我不明白这怎么会发生，”阿米蒂奇博士审视着破坏痕迹说道。整个限制馆藏都支离破碎、凌乱不堪。《死灵之书》摊开在附近的一张桌上，金属锁扣断裂。你用手指沿着它皮革般、仿若皮肤的页边滑动。你的眼睛沿着文字熟悉的舞步闪烁：</p><p class='basic center'>“它们在孤独的地方无形而肮脏地行走，在那里话语曾被说出，仪式在它们的季节里被嚎叫着完成。风伴随着它们的声音喋喋不休，大地随着它们的意识而低语。”</p><p>你喉咙发紧，意识到一定发生了什么。某种东西被释放了，而你是唯一能够弄清楚如何阻止它的人……</p><p class='basic right'>进行至<em>设置</em>。</p>"
   },
   "investigatorSetup": {
-    "title": "Investigator Setup",
-    "body": "<p class='basic'>Remove each non-weakness _Tome_ asset from Daisy Walker's deck. Set each of these assets aside, out of play.</p>"
+    "title": "调查员设置",
+    "body": "<p class='basic'>从黛西·沃克的牌组中移除非弱点的<em>典籍</em>支援。将所有这些支援放在一旁，置于场外。</p>"
   },
   "setup": {
-    "gatherSets": "Gather all cards from the following encounter sets: *Read or Die*, *Extracurricular Activity*, *Sorcery*, *The Beyond*, *Bishop's Thralls*, *Whippoorwills*, *Ancient Evils*, *Locked Doors*, *Agents of Yog-Sothoth*, and *Armitage's Fate*. Each of these sets except for Read or Die can be found in The Dunwich Legacy Deluxe Expansion. These sets are indicated by the following icons:<section class='encounter-sets'><img src='{setImgPath}/extracurricular-activity.png' /><img src='{setImgPath}/sorcery.png' /><img src='{setImgPath}/the-beyond.png' /><img src='{setImgPath}/bishops-thralls.png' /><img src='{setImgPath}/whippoorwills.png' /><img src='{setImgPath}/ancient-evils.png' /><img src='{setImgPath}/locked-doors.png' /><img src='{setImgPath}/agents-of-yog.png' /><img src='{setImgPath}/armitages-fate.png' /></section>",
-    "newCards": "Remove the original scenario reference card, act deck, and agenda deck from the *Extracurricular Activity* encounter set from the game. Use the new scenario reference card, agenda card, and act card provided in the downloadable *Read or Die* encounter set.",
-    "removeCards": "Remove the Faculty Offices (*The Hour is Late*) location, the Alchemy Labs location, the Alchemical Concoction story asset, The Experiment enemy, and the Professor Warren Rice story asset from the game. These cards are not used in this challenge scenario.",
-    "placeLocations": "Put each of the remaining locations into play: Miskatonic Quad, Orne Library, Humanities Building, Student Union, Science Building, Administration Building, Dormitories, and Faculty Offices (*The Night is Still Young*).",
-    "daisyWalker": "Daisy Walker begins play at the Orne Library.",
-    "otherInvestigators": "Each other investigator begins play at the Miskatonic Quad.",
-    "ignoreForced": "Since Dormitories and Faculty Offices start the game in play and Alchemy Labs is removed from the game, ignore any Forced abilities that would put these locations into play.",
-    "placeTomes": "Shuffle each of the set-aside _Tome_ assets previously removed from Daisy Walker's deck and place 1 of them facedown beneath each location except for the Miskatonic Quad, starting with the locations farthest from the Orne Library. Place each remaining set-aside _Tome_ asset facedown beneath the Orne Library.",
-    "jazzMulligan": "Put the \"Jazz\" Mulligan story asset into play at the Science Building.",
-    "namerOfTheDead": "Place the Namer of the Dead enemy (provided in the downloadable *Read or Die* encounter set) into play at the Orne Library, unengaged and exhausted.",
-    "drHenryArmitage": "Daisy Walker takes control of the Dr. Henry Armitage story asset. (If Dr. Henry Armitage is already part of an investigator's deck, search that investigator's deck for Dr. Henry Armitage and put him into play under Daisy Walker's control.)"
+    "gatherSets": "收集以下遭遇套牌中的所有卡牌：<em>阅后即死</em>、<em>课外活动</em>、<em>巫术</em>、<em>彼岸</em>、<em>主教的仆从</em>、<em>夜鹰</em>、<em>远古邪魔</em>、<em>上锁的门</em>、<em>犹格·索托斯的代理人</em>和<em>阿米蒂奇的命运</em>。除阅后即死外，这些套牌均可在《敦威治遗产》豪华扩展中找到。这些套牌由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/extracurricular-activity.png' /><img src='{setImgPath}/sorcery.png' /><img src='{setImgPath}/the-beyond.png' /><img src='{setImgPath}/bishops-thralls.png' /><img src='{setImgPath}/whippoorwills.png' /><img src='{setImgPath}/ancient-evils.png' /><img src='{setImgPath}/locked-doors.png' /><img src='{setImgPath}/agents-of-yog.png' /><img src='{setImgPath}/armitages-fate.png' /></section>",
+    "newCards": "将<em>课外活动</em>遭遇套牌中的原始场景参考卡、行动牌堆和密谋牌堆从游戏中移除。使用可在下载的<em>阅后即死</em>遭遇套牌中获得的新场景参考卡、密谋卡和行动卡。",
+    "removeCards": "将教师办公室（<em>夜已深</em>）地点、炼金实验室地点、炼金混合物故事支援、实验体敌人和沃伦·赖斯教授故事支援从游戏中移除。这些卡牌在本挑战场景中不使用。",
+    "placeLocations": "将每个剩余的地点置入场中：密斯卡托尼克广场、奥恩图书馆、人文楼、学生联合会、科学楼、行政楼、宿舍和教师办公室（<em>夜未央</em>）。",
+    "daisyWalker": "黛西·沃克在奥恩图书馆开始游戏。",
+    "otherInvestigators": "每位其他调查员在密斯卡托尼克广场开始游戏。",
+    "ignoreForced": "由于宿舍和教师办公室在游戏开始时已在场中，且炼金实验室已从游戏中移除，忽略任何会将这些地点置入场中的强制能力。",
+    "placeTomes": "将之前从黛西·沃克牌组中移除的备置<em>典籍</em>支援洗匀，然后从距离奥恩图书馆最远的地点开始，在每个地点（密斯卡托尼克广场除外）下方面朝下放置1张。将每个剩余的备置<em>典籍</em>支援面朝下放置在奥恩图书馆下方。",
+    "jazzMulligan": "将“爵士”马利根故事支援置入场中，位于科学楼。",
+    "namerOfTheDead": "将亡者之名敌人（可在下载的<em>阅后即死</em>遭遇套牌中获得）置入场中，位于奥恩图书馆，未交战且横置。",
+    "drHenryArmitage": "黛西·沃克控制亨利·阿米蒂奇博士故事支援。（如果亨利·阿米蒂奇博士已是某位调查员牌组的一部分，搜寻该调查员的牌组，找到亨利·阿米蒂奇博士并将其置入场中，由黛西·沃克控制。）"
   },
   "tooltips": {
     "speedReading": {
-      "takeTome": "{'{'}fast{'}'} If you are Daisy Walker, investigators at your location spend 1{'{'}perPlayer{'}'} clues: Shuffle 1 facedown player card beneath this location into your deck."
+      "takeTome": "{'{'}fast{'}'} 如果你是黛西·沃克，你所在地点的调查员花费1{'{'}perPlayer{'}'}个线索：将1张该地点下方面朝下的玩家卡牌洗入你的牌组。"
     },
     "mortalInquiry": {
-      "moveJazz": "{'{'}action{'}'}: Move to a _Miskatonic_ location up to 3 connections away."
+      "moveJazz": "{'{'}action{'}'}：移动到一个距离不超过3个连接的<em>密斯卡托尼克</em>地点。"
     },
     "namerOfTheDead": {
-      "parley": "{'{'}action{'}'} If you are Daisy Walker and you control at least 4 non-weakness _Tome_ assets: _Parley._ Test {'{'}willpower{'}'} (18). This test gets -2 difficulty for each _Tome_ asset you control. If you succeed, advance the act."
+      "parley": "{'{'}action{'}'} 如果你是黛西·沃克且你控制至少4张非弱点的<em>典籍</em>支援：<em>谈判</em>。检定{'{'}willpower{'}'}（18）。本次检定难度因你控制的每张<em>典籍</em>支援而-2。如果你成功，推进行动。"
     }
   },
   "resolutions": {
     "noResolution": {
-      "title": "No Resolution",
-      "body": "<div class='resolution'><p>_If no resolution was reached because each investigator was defeated:_ Proceed to _Resolution 2_.</p></div>"
+      "title": "无结局",
+      "body": "<div class='resolution'><p><em>如果因为每位调查员被击败而未达成任何结局</em>：进行至<em>结局2</em>。</p></div>"
     },
     "resolution1": {
-      "title": "Resolution 1",
-      "body": "<div class='resolution'><p>_Resolution 1_: When you wake, the floor of the library is a mess of scattered paper and torn books. The Necronomicon lies in front of you, its metal clasp sealing it shut once more. Hopefully, whatever presence had been unleashed is safely stored within. But you can't risk the grimoire staying here—it is far too dangerous to be left alone. You stuff the tome into your tote bag, knowing only you can keep it safe…or keep others safe from it.</p><ul><li>Daisy Walker earns experience equal to either the combined Victory X value of each card in the victory display, or equal to the number of _Tome_ assets she had in play at the end of the game, whichever is higher.</li><li>Each other investigator only earns experience equal to the combined Victory X value of each card in the victory display.<ul><li>_Experience_: {xp}</li></ul></li><li>Daisy Walker may either upgrade Daisy's Tote Bag to its advanced version, or downgrade the advanced version of The Necronomicon (*John Dee Translation*) to its original version.</li></ul></div>"
+      "title": "结局 1",
+      "body": "<div class='resolution'><p><em>结局1</em>：当你醒来时，图书馆地板上散落着纸张和撕碎的书籍。《死灵之书》躺在你的面前，金属锁扣再次将它封住。希望被释放的某种存在被安全地封存在其中。但你不能让这本魔典留在这里——它太危险了，不能无人看管。你将典籍塞进你的手提袋，知道只有你能保护它……或者保护其他人免受其害。</p><ul><li>黛西·沃克获得的经验等于胜利区中每张卡牌的胜利X值总和，或等于她在游戏结束时在场中拥有的<em>典籍</em>支援数量，取较高者。</li><li>每位其他调查员仅获得等同于胜利区中每张卡牌的胜利X值总和的经验。<ul><li><em>经验</em>：{xp}</li></ul></li><li>黛西·沃克可以选择将黛西的手提袋升级为其高级版本，或将《死灵之书》（<em>约翰·迪译本</em>）的高级版本降级为其原始版本。</li></ul></div>"
     },
     "resolution2": {
-      "title": "Resolution 2",
-      "body": "<div class='resolution'><p>_Resolution 2_: You stuff the tome back into your tote bag. You can only hope that the entity that was unleashed won't cause further harm…</p><ul><li>Daisy Walker earns experience equal to either the combined Victory X value of each card in the victory display, or equal to the number of _Tome_ assets she had in play at the end of the game, whichever is higher.</li><li>Each other investigator only earns experience equal to the combined Victory X value of each card in the victory display.<ul><li>_Experience_: {xp}</li></ul></li><li>Daisy Walker must either upgrade The Necronomicon (*John Dee Translation*) to its advanced version, or downgrade the advanced version of Daisy's Tote Bag to its original version.</li></ul></div>"
+      "title": "结局 2",
+      "body": "<div class='resolution'><p><em>结局2</em>：你将典籍塞回手提袋。你只能希望被释放的实体不会进一步造成伤害……</p><ul><li>黛西·沃克获得的经验等于胜利区中每张卡牌的胜利X值总和，或等于她在游戏结束时在场中拥有的<em>典籍</em>支援数量，取较高者。</li><li>每位其他调查员仅获得等同于胜利区中每张卡牌的胜利X值总和的经验。<ul><li><em>经验</em>：{xp}</li></ul></li><li>黛西·沃克必须将《死灵之书》（<em>约翰·迪译本</em>）升级为其高级版本，或将黛西的手提袋的高级版本降级为其原始版本。</li></ul></div>"
     },
     "xp": {
-      "tomes": "Tome assets Daisy Walker had in play at the end of the game"
+      "tomes": "黛西·沃克在游戏结束时在场中拥有的典籍支援数量"
     },
     "label": {
-      "maySwapSignatureCards": "Daisy Walker may either upgrade Daisy's Tote Bag to its advanced version, or downgrade the advanced version of The Necronomicon to its original version",
-      "mustSwapSignatureCards": "Daisy Walker must either upgrade The Necronomicon to its advanced version, or downgrade the advanced version of Daisy's Tote Bag to its original version",
-      "upgradeDaisysToteBag": "Upgrade Daisy's Tote Bag to its advanced version",
-      "downgradeTheNecronomicon": "Downgrade The Necronomicon to its original version",
-      "upgradeTheNecronomicon": "Upgrade The Necronomicon to its advanced version",
-      "downgradeDaisysToteBag": "Downgrade Daisy's Tote Bag to its original version",
-      "doNotSwap": "Do not swap"
+      "maySwapSignatureCards": "黛西·沃克可以选择将黛西的手提袋升级为其高级版本，或将《死灵之书》的高级版本降级为其原始版本",
+      "mustSwapSignatureCards": "黛西·沃克必须将《死灵之书》升级为其高级版本，或将黛西的手提袋的高级版本降级为其原始版本",
+      "upgradeDaisysToteBag": "将黛西的手提袋升级为其高级版本",
+      "downgradeTheNecronomicon": "将《死灵之书》降级为其原始版本",
+      "upgradeTheNecronomicon": "将《死灵之书》升级为其高级版本",
+      "downgradeDaisysToteBag": "将黛西的手提袋降级为其原始版本",
+      "doNotSwap": "不交换"
     }
   }
 }

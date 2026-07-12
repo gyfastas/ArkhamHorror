@@ -1,183 +1,183 @@
 {
   "specialRules": [
     {
-      "title": "Barriers",
-      "body": "<p class='basic'>Some card abilities allow the investigators to put up barriers around the farm. Barriers block the movement of enemies.</p><ul><li>To put up a barrier, place 1 resource token (from the token pool) between your location and a connecting location, as a barrier. If a card effect instructs you to place a barrier “at” your location, choose an adjacent location and place the barrier between your location and the chosen location. This barrier is considered to be “at” both locations for the purposes of card effects.</li><li>There is no limit to the number of barriers between locations.</li><li>When an enemy would move via a keyword (i.e. hunter or patrol) and one or more barriers are between its location and the location it is moving to, remove one of those barriers, then cancel the effects of the move instead.</li><li>Enemies that ignore barriers do not resolve any of the above effects (including removing the barrier).</li></ul>"
+      "title": "路障",
+      "body": "<p class='basic'>某些卡牌能力允许调查员在农场周围设置路障。路障可以阻挡敌人的移动。</p><ul><li>要设置路障，在 你的地点 和 一个相连地点 之间放置1个资源标记（来自标记池），作为路障。如果卡牌效果指示你在 你的地点 放置路障，选择一个相邻地点并将路障放在 你的地点 和 所选地点 之间。此路障被视为对卡牌效果而言同时位于这两个地点。</li><li>地点之间的路障数量没有限制。</li><li>当敌人通过关键词（如 Hunter 或 Patrol）移动时，如果其地点与目标地点之间有一个或多个路障，移除其中一个路障，然后取消该移动的效果。</li><li>忽略路障的敌人不会结算上述任何效果（包括移除路障）。</li></ul>"
     },
     {
-      "title": "Decoys",
-      "body": "<p class='basic'>Some card abilities set up decoys around the farm to stall enemies.</p><ul><li>To set up a decoy, place 1 horror token (from the token pool) on your location, as a decoy. Limit 1 decoy per location.</li><li>When an enemy enters a location with a decoy, remove the decoy, deal 1 damage to that enemy, disengage it from all investigators, and exhaust it. That enemy cannot ready for the remainder of the round.</li><li>Enemies that ignore decoys do not resolve any of the above effects (including removing the decoy).</li></ul>"
+      "title": "诱饵",
+      "body": "<p class='basic'>某些卡牌能力允许在农场周围设置诱饵以拖延敌人。</p><ul><li>要设置诱饵，在 你的地点 放置1个恐惧标记（来自标记池），作为诱饵。每个地点限1个诱饵。</li><li>当敌人进入一个带有诱饵的地点时，移除该诱饵，对 该敌人 造成1点伤害，使其与所有调查员脱离交战，并使其消耗。该敌人在本轮剩余时间内无法准备。</li><li>忽略诱饵的敌人不会结算上述任何效果（包括移除诱饵）。</li></ul>"
     },
     {
-      "title": "Traps",
-      "body": "<p class='basic'>Some card abilities lay traps around the farm for enemies to fall into.</p><ul><li>To lay a trap, place 1 damage token (from the token pool) on your location, as a trap. Limit 1 trap per location.</li><li>When an enemy enters a location with a trap, remove the trap and deal 2 damage to that enemy.</li><li>Enemies that ignore traps do not resolve any of the above effects (including removing the trap).</li></ul>"
+      "title": "陷阱",
+      "body": "<p class='basic'>某些卡牌能力允许在农场周围布置陷阱，让敌人落入其中。</p><ul><li>要布置陷阱，在 你的地点 放置1点伤害标记（来自标记池），作为陷阱。每个地点限1个陷阱。</li><li>当敌人进入一个带有陷阱的地点时，移除该陷阱并对 该敌人 造成2点伤害。</li><li>忽略陷阱的敌人不会结算上述任何效果（包括移除陷阱）。</li></ul>"
     },
     {
-      "title": "The 敌人 Deck",
-      "body": "<p class='basic'>During the setup of this scenario, a second deck with a different encounter back is constructed: the Enemy deck. This deck is a separate deck made up of only enemies, and represents the relentless horde of frenzied beasts coming for the captives. During the mythos phase, the agenda’s forced effect prompts each investigator to draw the top card of the Enemy deck. The Enemy deck has its own discard pile and is immune to player card effects. Non-weakness enemies in this scenario are discarded to the Enemy discard pile. If the Enemy deck is empty, shuffle the Enemy discard pile back into the Enemy deck.</p>"
+      "title": "敌人牌堆",
+      "body": "<p class='basic'>在本场景设置期间，会构建一个背面不同的第二牌堆：敌人牌堆。这个牌堆是仅由敌人组成的独立牌堆，代表着涌向俘虏的无尽疯狂野兽。在神话阶段，密谋的强制效果会提示每个调查员抽取敌人牌堆顶部的卡牌。敌人牌堆有自己的弃牌堆，且不受玩家卡牌效果影响。本场景中的非弱点敌人被弃置到敌人弃牌堆。如果敌人牌堆为空，将敌人弃牌堆洗回敌人牌堆。</p>"
     }
   ],
   "tokens": {
     "easyStandard": {
-      "skull": "-X. X is half the number of doom in play (rounded up).",
-      "cultist": "-2. 放置 1 barrier at your location.",
-      "tablet": "-1. 揭示 another token. If you fail, the nearest enemy readies, moves, and attacks as if it were the enemy phase.",
-      "elderThing": "-4. If you fail, remove 1 barrier, decoy, or trap at your location."
+      "skull": "-X。X为游戏中毁灭标记数量的一半（向上取整）。",
+      "cultist": "-2。在 你的地点 放置1个路障。",
+      "tablet": "-1。揭示 另一个标记。如果失败，最近的敌人准备、移动并攻击，如同敌方阶段。",
+      "elderThing": "-4。如果失败，移除 你的地点 的1个路障、诱饵或陷阱。"
     },
     "hardExpert": {
-      "skull": "-X. X is the number of doom in play.",
-      "cultist": "-3. If you succeed, place 1 barrier at your location.",
-      "tablet": "-4. The nearest enemy readies, moves, and attacks as if it were the enemy phase.",
-      "elderThing": "-5. 移除 a barrier, decoy, or trap at your location."
+      "skull": "-X。X为游戏中毁灭标记的数量。",
+      "cultist": "-3。如果成功，在 你的地点 放置1个路障。",
+      "tablet": "-4。最近的敌人准备、移动并攻击，如同敌方阶段。",
+      "elderThing": "-5。移除 你的地点 的路障、诱饵或陷阱。"
     }
   },
   "intro": {
-    "title": "冒险: The Longest Night",
-    "intro1": "<p>_Intro 1:_ As you approach Atwood Farm, the clouds recede to reveal a blood-red sunset that casts the landscape in hazy shadows. You follow Dr. Marquez past a neglected coop and barn to the back porch of the derelict farmhouse. As the professor jams a crowbar under a boarded window, you notice the revolver in her back pocket. \"Just some insurance,\" she says.</p><p>It takes some time to pry the boards off the windows. As you climb in after the professor, your senses sting with the scent of rot and sick. Once your eyes adjust to the murk, you see a harrowing scene. Dirty cots line the walls, and the floor is streaked with refuse. A dozen sickly people lay on cots and sit, slumped against the walls. Their skin is knotted and hard, riddled with sharp spurs and sinewy growths. Several of them have limp flaps of loose flesh that you soon realize are vestigial limbs. Others look up at you with glassy eyes, while others with gray, powdery skin lay, inert, staring up at the ceiling.</p><p>\"You shouldn't be here,\" says a voice. A balding man in a tattered Vale cloak steps toward you with a halting gait. Dr. Marquez squints in the dim. \"Tad? From the general store?\" Before he can answer, you hear voices from the front porch. You and Dr. Marquez dash behind a pile of broken furniture just as the front door clicks and swings open. Mother Rachel enters alongside a half dozen cloaked figures and several more sickly locals. The matron addresses the room, beaming. \"My Star Children. Your time has come at last. You will prepare the way.\" She leans down and holds a wheelchair-bound woman's hand. \"All of you have been made whole. And now you will join your other selves in eternity.\"</p><p class='basic'>The investigators must decide (choose one):</p><ul><li>*Confront Mother Rachel.* Proceed to _Intro 2_.</li><li>*Keep hidden.* Skip to _Intro 3_.</li></ul>",
+    "title": "冒险：The Longest Night",
+    "intro1": "<p>_序章1：_当你接近阿特伍德农场时，云层散去，露出血红色的夕阳，将大地笼罩在朦胧的阴影中。你跟随马尔克斯博士经过一座废弃的鸡舍和谷仓，来到破旧农舍的后门廊。当教授用撬棍撬开一块钉死的窗户时，你注意到她后口袋里的左轮手枪。\"只是以防万一，\"她说。</p><p>撬开窗户板花了不少时间。当你跟着教授爬进屋内时，腐烂和疾病的恶臭刺激着你的感官。当你的眼睛适应了昏暗后，你看到了一个令人毛骨悚然的场景。肮脏的床铺沿着墙壁排列，地板上有污秽的痕迹。十几个病恹恹的人或躺在床上，或瘫坐在墙边。他们的皮肤肿胀坚硬，布满了尖刺和肌肉质的突起。其中一些人有着松软垂下的多余皮肉，你很快意识到这些是退化的肢体。其他人用呆滞的眼睛看着你，而另一些有着灰白粉末状皮肤的人则一动不动地躺着，盯着天花板。</p><p>\"你不应该在这里，\"一个声音说道。一个穿着破旧的维尔斗篷的秃顶男子一瘸一拐地向你走来。马尔克斯博士在昏暗的光线中眯起眼睛。\"泰德？杂货店那个？\"在他回答之前，你听到前廊传来的声音。你和马尔克斯博士迅速躲到一堆破家具后面，就在前门咔哒一声打开时。雷切尔母亲在一群披着斗篷的人中间走了进来，还有更多生病的当地人。女族长对房间里的众人讲话，面带笑容。\"我的星之子们。你们的时刻终于到来了。你们将为前路做好准备。\"她俯身握住一位坐轮椅的妇女的手。\"你们每个人都已变得完整。现在你们将加入另一个自我，获得永恒。\"</p><p class='basic'>调查员必须决定（选择一项）：</p><ul><li>*直面雷切尔母亲。* 前往 _序章2_。</li><li>*保持隐藏。* 跳过至 _序章3_。</li></ul>",
     "label": {
-      "confront": "Confront Mother Rachel.",
-      "keepHidden": "Keep hidden."
+      "confront": "直面雷切尔母亲。",
+      "keepHidden": "保持隐藏。"
     },
-    "intro2": "<p>_Intro 2_: You step out from your hiding place with Dr. Marquez. \"This is barbaric. These people belong in a hospital!\" The professor snarls at the matron.</p><ul><li>Add 1 {'{'}tablet{'}'} token to the chaos bag for the remainder of the campaign.</li></ul><p class='basic right'>Skip to _Intro 4_.</p>",
-    "intro3": "<p>_Intro 3_: You wait in silence as a fetid breeze stirs the heavy air. Tad saunters forward to address Mother Rachel. \"The witnesses are here,\" he gestures to your hiding place. In moments, you and the professor are dragged roughly out into the open.</p><ul><li>Add 1 {'{'}skull{'}'} token to the chaos bag for the remainder of the campaign.</li></ul><p class='basic right'>Proceed to _Intro 4_.</p>",
-    "intro4": "<p>_Intro 4_: Mother Rachel smiles benevolently. \"My children. There are some things we are not meant to see until it is our time to see them. But then, I suppose, it is your place to witness our ascension.\" She holds her arms out in an exultant pose. \"Each of us accepts our place in creation. We have been remade beyond the concerns of conventional medicine. I understand it may seem foolish, even cruel, to an outsider, but each of us is here of our own volition. Even you.\" The room nods along in agreement.</p><p>\"You're being deceived! Can't you see?\" Dr. Marquez says, furious. \"These people are dying!\" You search the room, hoping for some support.</p>",
-    "checkDance": "<p class='basic unindented'>Check your Campaign Log for each resident who shared a dance.</p>",
-    "danceTwo": "If 2 or more residents shared a dance, proceed to _Intro 5_.",
-    "danceOne": "If exactly 1 resident shared a dance, skip to _Intro 6_.",
-    "danceNone": "Otherwise, skip to _Intro 7_.",
-    "intro5": "<p>_Intro 5:_ Several hooded figures pull back their hoods and stand behind you: they are the friends you danced with just hours ago. Mother Rachel regards you each in turn. \"So be it, then. We are the wheat; you the chaff.\"</p><ul><li>Add 1 {'{'}cultist{'}'} token to the chaos bag for the remainder of the campaign.</li></ul><p class='basic right'>Skip to _Intro 8_.</p>",
-    "intro6": "<p>_Intro 6:_ A single figure steps out from behind Mother Rachel and comes to your side. It is the friend you danced with just hours ago. Mother Rachel regards them bitterly. \"So be it, then. We are the wheat, and you the chaff.\"</p><ul><li>Add 1 {'{'}cultist{'}'} token and 1 {'{'}elderThing{'}'} token to the chaos bag for the remainder of the campaign.</li></ul><p class='basic right'>Skip to _Intro 8_.</p>",
-    "intro7": "<p>_Intro 7:_ Dr. Marquez's plea hangs in the air, unanswered. The captives and the hooded figures remain silent as Mother Rachel regards you with a careworn smile. \"Oh, my children. The people of the Vale are family. We each know our place. You may yet learn yours.\"</p><ul><li>In your Campaign Log, record <i>The investigators faced the longest night alone</i>.</li><li>Add 1 {'{'}elderThing{'}'} token to the chaos bag for the remainder of the campaign.</li></ul><p class='basic right'>Proceed to _Intro 8_.</p>",
-    "intro8": "<p>_Intro 8_: Mother Rachel's eyes are glassy with tears as she addresses the room. \"Your sacrifice is not in vain. Tonight, you each will fulfill your place in creation and join us tomorrow for the great ascension.\" The matron wears a careworn smile as she addresses you. \"This is not your sacrifice to make. Please, return to the Vale.\" Dr. Marquez glowers in response. Mother Rachel's eyes well with tears as she leaves with her procession.</p><p>\"What did she mean by 'fulfill your place in creation'?\" Dr. Marquez asks Tad as he rubs scaly growths from his forearms. The balding man smiles. \"Tomorrow, the blood moon heralds our ascension. But tonight, on the shortest night of the year, all the creatures of the forest and fields will help us complete our journey.\"</p><p>\"I'm sorry, but that doesn't answer my question,\" the professor replies.</p><p>Tad grins. \"We will all be devoured. It is our place to make this sacrifice.\" As he looks to the horizon, a chorus of mournful howls echoes across the fields.</p><p>The professor looks at Tad, horrified. \"Like hell you will,\" she says. You follow her outside. Dark shapes stand outlined on distant hills. The professor is briefly lost in thought, then takes a sharp breath. \"I doubt any of them are in their right mind. But maybe if we hold out long enough, we can get them proper care and attention.\" You look past the farmhouse to the rolling fields. You don't have time to evacuate the captives before sunset. Moreover, you don't have any guarantee they'll follow you. But you have to try.</p><p>Together, you and the professor scavenge the collapsing farm for spare parts. You find scraps of wood, barbed wire, and old trapping equipment to fortify your position. If you can outlast the night, some of the captives might be saved. A hideous baying breaks the still air as the sun sets. The shortest night of the year may yet become the longest.</p><p class='basic right'>Proceed to _Setup_.</p>"
+    "intro2": "<p>_序章2：_你和马尔克斯博士从藏身处走出来。\"这是野蛮的。这些人应该去医院！\"教授对着女族长咆哮道。</p><ul><li>在混乱袋中增加1个 {'{'}tablet{'}'} 标记，持续至战役结束。</li></ul><p class='basic right'>跳过至 _序章4_。</p>",
+    "intro3": "<p>_序章3：_你在寂静中等待，一阵腐臭的微风搅动着沉重的空气。泰德悠闲地走上前对雷切尔母亲讲话。\"证人们在这里，\"他指向你的藏身处。片刻间，你和教授被粗暴地拖了出来。</p><ul><li>在混乱袋中增加1个 {'{'}skull{'}'} 标记，持续至战役结束。</li></ul><p class='basic right'>前往 _序章4_。</p>",
+    "intro4": "<p>_序章4：_雷切尔母亲慈祥地微笑。\"我的孩子们。有些事情我们不该在时机到来之前看到。但既然如此，我想，见证我们的升化就是你们的命运。\"她张开双臂，做出一个欣喜的姿势。\"我们每个人都接受自己在创造中的位置。我们已经超越了常规医学的范畴被重塑。我知道这对局外人来说可能显得愚蠢，甚至残忍，但我们每个人都是自愿来到这里的。包括你们。\"房间里的人纷纷点头表示同意。</p><p>\"你们被欺骗了！难道你们看不出来吗？\"马尔克斯博士愤怒地说。\"这些人正在死去！\"你环顾房间，希望能找到一些支持。</p>",
+    "checkDance": "<p class='basic unindented'>查看你的剧本日志，记录每一位与你共舞的居民。</p>",
+    "danceTwo": "如果有2位或更多居民与你共舞，前往 _序章5_。",
+    "danceOne": "如果恰好有1位居民与你共舞，跳过至 _序章6_。",
+    "danceNone": "否则，跳过至 _序章7_。",
+    "intro5": "<p>_序章5：_几个披着兜帽的人掀开兜帽，站在你身后：他们是几小时前与你共舞的朋友们。雷切尔母亲依次看着你们每一个人。\"既然如此。我们是麦穗，你们是糠秕。\"</p><ul><li>在混乱袋中增加1个 {'{'}cultist{'}'} 标记，持续至战役结束。</li></ul><p class='basic right'>跳过至 _序章8_。</p>",
+    "intro6": "<p>_序章6：_一个人影从雷切尔母亲身后走出来，来到你身边。那是几小时前与你共舞的朋友。雷切尔母亲苦涩地看着他们。\"既然如此。我们是麦穗，你们是糠秕。\"</p><ul><li>在混乱袋中增加1个 {'{'}cultist{'}'} 标记和1个 {'{'}elderThing{'}'} 标记，持续至战役结束。</li></ul><p class='basic right'>跳过至 _序章8_。</p>",
+    "intro7": "<p>_序章7：_马尔克斯博士的恳求悬在空中，无人回应。俘虏和披着斗篷的人保持沉默，雷切尔母亲带着疲惫的微笑看着你们。\"哦，我的孩子们。维尔的人们是一家人。我们都知道自己的位置。你们也许终将学会你们的位置。\"</p><ul><li>在你的剧本日志中，记录 <i>调查员独自面对了最长的夜晚</i>。</li><li>在混乱袋中增加1个 {'{'}elderThing{'}'} 标记，持续至战役结束。</li></ul><p class='basic right'>前往 _序章8_。</p>",
+    "intro8": "<p>_序章8：_雷切尔母亲的眼睛闪着泪光，她对房间里的众人讲话。\"你们的牺牲不会白费。今晚，你们每个人都将在创造中完成自己的位置，并在明天加入我们的伟大升化。\"女族长带着疲惫的微笑对你讲话。\"这不是你们要做的牺牲。请，回到维尔去吧。\"马尔克斯博士怒目而视。雷切尔母亲眼含泪水，带着她的随从离开。</p><p>\"她说的'在创造中完成自己的位置'是什么意思？\"马尔克斯博士问泰德，他正搓着手臂上鳞片状的突起。秃顶男子微笑着。\"明天，血月将宣告我们的升化。但今晚，在一年中最短的夜晚，森林和田野中的所有生物都将帮助我们完成旅程。\"</p><p>\"我很抱歉，但这并没有回答我的问题，\"教授回答道。</p><p>泰德咧嘴一笑。\"我们都会被吞噬。做出这个牺牲就是我们的位置。\"当他望向地平线时，一阵凄厉的嚎叫声在田野间回荡。</p><p>教授惊恐地看着泰德。\"见鬼才不会呢，\"她说。你跟着她走了出去。远处的山丘上勾勒出黑暗的身影。教授短暂地陷入了沉思，然后深吸一口气。\"我怀疑他们中没有一个人神志清醒。但也许如果我们能坚持足够长的时间，就能给他们提供适当的护理和照顾。\"你望向农舍外起伏的田野。在日落之前，你没有时间疏散俘虏。而且，你也不能保证他们会跟着你走。但你必须尝试。</p><p>你和教授一起在坍塌的农场里搜寻备件。你找到了木头碎片、带刺铁丝和旧的陷阱设备来加固你的位置。如果你能熬过这个夜晚，一些俘虏也许就能得救。一阵可怕的嚎叫声打破了宁静的空气，太阳落山了。一年中最短的夜晚可能即将变成最长的夜晚。</p><p class='basic right'>前往 _设置_。</p>"
   },
   "setup": {
-    "gatherSets": "Gather all cards from the following encounter sets: *The Second Day*, *The Longest Night*, *Blight*, *Transfiguration*, *Fire!*, *Chilling Cold*, *The Midnight Masks*, and *Striking Fear*. These sets are indicated by the following icons:<section class='encounter-sets'><img src='{setImgPath}/the-second-day.png' /><img src='{setImgPath}/the-longest-night.png' /><img src='{setImgPath}/blight.png' /><img src='{setImgPath}/transfiguration.png' /><img src='{setImgPath}/fire.png' /><img src='{setImgPath}/chilling-cold.png' /><img src='{setImgPath}/midnight-masks.png' /><img src='{setImgPath}/striking-fear.png' /></section>",
-    "midnightMasks": "When gathering *The Midnight Masks* encounter set, only gather the treachery cards. Do not gather the locations, acts, agendas, or enemies from this set.",
-    "nightTwo": "Put the _Night Two_ Time Marker card into play. Don't lose heart.",
-    "removeOuterFields": "Randomly remove 1 _Outer Fields_ location from the game.",
-    "locations": "Put each remaining location into play as shown in the 地点 Placement diagram on page 48 (see 地点 Adjacency on page 3).",
-    "placeLocations": "Put each remaining location into play as shown in the 地点 Placement diagram.",
-    "theCaptives": "Put The Captives story asset into play at The Farmhouse.",
-    "startingLocation": "Each investigator begins play at a location of their choice.",
-    "enemyDeck": "To build the 敌人 deck, gather the 15 red-backed enemy cards in *The Longest Night* encounter set (see The 敌人 Deck).",
-    "gatherEnemies": "Gather the 15 red-backed enemy cards in *The Longest Night* encounter set.",
-    "ursineHybrid": "Put the Ursine Hybrid enemy into play at the west Outer Fields location.",
-    "shuffleEnemyDeck": "洗牌 the remaining enemy cards to build the 敌人 deck. 放置 it next to the agenda deck.",
-    "bearWounded": "Check the Campaign Log. If <i>the bear was wounded</i> is recorded, deal 2 damage to the Ursine Hybrid enemy and exhaust it.",
-    "defenses": "Prepare your defenses! Regardless of their starting position, investigators choose, as a group, to place a total of 1 decoy, 1 trap, and 1 barrier, divided as they want among any number of locations. (See Barriers, Decoys, and Traps to the right.)",
-    "placeDefenses": "放置 a total of 1 decoy, 1 trap, and 1 barrier, divided as they want among any number of locations.",
-    "tokenReferenceCard": "Put the \"Barriers, Decoys, and Traps\" Token Reference Card next to the scenario reference card.",
-    "clues": "Check your 战役日志.",
-    "facedAlone": "If <i>the investigators faced the longest night alone</i>, each investigator gains 3 clues (from the token pool).",
-    "facedWithHelp": "Otherwise, each investigator gains 2 clues (from the token pool).",
-    "residents": "Check your Campaign Log and gather each story asset from the *Residents* encounter set. This set is indicated by the following icon:<section class='encounter-sets'><img src='{setImgPath}/residents.png' /></section>",
-    "drMarquez": "Put Dr. Rosa Marquez into play under the control of an investigator. She does not take up an ally slot during this scenario.",
-    "dancedResidents": "Put each resident who shared a dance into play under the control of an investigator, divided as evenly as possible.",
-    "helenPeters": "If <i>Helen shared a dance</i>, search each investigator's deck for the Helen Peters story asset and put it into play under the control of an investigator. She does not take up an ally slot for this scenario.",
-    "removeResidents": "移除 the rest of the *Residents* encounter set from the game.",
-    "setAside": "Set all 5 Fire! treacheries and the Ajax story asset aside, out of play."
+    "gatherSets": "收集以下遭遇集合的所有卡牌：*The Second Day*、*The Longest Night*、*Blight*、*Transfiguration*、*Fire!*、*Chilling Cold*、*The Midnight Masks* 和 *Striking Fear*。这些集合由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/the-second-day.png' /><img src='{setImgPath}/the-longest-night.png' /><img src='{setImgPath}/blight.png' /><img src='{setImgPath}/transfiguration.png' /><img src='{setImgPath}/fire.png' /><img src='{setImgPath}/chilling-cold.png' /><img src='{setImgPath}/midnight-masks.png' /><img src='{setImgPath}/striking-fear.png' /></section>",
+    "midnightMasks": "在收集 *The Midnight Masks* 遭遇集合时，只收集诡计卡牌。不要收集该集合中的地点、行动、密谋或敌人卡牌。",
+    "nightTwo": "将 _Night Two_ 时间标记卡放入游戏中。不要失去信心。",
+    "removeOuterFields": "随机将1个 _Outer Fields_ 地点从游戏中移除。",
+    "locations": "将其余每个地点按照第48页的地点放置图所示放入游戏中（参见第3页的地点相邻规则）。",
+    "placeLocations": "将其余每个地点按照地点放置图所示放入游戏中。",
+    "theCaptives": "将 The Captives 剧情支援放入游戏中，位于 The Farmhouse。",
+    "startingLocation": "每个调查员在任意一个地点开始游戏。",
+    "enemyDeck": "要构建敌人牌堆，收集 *The Longest Night* 遭遇集合中的15张红色背面敌人卡牌（参见敌人牌堆）。",
+    "gatherEnemies": "收集 *The Longest Night* 遭遇集合中的15张红色背面敌人卡牌。",
+    "ursineHybrid": "将 Ursine Hybrid 敌人放入游戏中，位于西侧的 Outer Fields 地点。",
+    "shuffleEnemyDeck": "将剩余的敌人卡牌洗牌以构建敌人牌堆。将其放置在密谋牌堆旁边。",
+    "bearWounded": "查看剧本日志。如果记录了 <i>熊受伤了</i>，对 Ursine Hybrid 敌人造成2点伤害并使其消耗。",
+    "defenses": "准备你的防御！无论他们的起始位置在哪里，调查员们作为一个团体，选择在任何数量的地点之间放置总计1个诱饵、1个陷阱和1个路障，按他们的意愿分配。（参见右侧的路障、诱饵和陷阱规则。）",
+    "placeDefenses": "在任何数量的地点之间放置总计1个诱饵、1个陷阱和1个路障，按他们的意愿分配。",
+    "tokenReferenceCard": "将 \"路障、诱饵和陷阱\" 标记参考卡放在场景参考卡旁边。",
+    "clues": "查看你的剧本日志。",
+    "facedAlone": "如果 <i>调查员独自面对了最长的夜晚</i>，每个调查员获得3个线索（来自标记池）。",
+    "facedWithHelp": "否则，每个调查员获得2个线索（来自标记池）。",
+    "residents": "查看你的剧本日志并收集 *Residents* 遭遇集合中的每个剧情支援。该集合由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/residents.png' /></section>",
+    "drMarquez": "将 Dr. Rosa Marquez 放入游戏中，由一名调查员控制。在本场景中，她不占用盟友槽位。",
+    "dancedResidents": "将每位与你共舞的居民放入游戏中，由一名调查员控制，尽可能平均分配。",
+    "helenPeters": "如果 <i>海伦共舞过</i>，搜索每位调查员的牌堆，找出 Helen Peters 剧情支援并将其放入游戏中，由一名调查员控制。在本场景中，她不占用盟友槽位。",
+    "removeResidents": "将 *Residents* 遭遇集合的其余卡牌从游戏中移除。",
+    "setAside": "将5张 Fire! 诡计和 Ajax 剧情支援放到一旁，移出游戏。"
   },
   "barriers": {
-    "title": "Barriers",
-    "body": "<h3>Barriers</h3><p class='basic'>Some card abilities allow the investigators to put up barriers around the farm. Barriers block the movement of enemies.</p><ul><li>To put up a barrier, place 1 resource token (from the token pool) between your location and a connecting location, as a barrier. If a card effect instructs you to place a barrier \"at\" your location, choose an adjacent location and place the barrier between your location and the chosen location. This barrier is considered to be \"at\" both locations for the purposes of card effects.</li><li>There is no limit to the number of barriers between locations.</li><li>When an enemy would move via a keyword (i.e. hunter or patrol) and one or more barriers are between its location and the location it is moving to, remove one of those barriers, then cancel the effects of the move instead.</li><li>Enemies that ignore barriers do not resolve any of the above effects (including removing the barrier).</li></ul>"
+    "title": "路障",
+    "body": "<h3>路障</h3><p class='basic'>某些卡牌能力允许调查员在农场周围设置路障。路障可以阻挡敌人的移动。</p><ul><li>要设置路障，在 你的地点 和 一个相连地点 之间放置1个资源标记（来自标记池），作为路障。如果卡牌效果指示你在 你的地点 放置路障，选择一个相邻地点并将路障放在 你的地点 和 所选地点 之间。此路障被视为对卡牌效果而言同时位于这两个地点。</li><li>地点之间的路障数量没有限制。</li><li>当敌人通过关键词（如 Hunter 或 Patrol）移动时，如果其地点与目标地点之间有一个或多个路障，移除其中一个路障，然后取消该移动的效果。</li><li>忽略路障的敌人不会结算上述任何效果（包括移除路障）。</li></ul>"
   },
   "decoys": {
-    "title": "Decoys",
-    "body": "<h3>Decoys</h3><p class='basic'>Some card abilities set up decoys around the farm to stall enemies.</p><ul><li>To set up a decoy, place 1 horror token (from the token pool) on your location, as a decoy. Limit 1 decoy per location.</li><li>When an enemy enters a location with a decoy, remove the decoy, deal 1 damage to that enemy, disengage it from all investigators, and exhaust it. That enemy cannot ready for the remainder of the round.</li><li>Enemies that ignore decoys do not resolve any of the above effects (including removing the decoy).</li></ul>"
+    "title": "诱饵",
+    "body": "<h3>诱饵</h3><p class='basic'>某些卡牌能力允许在农场周围设置诱饵以拖延敌人。</p><ul><li>要设置诱饵，在 你的地点 放置1个恐惧标记（来自标记池），作为诱饵。每个地点限1个诱饵。</li><li>当敌人进入一个带有诱饵的地点时，移除该诱饵，对 该敌人 造成1点伤害，使其与所有调查员脱离交战，并使其消耗。该敌人在本轮剩余时间内无法准备。</li><li>忽略诱饵的敌人不会结算上述任何效果（包括移除诱饵）。</li></ul>"
   },
   "traps": {
-    "title": "Traps",
-    "body": "<h3>Traps</h3><p class='basic'>Some card abilities lay traps around the farm for enemies to fall into.</p><ul><li>To lay a trap, place 1 damage token (from the token pool) on your location, as a trap. Limit 1 trap per location.</li><li>When an enemy enters a location with a trap, remove the trap and deal 2 damage to that enemy.</li><li>Enemies that ignore traps do not resolve any of the above effects (including removing the trap).</li></ul>"
+    "title": "陷阱",
+    "body": "<h3>陷阱</h3><p class='basic'>某些卡牌能力允许在农场周围布置陷阱，让敌人落入其中。</p><ul><li>要布置陷阱，在 你的地点 放置1点伤害标记（来自标记池），作为陷阱。每个地点限1个陷阱。</li><li>当敌人进入一个带有陷阱的地点时，移除该陷阱并对 该敌人 造成2点伤害。</li><li>忽略陷阱的敌人不会结算上述任何效果（包括移除陷阱）。</li></ul>"
   },
   "label": {
-    "placeBarrier": "放置 a barrier",
-    "placeDecoy": "放置 a decoy",
-    "placeTrap": "放置 a trap",
-    "moveBarrier": "移动 a barrier",
-    "moveDecoy": "移动 a decoy",
-    "moveTrap": "移动 a trap",
-    "removeBarrier": "移除 a barrier",
-    "removeDecoy": "移除 a decoy",
-    "removeTrap": "移除 a trap",
+    "placeBarrier": "放置路障",
+    "placeDecoy": "放置诱饵",
+    "placeTrap": "放置陷阱",
+    "moveBarrier": "移动路障",
+    "moveDecoy": "移动诱饵",
+    "moveTrap": "移动陷阱",
+    "removeBarrier": "移除路障",
+    "removeDecoy": "移除诱饵",
+    "removeTrap": "移除陷阱",
     "endlessNight": {
-      "damageCaptives": "Deal 2 damage to The Captives story asset"
+      "damageCaptives": "对 The Captives 剧情支援造成2点伤害"
     }
   },
   "codex": {
     "leahAtwood": {
       "title": "{'{'}codex{'}'} 法典 2: Leah Atwood",
-      "body": "<h3>@:theFeastOfHemlockVale.theLongestNight.codex.leahAtwood.title </h3><p>A lupine figure with sharp, glistening teeth charges you, laughing like a hyena. Leah steps between you and brings her shovel down on the creature's head. \"Don't you dare!\" she yells at it.</p><p class='basic right'>In Leah Atwood's Notes, record <i>Leah stood by you</i>. Deal 3 damage to the nearest enemy.</p>"
+      "body": "<h3>@:theFeastOfHemlockVale.theLongestNight.codex.leahAtwood.title </h3><p>一个狼形的身影露出锋利的、闪闪发光的牙齿向你冲来，像鬣狗一样大笑。Leah 挡在你和怪物之间，用铲子砸向它的脑袋。\"你敢！\"她对着怪物大喊。</p><p class='basic right'>在 Leah Atwood 的笔记中，记录 <i>Leah 站在你身边</i>。对最近的敌人造成3点伤害。</p>"
     },
     "simeonAtwood": {
       "title": "{'{'}codex{'}'} 法典 3: Simeon Atwood",
-      "body": "<h3>@:theFeastOfHemlockVale.theLongestNight.codex.simeonAtwood.title </h3><p>\"You gotta lure them out and trip 'em!\" Simeon cackles, looping a thread of baling wire around a collapsed fence. Just beyond it, he fills a shallow pit with half-eaten bones and gore. \"Now we wait,\" he whispers. His obvious delight in placing lethal traps is troubling, to say the least.</p><p class='basic right'>In Simeon Atwood's Notes, record <i>Simeon stood by you</i>. Place 1 decoy at any location.</p>"
+      "body": "<h3>@:theFeastOfHemlockVale.theLongestNight.codex.simeonAtwood.title </h3><p>\"你得把它们引出来，然后绊倒它们！\"Simeon 咯咯笑着，用一圈打包铁丝绕着一道倒塌的栅栏。就在栅栏后面，他用吃剩的骨头和内脏填满了一个浅坑。\"现在我们等着，\"他低声说。他对布置致命陷阱表现出的明显喜悦，怎么说呢，令人不安。</p><p class='basic right'>在 Simeon Atwood 的笔记中，记录 <i>Simeon 站在你身边</i>。在任意地点放置1个诱饵。</p>"
     },
     "williamHemlock": {
       "title": "{'{'}codex{'}'} 法典 4: William Hemlock",
-      "body": "<h3>@:theFeastOfHemlockVale.theLongestNight.codex.williamHemlock.title </h3><p>\"I found this stowed in the cellar.\" William sets a knapsack filled with tools and scrap metal on the ground. \"I hope it helps. I must say, I'm not particularly handy myself.\" You thank him before rummaging through the bag for supplies.</p><p class='basic right'>In William Hemlock's Notes, record <i>William stood by you</i>. Each investigator gains 1 clue (from the token pool).</p>"
+      "body": "<h3>@:theFeastOfHemlockVale.theLongestNight.codex.williamHemlock.title </h3><p>\"我在地窖里找到了这个。\"William 将一个装满工具和废金属的背包放在地上。\"希望这能帮上忙。我得说，我自己不太擅长动手。\"你在翻找袋子里的物资之前感谢了他。</p><p class='basic right'>在 William Hemlock 的笔记中，记录 <i>William 站在你身边</i>。每个调查员获得1个线索（来自标记池）。</p>"
     },
     "riverHawthorne": {
       "title": "{'{'}codex{'}'} 法典 5: River Hawthorne",
-      "body": "<h3>@:theFeastOfHemlockVale.theLongestNight.codex.riverHawthorne.title </h3><p>You explain your plan to River after spotting a pair of glowing blue eyes across the yard. \"Don't worry, darling. I'm used to having all eyes on me. Thankfully for you, I used to be quite the sprinter.\" River dashes across the clearing shouting expletives as they draw the creature away.</p><p class='basic right'>In River Hawthorne's Notes, record <i>River stood by you</i>. Choose a non-Elite enemy. Move that enemy to any location.</p>"
+      "body": "<h3>@:theFeastOfHemlockVale.theLongestNight.codex.riverHawthorne.title </h3><p>你在院子里发现一对发光的蓝色眼睛后，向 River 解释你的计划。\"别担心，亲爱的。我习惯了成为众人瞩目的焦点。幸好对你来说，我以前可是个短跑好手。\"River 一边大喊着脏话一边冲过空地，将怪物引开。</p><p class='basic right'>在 River Hawthorne 的笔记中，记录 <i>River 站在你身边</i>。选择一个非 Elite 敌人。将该敌人移动到任意地点。</p>"
     },
     "gideonMizrah": {
       "title": "{'{'}codex{'}'} 法典 6: Gideon Mizrah",
-      "body": "<h3>@:theFeastOfHemlockVale.theLongestNight.codex.gideonMizrah.title </h3><p>\"Keep yer eyes peeled fer a strong door or lock,\" Gideon instructs. \"If ye take enough care, I may be able to trap one. Reminds me of the time I nearly died in the jungles of New Guinea. Summat was following me from…\" You quickly lose track of the old man's story.</p><p class='basic right'>In Gideon Mizrah's Notes, record <i>Gideon stood by you</i>. The next time an investigator would draw a card from the Enemy deck, discard that card instead.</p>"
+      "body": "<h3>@:theFeastOfHemlockVale.theLongestNight.codex.gideonMizrah.title </h3><p>\"睁大眼睛找一扇结实的门或锁，\"Gideon 指示道。\"如果你足够小心，我可能能困住一个。这让我想起我在新几内亚丛林里差点死掉的那次。有什么东西在跟着我……\"你很快就跟不上这个老人的故事了。</p><p class='basic right'>在 Gideon Mizrah 的笔记中，记录 <i>Gideon 站在你身边</i>。下一次调查员从敌人牌堆抽取卡牌时，改为弃置该卡牌。</p>"
     },
     "judithPark": {
       "title": "{'{'}codex{'}'} 法典 7: Judith Park",
-      "body": "<h3>@:theFeastOfHemlockVale.theLongestNight.codex.judithPark.title </h3><p>\"About time they brought the hunt to us. I was getting tired of hiking all over the island just for a little action,\" She points her rifle at a pit lined with sharp scrap metal. \"I say we wait for 'em to get here and rain hell.\"</p><p class='basic right'>In Judith Park's Notes, record <i>Judith stood by you</i>. Place 1 trap at any location.</p>"
+      "body": "<h3>@:theFeastOfHemlockVale.theLongestNight.codex.judithPark.title </h3><p>\"终于轮到他们把猎杀带到我们这边了。我厌倦了为了这么点行动在整个岛上徒步，\"她用步枪指着一个铺着锋利废金属的坑。\"我说我们等他们过来，然后降下地狱之火。\"</p><p class='basic right'>在 Judith Park 的笔记中，记录 <i>Judith 站在你身边</i>。在任意地点放置1个陷阱。</p>"
     },
     "theoPeters": {
       "title": "{'{'}codex{'}'} 法典 8: Theo Peters",
-      "body": "<h3>@:theFeastOfHemlockVale.theLongestNight.codex.theoPeters.title </h3><p>Theo's blue truck barrels down the road toward you with a pack of snarling, ravenous creatures in hot pursuit. \"Get in!\" Theo shouts as he brakes. You hop into the truckbed as he guns the engine.</p><p class='basic right'>In Theo Peters' Notes, record <i>Theo stood by you</i>. You may move 1 barrier, decoy, or trap from your location to any location. Disengage from each enemy engaged with you and move to that location.</p>"
+      "body": "<h3>@:theFeastOfHemlockVale.theLongestNight.codex.theoPeters.title </h3><p>Theo 的蓝色卡车呼啸着朝你驶来，后面紧跟着一群咆哮的、饥饿的生物。\"快上车！\"Theo 一边刹车一边大喊。你跳进车厢，他猛踩油门。</p><p class='basic right'>在 Theo Peters 的笔记中，记录 <i>Theo 站在你身边</i>。你可以将1个路障、诱饵或陷阱从你的地点移动到任意地点。与你交战的每个敌人脱离交战，并移动至该地点。</p>"
     },
     "drRosaMarquez": {
       "title": "{'{'}codex{'}'} 法典 Θ: Dr. Rosa Marquez",
-      "body": "<h3>@:theFeastOfHemlockVale.theLongestNight.codex.drRosaMarquez.title </h3><p>\"This is Cantigny all over again,\" Dr. Marquez says as she drags several heavy crates to form a barrier. She tells you more about her first and last battle in the Great War, and the death of her partner. \"We can't die. Not like this,\" she says. \"We just have to hold out until dawn.\"</p><p class='basic right'>Place 2 barriers at your location.</p>"
+      "body": "<h3>@:theFeastOfHemlockVale.theLongestNight.codex.drRosaMarquez.title </h3><p>\"这就像是坎蒂尼战役的重演，\"马尔克斯博士一边说，一边拖着几个沉重的板条箱来形成一道路障。她向你讲述了她在第一次世界大战中的初战和最后一战，以及她伴侣的死亡。\"我们不能死。不能这样死去，\"她说。\"我们只需要坚持到黎明。\"</p><p class='basic right'>在 你的地点 放置2个路障。</p>"
     },
     "ajax": {
       "title": "{'{'}codex{'}'} 法典 Ω: Ajax",
-      "body": "<h3>@:theFeastOfHemlockVale.theLongestNight.codex.ajax.title </h3><p>A braying sound from the barn sets your nerves on edge. You step tentatively toward the barn, expecting to see yet another monstrosity, but instead find a palomino horse standing in a dirty cell. The name Ajax is engraved on a sign next to him. The noble beast lets out an impatient whinny as he tosses his head.</p><p class='basic right'>Take control of the Ajax story asset. He does not take up an ally slot for the remainder of this scenario.</p>"
+      "body": "<h3>@:theFeastOfHemlockVale.theLongestNight.codex.ajax.title </h3><p>谷仓里传来的一声嘶鸣让你神经紧绷。你小心翼翼地走向谷仓，以为会看到又一个怪物，但相反却发现一匹帕洛米诺马站在一个肮脏的牢房里。Ajax 的名字刻在他旁边的一个牌子上。这匹高贵的马不耐烦地嘶鸣着，甩着头。</p><p class='basic right'>取得 Ajax 剧情支援的控制权。在本场景剩余时间内，他不占用盟友槽位。</p>"
     }
   },
   "enemyDeckRules": {
-    "title": "The 敌人 Deck",
-    "body": "<h3>The Enemy Deck</h3><p class='basic'>During the setup of this scenario, a second deck with a different encounter back is constructed: the Enemy deck. This deck is a separate deck made up of only enemies, and represents the relentless horde of frenzied beasts coming for the captives. During the mythos phase, the agenda's forced effect prompts each investigator to draw the top card of the Enemy deck. The Enemy deck has its own discard pile and is immune to player card effects. Non-weakness enemies in this scenario are discarded to the Enemy discard pile. If the Enemy deck is empty, shuffle the Enemy discard pile back into the Enemy deck.</p>"
+    "title": "敌人牌堆",
+    "body": "<h3>敌人牌堆</h3><p class='basic'>在本场景设置期间，会构建一个背面不同的第二牌堆：敌人牌堆。这个牌堆是仅由敌人组成的独立牌堆，代表着涌向俘虏的无尽疯狂野兽。在神话阶段，密谋的强制效果会提示每个调查员抽取敌人牌堆顶部的卡牌。敌人牌堆有自己的弃牌堆，且不受玩家卡牌效果影响。本场景中的非弱点敌人被弃置到敌人弃牌堆。如果敌人牌堆为空，将敌人弃牌堆洗回敌人牌堆。</p>"
   },
   "resolutions": {
     "investigatorDefeat": {
-      "title": "调查员 击败",
-      "body": "<p>_Investigator Defeat_: The last thing you remember before the nightmarish shapes overwhelm you is a feeling of intense calm. The silver moonlight bathes the farm in stark monochrome as the creatures rip into your flesh. For a moment, you see your place in this world, as Mother Rachel intended. You are merely energy being converted to another form of energy.</p><p>Nothing else seems so perfect.</p><ul><li>Each defeated investigator is devoured (they are killed).</li><li>If there are no surviving investigators to continue the campaign, the investigators lose the campaign.</li><li>If another resolution was reached, the remaining investigators proceed to that resolution.</li><li>If no resolution was reached (each surviving investigator resigned): Skip to _Resolution 3_.</li></ul>"
+      "title": "调查员被击败",
+      "body": "<p>_调查员被击败：_在噩梦般的身影吞没你之前，你最后记得的是一种强烈的平静感。银色的月光将农场沐浴在鲜明的黑白中，生物撕扯着你的肉体。那一刻，你看到了自己在这个世界中的位置，正如雷切尔母亲所安排的那样。你只是能量正在被转化为另一种形式的能量。</p><p>没有什么比这更完美了。</p><ul><li>每个被击败的调查员被吞噬（他们被杀死）。</li><li>如果没有幸存的调查员继续战役，调查员们输掉战役。</li><li>如果达成了另一个结局，幸存的调查员前往该结局。</li><li>如果没有达成任何结局（每个幸存的调查员撤退）：跳过至 _结局3_。</li></ul>"
     },
     "resolution1": {
-      "title": "结局 1",
-      "body": "<p>_Resolution 1_: \"Please, listen,\" Dr. Marquez implores the captives. \"Each of you deserves to live a full life. We can help! You can receive care on the mainland.\" Tad spits in response. \"You've robbed us of a great privilege. We were chosen.\" Dr. Marquez hardly answers before a jagged plank of wood swings out from behind her, striking her on the shoulder. One of the captives holds it overhead, while several others gather round. Tad looks balefully at the professor and growls, \"Leave now.\" Dr. Marquez rises gingerly and walks out of the farmhouse. You follow her. \"Idiots. We saved their lives,\" she scoffs. As you leave, a young girl wearing a rabbit mask peers out from under some debris. You recognize her as Rebecca, Mother Rachel's daughter.</p>",
-      "xp5": "If the amount of damage on The Captives story asset is 0, each investigator earns 5 bonus experience.",
-      "xp4": "If the amount of damage on The Captives story asset is 1 or 2, each investigator earns 4 bonus experience.",
-      "xp3": "If the amount of damage on The Captives story asset is 3 or 4, each investigator earns 3 bonus experience.",
-      "captivesSaved": "In your Campaign Log, record <i>the captives were saved</i>.",
-      "skipToResolution4": "Skip to _Resolution 4_."
+      "title": "结局1",
+      "body": "<p>_结局1：_\"请听我说，\"马尔克斯博士恳求俘虏们。\"你们每个人都值得过完整的一生。我们可以帮忙！你们可以在大陆上接受护理。\"泰德作为回应吐了一口唾沫。\"你们剥夺了我们的一项伟大特权。我们是被选中的。\"马尔克斯博士还没来得及回答，一块参差不齐的木板就从她身后挥出，击中了她的肩膀。其中一个俘虏将它举过头顶，而另外几个人围拢过来。泰德恶狠狠地看着教授，咆哮道：\"现在离开。\"马尔克斯博士小心翼翼地站起来，走出了农舍。你跟着她。\"白痴。我们救了他们的命，\"她嗤之以鼻。当你离开时，一个戴着兔子面具的小女孩从一些废墟下探出头来。你认出她是丽贝卡，雷切尔母亲的女儿。</p>",
+      "xp5": "如果 The Captives 剧情支援上的伤害为0，每个调查员获得5点额外经验。",
+      "xp4": "如果 The Captives 剧情支援上的伤害为1或2，每个调查员获得4点额外经验。",
+      "xp3": "如果 The Captives 剧情支援上的伤害为3或4，每个调查员获得3点额外经验。",
+      "captivesSaved": "在你的剧本日志中，记录 <i>俘虏们获救了</i>。",
+      "skipToResolution4": "跳过至 _结局4_。"
     },
     "resolution2": {
-      "title": "结局 2",
-      "body": "<p>_Resolution 2_: Tad stands in the center of the farmhouse, his white-gold Vale cloak stained crimson. Surrounding him, the half-eaten corpses of the slain captives are arranged in a kind of circle. When you approach, the middle-aged man laughs bitterly. \"Why was I spared, and so many others taken?\" He raises both hands to his face and laughs hysterically. \"Why is everything so bright?!\" he giggles, clawing at his own eyes. You turn away and join Dr. Marquez outside, hunched over a pile of wreckage. A young girl wearing a rabbit mask scrambles out from underneath the debris. You recognize her as Rebecca, Mother Rachel's daughter.</p>",
-      "xp3": "If the amount of damage on The Captives story asset is 5 or 6, each investigator earns 3 bonus experience.",
-      "xp2": "If the amount of damage on The Captives story asset is 7 or 8, each investigator earns 2 bonus experience.",
-      "xp1": "If the amount of damage on The Captives story asset is 9, each investigator earns 1 bonus experience.",
-      "captivesLost": "In your Campaign Log, record <i>many captives were lost</i>.",
-      "skipToResolution4": "Skip to _Resolution 4_."
+      "title": "结局2",
+      "body": "<p>_结局2：_泰德站在农舍中央，他的白金维尔斗篷染成了深红色。在他周围，被杀害的俘虏们的半吃剩的尸体被排列成某种环形。当你走近时，这个中年男子苦涩地大笑。\"为什么我被幸免于难，而这么多其他人被带走了？\"他举起双手捂着脸，歇斯底里地大笑。\"为什么一切都这么明亮？！\"他咯咯笑着，抓着自己的眼睛。你转过身，和马尔克斯博士一起走到外面，她弓着身子靠在一堆残骸上。一个戴着兔子面具的小女孩从废墟下爬了出来。你认出她是丽贝卡，雷切尔母亲的女儿。</p>",
+      "xp3": "如果 The Captives 剧情支援上的伤害为5或6，每个调查员获得3点额外经验。",
+      "xp2": "如果 The Captives 剧情支援上的伤害为7或8，每个调查员获得2点额外经验。",
+      "xp1": "如果 The Captives 剧情支援上的伤害为9，每个调查员获得1点额外经验。",
+      "captivesLost": "在你的剧本日志中，记录 <i>许多俘虏失去了</i>。",
+      "skipToResolution4": "跳过至 _结局4_。"
     },
     "resolution3": {
-      "title": "结局 3",
-      "body": "<p>_Resolution 3_: \"We can't stay!\" Dr. Marquez shouts. Utterly overwhelmed, you dash out of the fray and into the cornfields. Nightmarish shadows charge past you, braying and howling. You think of the captives in the farmhouse, staring their deaths head-on. At the far edge of the field, you find Dr. Marquez holding a young girl wearing a rabbit mask. You recognize her as Rebecca, Mother Rachel's daughter.</p><ul><li>The guilt from failing to help those in need haunts you forever. Each investigator must search the collection for a random basic Madness weakness and add it to their deck.</li><li>In your Campaign Log, record <i>all the captives were lost</i>.</li><li>Proceed to _Resolution 4_.</li></ul>"
+      "title": "结局3",
+      "body": "<p>_结局3：_\"我们不能留下！\"马尔克斯博士大喊。完全被压垮了，你冲出混战，跑进玉米地。噩梦般的影子从你身旁冲过，嚎叫着、咆哮着。你想到农舍里的俘虏，直面他们的死亡。在田地的远端，你找到马尔克斯博士抱着一个戴着兔子面具的小女孩。你认出她是丽贝卡，雷切尔母亲的女儿。</p><ul><li>未能帮助那些需要帮助的人的罪恶感将永远萦绕着你。每个调查员必须搜索收藏牌，找出一张随机的基础 Madness 弱点并加入其牌组。</li><li>在你的剧本日志中，记录 <i>所有俘虏都失去了</i>。</li><li>前往 _结局4_。</li></ul>"
     },
     "resolution4": {
-      "title": "结局 4",
-      "body": "<p>_Resolution 4_: The morning sun beats down, blindingly bright, as you cut through the fields back to the Vale. Flecks of slick, dark liquid drip from the withered stalks as you push through. Dr. Marquez stops and runs a hand under the brittle leaves. \"The fields are painted with blood. But why?\" She wipes the blood on a handkerchief and surveys the dripping field. \"What kind of monster would do this? Sentencing her followers—her own daughter—to death. It's almost biblical.\"</p><p>Rebecca pulls back her mask and shakes her head. \"Mother says it's our way. And she doesn't want me to die. She told me to hide. She said we were playing a game. 'Make yourself very small and hide near the barrels of kerosene. The animals won't smell you there'.\"</p><p>\"But why bring you here at all?\" the professor asks.</p><p>\"Some people didn't want to come to the barn. But when mama told them I would be there too, they said it was okay.\"</p><p>The group falls silent as you pass from one field and back into view of the Vale, veiled in gold under the radiant dawn. Suddenly, Dr. Marquez stops and takes you aside. \"We may be able to use this as leverage. Rebecca is living proof of Mother Rachel's hypocrisy, as horrible as that sounds. Everyone on Hemlock Isle will be at the Feast tonight. If we ask Rebecca to tell them what Mother Rachel said to her, we may be able to sway at least some of them to leave. And if that doesn't work, we can high-tail it back to the mainland and get the law involved.\"</p><p>The professor turns to Rebecca. \"Can we play a game? Like last night? Your mother told me she wants you to hide until the Feast.\" The young girl nods. Dr. Marquez lets out a manic giggle: strangely out of character for her usual controlled affect. You can't help but suppress a grin, too, despite the horrors you just witnessed.</p><ul><li>If the Ajax story asset was under the control of an investigator at the end of this scenario, choose an investigator to add it to their deck for the remainder of the campaign. It does not count toward their deck size.</li><li>Choose an investigator to add the Dr. Rosa Marquez story asset to their deck for the remainder of the campaign. It does not count toward their deck size.</li><li>Each investigator earns experience equal to the Victory X value of each card in the victory display ({xp}). Each investigator may now spend the experience recorded under \"Unspent Experience\" in your Campaign Log.</li><li>Update your Campaign Log: Record <i>Dr. Marquez has a plan</i>. In the \"Areas Surveyed\" section, check off <i>Southern Fields</i>.</li><li>Proceed to _Prelude: Dawn of the Final Day_.</li></ul>"
+      "title": "结局4",
+      "body": "<p>_结局4：_早晨的阳光刺眼地照射下来，当你穿过田野回到维尔时。当你拨开枯萎的秸秆时，黑色的液体滴落下来。马尔克斯博士停下来，在枯叶下用手接了一捧。\"田野被血染红了。但为什么？\"她用一块手帕擦去血迹，审视着滴血的田野。\"什么样的怪物会做这种事？判处她的追随者——她自己的女儿——死刑。这几乎像是圣经里的故事。\"</p><p>丽贝卡拉下面具，摇了摇头。\"妈妈说这是我们的方式。她不想让我死。她让我躲起来。她说我们在玩游戏。'把自己藏得小一点，藏在煤油桶旁边。动物不会闻到你的。'\"</p><p>\"但她为什么要把你带到这里来？\"教授问道。</p><p>\"有些人不想来谷仓。但当妈妈告诉他们我也会在那里时，他们说没关系。\"</p><p>当你们从一片田野走回维尔的视野中，在灿烂的黎明下笼罩着金色时，众人陷入了沉默。突然，马尔克斯博士停下来，把你拉到一边。\"我们可以利用这个作为筹码。丽贝卡是雷切尔母亲虚伪的活生生证据，尽管这听起来很可怕。今晚，铁杉岛上的每个人都会参加盛宴。如果我们让丽贝卡告诉他们雷切尔母亲对她说了什么，我们也许能说服至少一部分人离开。如果这不起作用，我们可以快速返回大陆并寻求法律介入。\"</p><p>教授转向丽贝卡。\"我们可以玩个游戏吗？就像昨晚一样？你的母亲告诉我她希望你躲到盛宴开始。\"小女孩点了点头。马尔克斯博士发出一声狂笑：对于她通常冷静的性格来说，出奇地不合时宜。尽管你刚刚目睹了恐怖，你也不禁强忍着咧嘴一笑。</p><ul><li>如果在本场景结束时 Ajax 剧情支援由一名调查员控制，选择一名调查员添加……"
     },
     "xp": {
-      "bonus": "Bonus experience"
+      "bonus": "额外经验"
     }
   }
 }

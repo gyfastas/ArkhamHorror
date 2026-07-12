@@ -1,93 +1,93 @@
 {
   "theAwakening": {
-    "title": "幕间 III: The Awakening",
-    "body": "<p>A violent tremor knocks you prone. As you clamber to your feet, the colossal form of Cthulhu rises from the heart of the drowned city, its terrible will pressing against your mind. Struggling against the ancient one, you and the survivors of the expedition flee toward the surface, the city collapsing into the churning sea behind you.</p>"
+    "title": "幕间 III: 觉醒",
+    "body": "<p>一阵剧烈的震颤将你掀翻在地。当你挣扎着站起身时，克苏鲁的庞大身躯从沉没之城的中心升起，它可怕的意志压迫着你的心灵。你与远征队的幸存者们奋力抵抗这位远古存在，同时向海面逃离，身后的城市正在崩解，坠入翻涌的大海之中。</p>"
   },
   "returnToArkham": {
-    "title": "幕间 IV: Return to Arkham",
-    "body": "<p>Your sleep on the voyage home is fraught with nightmares of the sleeping god and the drowned city. You wake each morning more certain that what you witnessed was no dream—and that the doom you glimpsed beneath the waves is following you back to Arkham.</p>"
+    "title": "幕间 IV: 重返阿卡姆",
+    "body": "<p>在返航的旅途中，你的睡眠充满了关于沉睡之神与沉没之城的噩梦。每天清晨醒来，你都更加确信所见到的并非梦境——而你从波涛之下窥见的毁灭正尾随你回到阿卡姆。</p>"
   },
   "anOfferYouCantRefuse": {
-    "title": "幕间 I: An Offer You Can’t Refuse",
-    "interlude1": "<p>“What you have recovered is no mere curio,” Randall smirks as you admire the ancient artifact—a vaguely humanoid figure with a heavy, octopoid head and squid-like features. “Through much painstaking research, I have pinpointed the relative coordinates of an ancient city: a stretch of ocean in the South Pacific where many sailing vessels have disappeared with no explanation. I need someone bold and resourceful to lead an expedition to the ancient city. I need that person to be you. Should you accept, I shall absolve you of any remaining debt and provide you enough money to retire comfortably. Very comfortably.”</p><p>Your mind wanders back to those other “concerns.”</p>",
-    "chooseTask": "In player order, each investigator must choose a different Task and read its text.",
+    "title": "幕间 I: 无法拒绝的提议",
+    "interlude1": "<p>“你找回的可不是什么普通古董。”Randall 在你端详这件远古遗物时咧嘴笑道——那是一个隐约人形的雕像，长有沉重的章鱼头颅和鱿鱼般的特征。“经过大量艰苦的研究，我已经确定了一座古城的相对坐标：南太平洋的一片海域，许多帆船在那里神秘失踪，毫无解释。我需要一位勇敢且足智多谋的人率领远征队前往那座古城。我需要那个人就是你。如果你接受，我将免除你剩余的所有债务，并提供足以让你舒舒服服退休的钱。非常舒服。”</p><p>你的思绪回到了那些其他的“顾虑”上。</p>",
+    "chooseTask": "按照玩家顺序，每位调查员必须选择一项不同的任务并阅读其文本。",
     "label": {
-      "walkInFaith": "Walk in Faith",
-      "toeTheLine": "Toe the Line",
-      "noPlaceLikeHome": "No 放置 Like Home",
-      "goodMoney": "Good Money",
-      "doNoHarm": "Do No Harm",
-      "proveYourWorth": "Prove Your Worth",
-      "dreamsOfDestruction": "Dreams of Destruction",
-      "plumbTheDepths": "Plumb the Depths",
-      "refuse": "Refuse.",
-      "accept": "Take his offer."
+      "walkInFaith": "行走于信仰",
+      "toeTheLine": "循规蹈矩",
+      "noPlaceLikeHome": "无地如归",
+      "goodMoney": "金钱至上",
+      "doNoHarm": "不伤害原则",
+      "proveYourWorth": "证明你的价值",
+      "dreamsOfDestruction": "毁灭之梦",
+      "plumbTheDepths": "探查深渊",
+      "refuse": "拒绝。",
+      "accept": "接受他的提议。"
     },
     "task": {
       "walkInFaith": {
-        "title": "Task: Walk in Faith",
-        "body": "<p>All your life, you have believed in something greater than yourself, something that guides your hand and directs your path. Months ago, you recognized the unblinking eye set in the stained glass of Tillinghast’s shop from your dreams. It was a sign. You can’t help but feel that this is the reason you were led here. You have no choice but to say yes.</p>"
+        "title": "任务: 行走于信仰",
+        "body": "<p>你一生都信奉某种高于自身的存在，某种指引你前行、为你指路的力量。数月前，你在蒂林哈斯特商店彩色玻璃上看到了那只从不眨动的眼睛，正是你在梦中见过的。这是一个征兆。你不禁感到，这就是你被引领至此的原因。你别无选择，只能答应。</p>"
       },
       "toeTheLine": {
-        "title": "Task: Toe the Line",
-        "body": "<p>You were a bright star, rising through the ranks—until your sudden and ignominious fall from grace. Your former colleague saw to it that you’d never come by honest work, so you turned to Tillinghast to make a living. You’ve always hoped he might help you get your old position back and restore your good name.</p>"
+        "title": "任务: 循规蹈矩",
+        "body": "<p>你曾是一颗冉冉升起的新星，步步高升——直到你突然且不光彩地跌落。你的前同事确保你再也无法通过正当工作谋生，于是你转向蒂林哈斯特讨生活。你一直希望他能帮你恢复旧日职位，挽回你的名誉。</p>"
       },
       "noPlaceLikeHome": {
-        "title": "Task: No 放置 Like Home",
-        "body": "<p>Mr. Tillinghast has always been good to you. When you were down on your luck, it was Tillinghast who got you off the streets, who paid for a warm bed and a hot meal at Ma’s Boarding House. The money he’s promised for this job will finally get you back on your feet. You know he’s good for it.</p>"
+        "title": "任务: 无地如归",
+        "body": "<p>蒂林哈斯特先生一直对你不错。当你运气不佳时，是蒂林哈斯特把你从街头救了出来，为你在玛氏旅馆付了一张温暖的床和一顿热饭。他承诺为这次工作支付的报酬将最终让你重新站稳脚跟。你知道他说话算话。</p>"
       },
       "goodMoney": {
-        "title": "Task: Good Money",
-        "body": "<p>Over the years, you’ve had to do plenty of things you’d never admit in polite society. But that’s all over now. This is your chance for the fresh start Tillinghast promised you years ago when he paid off your old debt. With what Tillinghast is promising, you should finally be able to live life on your own terms—so long as you survive one more cockamamie errand.</p>"
+        "title": "任务: 金钱至上",
+        "body": "<p>多年来，你不得不做许多在体面社会中绝不会承认的事。但这一切都结束了。这是你获得新生的机会，正如蒂林哈斯特多年前为你偿清旧债时承诺的那样。有了蒂林哈斯特承诺的报酬，你终于能够按照自己的意愿生活——只要你能从这次荒唐的差事中活下来。</p>"
       },
       "doNoHarm": {
-        "title": "Task: Do No Harm",
-        "body": "<p>People have always depended on you when things go wrong. Randall has seen your talents put to good use over the course of your work with him; the slippery businessman has never given you easy work, but you’ve always risen to the challenge. If you nail this last job, he’s promised you enough to live your dreams.</p>"
+        "title": "任务: 不伤害原则",
+        "body": "<p>每当事情出错时，人们总是依赖你。Randall 见证了你与他共事期间施展的才华；这位狡猾的商人从未给过你轻松的工作，但你总是迎难而上。如果你能圆满完成这最后一项工作，他承诺会给你足够的报酬，让你实现自己的梦想。</p>"
       },
       "proveYourWorth": {
-        "title": "Task: Prove Your Worth",
-        "body": "<p>You’ve heard them talking about you behind your back. “Dead weight,” they called you. You’ll show them. Randall has promised you everything you need to rise to the top, to show those catty bastards what you’re really made of. You need this job to prove to everyone that you’re not the failure your peers say you are.</p>"
+        "title": "任务: 证明你的价值",
+        "body": "<p>你听到过他们在背后议论你。“累赘”，他们这样称呼你。你会证明给他们看。Randall 承诺会给你所需的一切，让你攀上顶峰，向那些刻薄的混蛋展示你真正的实力。你需要这份工作来向所有人证明，你并非同僚口中所说的失败者。</p>"
       },
       "dreamsOfDestruction": {
-        "title": "Task: Dreams of Destruction",
-        "body": "<p>Every night for the past year, you have been wracked with awful nightmares. Visions of a terrible calamity. Streets in ruin. Spectral forms of the drowned. And above it all some nameless, looming form. You entered Tillinghast’s shop hoping to find answers in his occult tomes, and soon found yourself ensnared in his growing enterprise. Randall has promised you answers.</p>"
+        "title": "任务: 毁灭之梦",
+        "body": "<p>在过去的一年里，每个夜晚你都被可怕的噩梦折磨。噩梦中有可怕灾难的景象。街道沦为废墟。溺水者的幽灵形体。而在这一切之上，某个无名且若隐若现的形体。你走进蒂林哈斯特的商店，希望在他的神秘学典籍中找到答案，却很快发现自己被卷入了他的日益壮大的事业中。Randall 承诺会给你答案。</p>"
       },
       "plumbTheDepths": {
-        "title": "Task: Plumb the Depths",
-        "body": "<p>You never meant to get involved with Randall, or the mob, or any of this. But you can never suppress the inexorable itch to understand the world around you. Although you have been warned time and again that your curiosity would be the end of you, you can’t deny the allure of the unknown. This job will make your career, if you can just play your cards right.</p>"
+        "title": "任务: 探查深渊",
+        "body": "<p>你从未想过要与 Randall、黑帮或任何这些事扯上关系。但你永远无法抑制想要理解周围世界的不可遏制的渴望。尽管你一再被警告好奇心会害死你，但你无法否认未知的魅力。只要你能打好手中的牌，这份工作将成就你的事业。</p>"
       }
     },
-    "interlude2": "<p>You narrow your eyes at Randall. There’s something he’s not telling you. Some catch. There’s always a catch with Tillinghast. You ask him what it is and he sighs. “I thought it was obvious, but this expedition is likely to be rather perilous. Which is why I thought to entrust it to you. You’ve proven yourself to be quite resourceful. And as I said, I intend to reward you handsomely.”</p>",
-    "refuse": "Refuse.",
-    "accept": "Take his offer.",
-    "interlude3": "<p>There has to be a catch. Tillinghast wouldn’t offer such tempting bait otherwise. You’re through with him. You shake your head no. “Then get out,” Tillinghast says icily. “I have no further use for you. Rest assured, however, that if you speak a word of this to anyone, you will regret it.” Without a word, you walk out of the shop, leaving behind whatever wonders—and dangers—Tillinghast had in store for you. <b>The investigators lose the campaign.</b></p>",
-    "interlude4": "<p>Whatever his reasons for burying the lede, the offer is too tempting to refuse. Ruby and Andy nod along with you in agreement. Tillinghast’s face breaks into a familiar smirk. “How lovely. I’d hoped you would say yes. Truly, this is the opportunity of a lifetime. I assure you this will change everything.”</p>",
+    "interlude2": "<p>你眯起眼睛盯着 Randall。他有什么事情没告诉你。总有些猫腻。和蒂林哈斯特打交道向来如此。你问他是什么，他叹了口气。“我以为这很明显，但此次远征恐怕相当危险。正因如此，我才想到要托付给你。你已经证明了自己相当足智多谋。而且我说过，我打算给予你丰厚的报酬。”</p>",
+    "refuse": "拒绝。",
+    "accept": "接受他的提议。",
+    "interlude3": "<p>这其中一定有什么猫腻。否则蒂林哈斯特不会给出如此诱人的诱饵。你和他一刀两断。你摇头拒绝。“那就走吧，”蒂林哈斯特冷冰冰地说，“我对你没有进一步的用处了。不过请放心，如果你把这件事向任何人透露一个字，你会后悔的。”你一言不发地走出商店，将蒂林哈斯特为你准备的一切奇迹——以及危险——抛在身后。<b>调查员输掉了本战役。</b></p>",
+    "interlude4": "<p>不管他为何隐藏关键信息，这个提议实在太诱人，让人无法拒绝。Ruby 和 Andy 与你一同点头同意。蒂林哈斯特的脸上露出那熟悉的得意笑容。“太好了。我就希望你答应。说真的，这是一生难逢的机会。我向你保证，这将改变一切。”</p>",
     "recommended": {
-      "noPlaceLikeHome": "Recommended for Survivor ({'{'}survivor{'}'}), Drifter, 猎手, or Wayfarer investigators.",
-      "walkInFaith": "Recommended for Guardian ({'{'}guardian{'}'}), Mystic ({'{'}mystic{'}'}), Believer, Blessed, Chosen, 猎手, or Sorcerer investigators.",
-      "toeTheLine": "Recommended for Guardian ({'{'}guardian{'}'}), Agency, Detective, 猎手, Police, or Veteran investigators.",
-      "goodMoney": "Recommended for Rogue ({'{'}rogue{'}'}), Civic, Criminal, Entrepreneur, or Socialite investigators.",
-      "proveYourWorth": "Recommended for Agency, Performer, Silver Twilight, or Socialite investigators.",
-      "doNoHarm": "Recommended for Assistant, Civic, Medic, Veteran, or Warden investigators.",
-      "dreamsOfDestruction": "Recommended for Mystic ({'{'}mystic{'}'}), Artist, Clairvoyant, 邪教徒, Cursed, Dreamer, Performer, or Sorcerer investigators.",
-      "plumbTheDepths": "Recommended for Seeker ({'{'}seeker{'}'}), Agency, Clairvoyant, Detective, Miskatonic, Scholar, or Reporter investigators."
+      "noPlaceLikeHome": "推荐 Survivor ({'{'}survivor{'}'})、Drifter、猎手或 Wayfarer 调查员选择。",
+      "walkInFaith": "推荐 Guardian ({'{'}guardian{'}'})、Mystic ({'{'}mystic{'}'})、Believer、Blessed、Chosen、猎手或 Sorcerer 调查员选择。",
+      "toeTheLine": "推荐 Guardian ({'{'}guardian{'}'})、Agency、Detective、猎手、Police 或 Veteran 调查员选择。",
+      "goodMoney": "推荐 Rogue ({'{'}rogue{'}'})、Civic、Criminal、Entrepreneur 或 Socialite 调查员选择。",
+      "proveYourWorth": "推荐 Agency、Performer、Silver Twilight 或 Socialite 调查员选择。",
+      "doNoHarm": "推荐 Assistant、Civic、Medic、Veteran 或 Warden 调查员选择。",
+      "dreamsOfDestruction": "推荐 Mystic ({'{'}mystic{'}'})、Artist、Clairvoyant、邪教徒、Cursed、Dreamer、Performer 或 Sorcerer 调查员选择。",
+      "plumbTheDepths": "推荐 Seeker ({'{'}seeker{'}'})、Agency、Clairvoyant、Detective、Miskatonic、Scholar 或 Reporter 调查员选择。"
     }
   },
   "expeditionToRlyeh": {
-    "title": "幕间 II: Expedition to R’lyeh",
-    "body": "<p>It is early evening when you first see the ancient city. You emerge from your cabin to see Andy and Ruby staring out at a jagged, bleak skyline off the starboard bow. The ancient city is a tangle of collapsed towers, labyrinthine boroughs, and jagged paths that loop in on themselves like a rat’s nest. Andy nearly drops his camera as a choppy wave lifts and then drops the nose of the ship with a sharp crash.</p><p>“You’re seeing this. It’s real. Tell me it’s real,” Andy says, furiously loading more film into his scuffed camera. You and the rest of the crew marvel at the mind-bending skyline with a mixture of awe and dread. Seawater pours from the mouths of alien effigies and ancient sepulchres. Strange ephemeral shapes flit in and out of the obsidian canyons of R’lyeh. It is unlike anything built by human hands.</p><p>You catch yourself saying the city’s name under your breath. Even the unflappable Ruby seems dumbstruck as the ship sails past a ring of rocky shoals into a broad cove. After making landfall, the expedition camps on the black-sanded beach, at the foot of a towering obsidian spire. Menacing, gargantuan doors set in the tower’s base loom like silent sentinels. There is hardly a word between the expedition members on the first night; Andy spends the evening poring over an obsidian stone set with glowing glyphs, while Ruby lovingly reorganizes her tool bag.</p><p>In the morning, you discuss which route to take. Tillinghast has provided enough diving equipment, climbing gear, and rations to explore inland for at least two weeks before you would need to return to the beach. Andy and Ruby are at odds, however. Andy wants to follow the coastline to the ruined western wall near the mouth of the cove. Ruby, perennially comfortable with heights, wants to take to the skyline to map the city. She points excitedly at a distant, cathedral-like structure further inland.</p><p>Depending on which character you want to follow, you will either explore the ancient city from west to east, or east to west. You must decide, as a group:</p>",
+    "title": "幕间 II: 拉莱耶远征",
+    "body": "<p>当夜幕降临、你首次看到那座古城时，天色尚早。你走出船舱，看到 Andy 和 Ruby 正凝视着右舷前方那参差不齐、荒凉的天际线。那座古城是坍塌的塔楼、迷宫般的街区和蜿蜒曲折、如鼠窝般盘绕交错的路径交织而成的。一个浪头猛地抬起船头又砸下，Andy 差点没拿住手中的相机。</p><p>“你也看到了。这是真的。告诉我这是真的。”Andy 一边说着，一边疯狂地往他那磨损的相机里装更多胶卷。你与其他船员怀着敬畏与恐惧交织的心情，惊叹于那令人目眩神迷的天际线。海水从异族雕像和古代墓穴的口中涌出。奇异虚幻的形体在拉莱耶的黑曜石峡谷中忽隐忽现。这绝非人类双手所能建造。</p><p>你发现自己不自觉地低声念出这座城市的名字。就连沉着冷静的 Ruby 似乎也目瞪口呆，船只驶过一圈岩石浅滩，进入一片宽阔的海湾。登陆后，远征队在黑色沙滩上扎营，就在一座高耸的黑曜石尖塔脚下。塔基处镶嵌着巨大的、充满威胁感的门扉，如沉默的哨兵般伫立。第一晚，远征队员之间几乎没有言语；Andy 整个晚上都在钻研一块刻有发光符文的黑曜石，而 Ruby 则爱不释手地重新整理她的工具包。</p><p>清晨，你们讨论该走哪条路线。蒂林哈斯特提供了足够的潜水装备、攀岩器材和口粮，足以让你们向内陆探索至少两周，之后才需要返回海滩。然而，Andy 和 Ruby 意见相左。Andy 想沿着海岸线前往海湾入口处那堵残破的西部城墙。而一向不惧高处的 Ruby 则想登上天际线来测绘这座城市。她兴奋地指着更远处一座类似大教堂的建筑。</p><p>根据你想跟随的角色，你们将从西向东或从东向西探索这座古城。你们必须作为一个团队做出决定：</p>",
     "label": {
-      "west": "Follow Andy along the shoreline to the Western Wall. Proceed to _Western Expedition._",
-      "east": "Accompany Ruby through the Obsidian Canyons toward a massive inland structure. Skip to _Eastern Expedition._"
+      "west": "跟随 Andy 沿着海岸线前往西部城墙。前往 _Western Expedition_。",
+      "east": "陪同 Ruby 穿越黑曜石峡谷，前往内陆的一座巨大建筑。跳转至 _Eastern Expedition_。"
     },
-    "westernExpedition": "<p>_Western Expedition:_ Something about the distant, ruined wall and submerged spires calls to you. After agreeing to accompany Andy westward, he sighs with relief. “I can handle myself, of course, but if we have to go diving, I’d…” he looks blankly into the distance for a moment. “I don’t want to worry you, but I could swear I saw something human-shaped swimming below. I’ll be glad for the company.” You look past the black water to the edge of the cove, suddenly apprehensive. Something crests the waves for a moment, then disappears. You have the feeling of being watched.</p><p>“Two weeks, then,” says Ruby, hefting a coil of rope over one shoulder. “We’ll meet back here in two weeks. Don’t forget the diving suits. And don’t get yourself killed. I would hate to lose my favorite rival.”</p>",
-    "easternExpedition": "<p>_Eastern Expedition:_ Since you landed, you haven’t been able to take your eyes off the phantasmagoric skyline. After agreeing to accompany her eastward, you catch the faintest hint of a smile from Ruby. “Fine, you can come along. As long as you don’t hold me back,” she smirks. A fell wind whistles through the perilous canyons, smelling of ancient decay and another, sweeter smell. Storm clouds churn in the distance threateningly.</p>",
-    "theExpeditionHeadedWest": "In your 战役日志, record *the expedition headed west*.",
-    "andyVanNortwick": "Choose an investigator to add the Andy Van Nortwick story asset to their deck. It does not count toward their deck size. This card can be found in the Expedition encounter set, indicated by the following icon:<section class='encounter-sets'><img src='{setImgPath}/tdc_expedition.png' /></section>",
-    "westernChaosTokens": "移除 1 {'{'}tablet{'}'} token from the chaos bag. Add 1 {'{'}cultist{'}'} token to the chaos bag for the remainder of the campaign.",
-    "proceedToTheWesternWall": "Proceed to _The Western Wall._",
-    "theExpeditionHeadedEast": "In your 战役日志, record *the expedition headed east*.",
-    "rubyStandish": "Choose an investigator to add the Ruby Standish story asset to their deck. It does not count toward their deck size. This card can be found in the Expedition encounter set, indicated by the following icon:<section class='encounter-sets'><img src='{setImgPath}/tdc_expedition.png' /></section>",
-    "proceedToObsidianCanyons": "Proceed to _Obsidian Canyons._"
+    "westernExpedition": "<p>_Western Expedition:_ 远处那堵残破的城墙和沉没的尖塔在呼唤着你。在同意陪同 Andy 向西出发后，他如释重负地叹了口气。“我当然能照顾自己，但如果我们要潜水，我……”他茫然地望向远方片刻。“我不想让你担心，但我敢发誓我看到下方有某种人形的东西在游动。有你同行我会很高兴。”你越过漆黑的水面望向海湾边缘，突然感到不安。有什么东西在浪尖上浮现片刻，随即消失。你有一种被注视的感觉。</p><p>“那就两周后见，”Ruby 说着，将一卷绳子甩到肩上。“我们两周后在这里会合。别忘了潜水服。还有，别死了。我可不想失去我最喜欢的对手。”</p>",
+    "easternExpedition": "<p>_Eastern Expedition:_ 自从登陆以来，你的目光就无法从那变幻莫测的天际线上移开。在同意陪同她向东出发后，你捕捉到 Ruby 嘴角一丝若有若无的微笑。“好吧，你可以跟着。只要你不拖我后腿。”她得意地说。一阵邪恶的风呼啸着穿过险恶的峡谷，带着古老腐朽的气息，以及另一种更甜美的气味。远处的暴风雨云正在威胁地翻滚。</p>",
+    "theExpeditionHeadedWest": "在你的 战役日志 中，记录 *the expedition headed west*。",
+    "andyVanNortwick": "选择一位调查员，将 Andy Van Nortwick 故事支援 加入其牌组。该牌不计入其牌组张数。此牌可在 Expedition 遭遇套装中找到，由以下图标指示：<section class='encounter-sets'><img src='{setImgPath}/tdc_expedition.png' /></section>",
+    "westernChaosTokens": "从混乱袋中移除 1 个 {'{'}tablet{'}'} 标记。在本战役剩余时间内，向混乱袋中添加 1 个 {'{'}cultist{'}'} 标记。",
+    "proceedToTheWesternWall": "前往 _The Western Wall_。",
+    "theExpeditionHeadedEast": "在你的 战役日志 中，记录 *the expedition headed east*。",
+    "rubyStandish": "选择一位调查员，将 Ruby Standish 故事支援 加入其牌组。该牌不计入其牌组张数。此牌可在 Expedition 遭遇套装中找到，由以下图标指示：<section class='encounter-sets'><img src='{setImgPath}/tdc_expedition.png' /></section>",
+    "proceedToObsidianCanyons": "前往 _Obsidian Canyons_。"
   }
 }

@@ -1,78 +1,78 @@
 {
   "tokens": {
     "easyStandard": {
-      "skull": "-1 for each clue you have.",
-      "cultist": "-2 (-4 instead if you have 10 or more resources).",
-      "tablet": "-2. If you fail, lose 3 resources.",
-      "elderThing": "-3. If you fail, \"Skids\" O'Toole takes 1 horror."
+      "skull": "-1乘以你拥有的线索数量。",
+      "cultist": "-2（如果你拥有10个或更多资源，则为-4）。",
+      "tablet": "-2。如果你失败，失去3资源。",
+      "elderThing": "-3。如果你失败，\"Skids\" O'Toole受到1点恐惧。"
     },
     "hardExpert": {
-      "skull": "-2 for each clue you have.",
-      "cultist": "-4 (-8 instead if you have 10 or more resources).",
-      "tablet": "-3. Lose 3 resources.",
-      "elderThing": "-5. If you fail, \"Skids\" O'Toole takes 1 horror."
+      "skull": "-2乘以你拥有的线索数量。",
+      "cultist": "-4（如果你拥有10个或更多资源，则为-8）。",
+      "tablet": "-3。失去3资源。",
+      "elderThing": "-5。如果你失败，\"Skids\" O'Toole受到1点恐惧。"
     }
   },
   "intro": {
-    "title": "Challenge Scenario: All or Nothing",
-    "body": "<p>You're willing to do whatever it takes to make things right. Your mother's massive hospital debts won't pay themselves off, so you've come up with a plan: gambling. The adrenaline rush of going all in and risking everything on the mercy of the cards is also a nice perk. Lately it feels as though life has dealt you a bad hand, but you're often able to turn terrible hands into winning ones. Who needs skill when Lady Luck is on your side?</p><p>Your game of choice is blackjack. Somehow the right cards tend to come up at the right time, and you try to hide your elation when the dealer busts yet again. You seem to go on a hot streak every night as stacks of chips grow ever taller in front of you. Such hot streaks go a long way in paying your debts, but your luck often draws the ire of both the dealer and fellow players alike. You know when to stop.</p><p>Over the years, you've acquired a reputation for winning that some call \"cheating.\" As a result, you've been forced to keep a low profile and gamble at a rotating list of venues. There is one venue which you revel winning at over all others: the Clover Club. Vast amounts of money are at stake every night at the speakeasy, but it's controlled by the O'Bannion gang. Intimidating. Unscrupulous. Ruthless. No one wants to draw the attention of the gang, as your reputation surely does.</p><p>But the Clover Club has a bottom line that, above all else, must be maintained. The brazen O'Bannions are not fond of being taken advantage of, and will use any means necessary to prevent it. Here, the house always wins.</p><p>Surely that will change tonight. You pull your collar up and walk into La Bella Luna. The restaurant is virtually empty. A faint sound of bombastic music is coming from the back of the establishment. It's clear where all the patrons are. All you can think about is getting a drink and winning big…</p>"
+    "title": "挑战场景：孤注一掷",
+    "body": "<p>你愿意不惜一切代价来把事情办好。你母亲巨额的医院债务不会自己还清，所以你想出了一个计划：赌博。全押时肾上腺素飙升的刺激感，以及把一切都押在牌运上的快感也是一大好处。最近感觉生活给你发了一手烂牌，但你经常能把一手烂牌变成赢牌。当幸运女神站在你这边时，谁还需要技巧呢？</p><p>你选择的游戏是二十一点。不知怎的，合适的牌总能在合适的时候出现，而发牌员再次爆牌时你尽量掩饰你的欣喜。你似乎每晚都有一波连胜，面前的筹码堆越来越高。这样的连胜对还清债务大有帮助，但你的运气经常引起发牌员和其他玩家的愤怒。你知道什么时候该收手。</p><p>多年来，你因赢钱而获得了一个被一些人称为\"作弊\"的名声。结果，你被迫保持低调，在轮换的场所赌博。有一个场所你比其他任何地方都更享受赢钱的快感：Clover Club。每晚在这家地下酒吧都有巨额金钱在输赢，但它由O'Bannion帮派控制。令人畏惧。不择手段。冷酷无情。没人想引起帮派的注意，而你的名声无疑做到了。</p><p>但Clover Club有一条底线，无论如何都必须维持。肆无忌惮的O'Bannions不喜欢被人占便宜，并且会不惜一切手段来阻止。在这里，庄家总是赢。</p><p>今晚这一切肯定会改变。你拉紧衣领，走进La Bella Luna。餐厅几乎空无一人。餐厅后部传来微弱的喧闹音乐声。显然所有的客人都去了那里。你满脑子只想着喝杯酒然后赢个大的……</p>"
   },
   "setup": {
-    "gatherSets": "Gather all cards from the following encounter sets: *All or Nothing*, *The House Always Wins*, *Bad Luck*, *Naomi’s Crew*, *The Midnight Masks*, and *Rats*. Each of these sets except for All or Nothing can be found in the Core Set and The Dunwich Legacy Deluxe Expansion. These sets are indicated by the following icons:<section class='encounter-sets'><img src='{setImgPath}/all-or-nothing.png' align='right' /><img src='{setImgPath}/the-house-always-wins.png' align='right' /><img src='{setImgPath}/bad-luck.png' align='right' /><img src='{setImgPath}/naomis-crew.png' align='right' /><img src='{setImgPath}/midnight-masks.png' align='right' /><img src='{setImgPath}/rats.png' align='right' /></section>When gathering *The Midnight Masks* encounter set, only gather the 5 treachery cards (2x False Lead and 3x Hunting Shadow). Do not gather the locations, act, agenda, and scenario reference cards from that set.",
-    "scenarioReference": "Remove the original scenario reference card from *The House Always Wins* encounter set from the game. Use the new scenario reference card provided in the downloadable All or Nothing encounter set.",
-    "newActAgenda": "Remove the original scenario reference card, act deck, and agenda deck from *The House Always Wins* encounter set from the game. Use the new scenario reference card, and build the act and agenda decks using only the new act and agenda cards provided in the *All or Nothing* encounter set.",
-    "removeFromGame": "Remove the Peter Clover asset and the Dr. Francis Morgan story asset from the game. These cards are not used in this challenge scenario.",
-    "setAside": "Set the following cards aside, out of play: each copy of the Back Hall Doorway location, each copy of the Clover Club Bouncer enemy, and the Siobhan Riley enemy.",
-    "placeLocations": "Put each of the remaining locations into play: Darkened Hall, Clover Club Lounge, Clover Club Bar, Clover Club Cardroom, and La Bella Luna. Each investigator begins play in La Bella Luna.",
-    "placePitBoss": "Put the Clover Club Pit Boss enemy into play in the Clover Club Lounge.",
-    "returnTo": "<section style='display: flex; flex-direction: row; gap: 1em;'>You may optionally decide to gather the cards included in the *Return to the House Always Wins* encounter set, as well, if your collection includes them. This set is indicated by the icon to the right. If you do, perform the following additional steps:<section class='encounter-sets' style='flex-shrink: 0'><img src='{setImgPath}/return-to-the-house-always-wins.png' align='right' /></section></section>",
-    "returnToSetupCard": "Remove the “Return to” setup card from the game.",
-    "returnToVersions": "Remove the original version of the Clover Club Lounge from the game and use the new version of the Clover Club Lounge instead.",
-    "cloverClubStage": "Set the Clover Club Stage aside, out of play.",
-    "returnToTreacheries": "Include the new treachery cards with the remainder of the encounter cards.",
-    "cheated": "Remember that “Skids” O’Toole has “cheated.”",
-    "startAt": "Each investigator begins play in La Bella Luna."
+    "gatherSets": "收集以下遭遇牌组的所有卡牌：*All or Nothing*、*The House Always Wins*、*Bad Luck*、*Naomi's Crew*、*The Midnight Masks*和*Rats*。除All or Nothing外，这些牌组都可以找到核心套装和The Dunwich Legacy豪华扩展中。这些牌组由以下图标指示：<section class='encounter-sets'><img src='{setImgPath}/all-or-nothing.png' align='right' /><img src='{setImgPath}/the-house-always-wins.png' align='right' /><img src='{setImgPath}/bad-luck.png' align='right' /><img src='{setImgPath}/naomis-crew.png' align='right' /><img src='{setImgPath}/midnight-masks.png' align='right' /><img src='{setImgPath}/rats.png' align='right' /></section>收集*The Midnight Masks*遭遇牌组时，只收集5张诡计牌（2张False Lead和3张Hunting Shadow）。不要收集该牌组中的地点、行动、密谋和场景参考卡。",
+    "scenarioReference": "从游戏中移除*The House Always Wins*遭遇牌组中的原始场景参考卡。使用可下载的All or Nothing遭遇牌组中提供的新场景参考卡。",
+    "newActAgenda": "从游戏中移除*The House Always Wins*遭遇牌组中的原始场景参考卡、行动牌组和密谋牌组。使用新的场景参考卡，并仅使用*All or Nothing*遭遇牌组中提供的新行动和密谋卡牌来构建行动和密谋牌组。",
+    "removeFromGame": "从游戏中移除Peter Clover支援和Dr. Francis Morgan故事支援。这些卡牌在此挑战场景中不使用。",
+    "setAside": "将以下卡牌放到一边，置于游戏外：每个Back Hall Doorway地点、每个Clover Club Bouncer敌人，以及Siobhan Riley敌人。",
+    "placeLocations": "将每个剩余的地点放入游戏：Darkened Hall、Clover Club Lounge、Clover Club Bar、Clover Club Cardroom和La Bella Luna。每位调查员从La Bella Luna开始游戏。",
+    "placePitBoss": "将Clover Club Pit Boss敌人放入Clover Club Lounge中。",
+    "returnTo": "<section style='display: flex; flex-direction: row; gap: 1em;'>如果你的收藏中有的话，你可以选择额外收集*Return to the House Always Wins*遭遇牌组中的卡牌。该牌组由右侧图标指示。如果你这样做，执行以下额外步骤：<section class='encounter-sets' style='flex-shrink: 0'><img src='{setImgPath}/return-to-the-house-always-wins.png' align='right' /></section></section>",
+    "returnToSetupCard": "从游戏中移除\"Return to\"设置卡。",
+    "returnToVersions": "从游戏中移除原始版本的Clover Club Lounge，使用新版本的Clover Club Lounge代替。",
+    "cloverClubStage": "将Clover Club Stage放到一边，置于游戏外。",
+    "returnToTreacheries": "将新的诡计卡牌与剩余的遭遇卡牌一起包含在内。",
+    "cheated": "记住\"Skids\" O'Toole已经\"作弊\"了。",
+    "startAt": "每位调查员从La Bella Luna开始游戏。"
   },
   "label": {
     "returnTo": {
-      "include": "Include the _Return to the House Always Wins_ encounter set",
-      "exclude": "Do not include the _Return to the House Always Wins_ encounter set"
+      "include": "包含_Return to the House Always Wins_遭遇牌组",
+      "exclude": "不包含_Return to the House Always Wins_遭遇牌组"
     }
   },
   "resolutions": {
     "noResolution": {
-      "title": "No Resolution",
-      "body": "<p>If no resolution was reached because each investigator was defeated: Proceed to _Resolution 2_.</p>"
+      "title": "无结局",
+      "body": "<p>如果因为每位调查员都被击败而未能达到任何结局：继续进行_结局2_。</p>"
     },
     "resolution1": {
-      "title": "Resolution 1",
-      "body": "_Resolution 1:_ Heart pounding and exhilaration coursing through your veins, you don't know what gives you more of a rush: winning money from the O'Bannions or escaping from them. This night is proof of what you've always thought: \"Skids\" O'Toole always wins...",
-      "victory": "Each investigator earns experience equal to the combined _Victory X_ value of each card in the victory display.",
-      "experience": "_Experience_: {xp}",
-      "resourcesChoice": "If the number of resources on Act 2a is (choose one)...",
-      "resources10": "10 {'{'}perPlayer{'}'} or more, \"Skids\" O'Toole begins the next scenario with 1 additional resource.",
-      "resources20": "20 {'{'}perPlayer{'}'} or more, \"Skids\" O'Toole begins the next scenario with 2 additional resources.",
-      "resources30": "30 {'{'}perPlayer{'}'} or more, \"Skids\" O'Toole begins the next scenario with 3 additional resources.",
-      "resources40": "40 {'{'}perPlayer{'}'} or more, \"Skids\" O'Toole earns 1 bonus experience and begins the next scenario with 4 additional resources.",
-      "resources50": "50 {'{'}perPlayer{'}'} or more, \"Skids\" O'Toole earns 2 bonus experience and begins the next scenario with 5 additional resources.",
-      "resources60": "60 {'{'}perPlayer{'}'} or more resources, \"Skids\" O'Toole earns 3 bonus experience and begins the next scenario with 6 additional resources.",
-      "skidsMaySwap": "\"Skids\" O'Toole may either upgrade On the Lam to its advanced version, or downgrade the advanced version of Hospital Debts to its original version."
+      "title": "结局1",
+      "body": "_结局1_：心脏狂跳，兴奋感在你的血管中奔涌，你不知道什么更让你激动：从O'Bannions那里赢钱还是从他们手中逃脱。今晚证明了你一直以来的想法：\"Skids\" O'Toole总是赢……",
+      "victory": "每位调查员获得等同于胜利区中每张卡牌上_Victory X_值的经验。",
+      "experience": "_经验_：{xp}",
+      "resourcesChoice": "如果行动2a上的资源数量为（选择一项）……",
+      "resources10": "10{'{'}perPlayer{'}'}或更多，\"Skids\" O'Toole在下一个场景开始时额外拥有1个资源。",
+      "resources20": "20{'{'}perPlayer{'}'}或更多，\"Skids\" O'Toole在下一个场景开始时额外拥有2个资源。",
+      "resources30": "30{'{'}perPlayer{'}'}或更多，\"Skids\" O'Toole在下一个场景开始时额外拥有3个资源。",
+      "resources40": "40{'{'}perPlayer{'}'}或更多，\"Skids\" O'Toole获得1点额外经验，并在下一个场景开始时额外拥有4个资源。",
+      "resources50": "50{'{'}perPlayer{'}'}或更多，\"Skids\" O'Toole获得2点额外经验，并在下一个场景开始时额外拥有5个资源。",
+      "resources60": "60{'{'}perPlayer{'}'}或更多资源，\"Skids\" O'Toole获得3点额外经验，并在下一个场景开始时额外拥有6个资源。",
+      "skidsMaySwap": "\"Skids\" O'Toole可以选择将On the Lam升级为高级版本，或将Hospital Debts的高级版本降级为原始版本。"
     },
     "resolution2": {
-      "title": "Resolution 2",
-      "body": "<p>_Resolution 2:_ You've failed to go unnoticed. Within minutes, you are surrounded by the O'Bannion's heartless enforcers and dragged into a dark room. The brutes clench their fists and roll up their sleeves. You close your eyes and brace for the hard lesson they're about to teach you: Lady Luck is no use at the Clover Club.</p><p>You end up in a heap of trash outside the back alley entrance of the club. All things considered, it could have been worse. Bruised and battered, you remove the Clover Club from your rotating list. Gambling isn't worth it if the stake is your life. You know firsthand that, at the Clover Club, the house always wins...</p><ul><li>Each investigator earns experience equal to the combined _Victory X_ value of each card in the victory display.<ul><li>_Experience_: {xp}</li></ul></li><li>\"Skids\" O'Toole must either upgrade Hospital Debts to its advanced version, or downgrade the advanced version of On the Lam to its original version.</li></ul>"
+      "title": "结局2",
+      "body": "<p>_结局2_：你没能逃过注意。几分钟内，你就被O'Bannion无情的打手们包围，拖进一个黑暗的房间。那些暴徒握紧拳头，卷起袖子。你闭上眼睛，准备迎接他们即将给你上的残酷一课：在Clover Club，幸运女神毫无用处。</p><p>你最终倒在俱乐部后巷入口外的一堆垃圾里。综合考虑，情况本来可能更糟。伤痕累累、遍体鳞伤，你将Clover Club从你的轮换名单上移除。如果赌注是你的生命，赌博就不值得了。你亲身体会到，在Clover Club，庄家总是赢……</p><ul><li>每位调查员获得等同于胜利区中每张卡牌上_Victory X_值的经验。<ul><li>_经验_：{xp}</li></ul></li><li>\"Skids\" O'Toole必须选择将Hospital Debts升级为高级版本，或将On the Lam的高级版本降级为原始版本。</li></ul>"
     },
     "xp": {
-      "gamblersTake": "Resources on Act 2a"
+      "gamblersTake": "行动2a上的资源"
     },
     "label": {
-      "skidsMaySwap": "\"Skids\" O'Toole may either upgrade On the Lam to its advanced version, or downgrade the advanced version of Hospital Debts to its original version.",
-      "skidsMustSwap": "\"Skids\" O'Toole must either upgrade Hospital Debts to its advanced version, or downgrade the advanced version of On the Lam to its original version.",
-      "upgradeOnTheLam": "Upgrade On the Lam to its advanced version",
-      "downgradeHospitalDebts": "Downgrade the advanced version of Hospital Debts to its original version",
-      "upgradeHospitalDebts": "Upgrade Hospital Debts to its advanced version",
-      "downgradeOnTheLam": "Downgrade the advanced version of On the Lam to its original version",
-      "doNotSwap": "Do not swap any cards"
+      "skidsMaySwap": "\"Skids\" O'Toole可以选择将On the Lam升级为高级版本，或将Hospital Debts的高级版本降级为原始版本。",
+      "skidsMustSwap": "\"Skids\" O'Toole必须选择将Hospital Debts升级为高级版本，或将On the Lam的高级版本降级为原始版本。",
+      "upgradeOnTheLam": "将On the Lam升级为高级版本",
+      "downgradeHospitalDebts": "将Hospital Debts的高级版本降级为原始版本",
+      "upgradeHospitalDebts": "将Hospital Debts升级为高级版本",
+      "downgradeOnTheLam": "将On the Lam的高级版本降级为原始版本",
+      "doNotSwap": "不交换任何卡牌"
     }
   }
 }

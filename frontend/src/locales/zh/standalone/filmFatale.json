@@ -1,157 +1,157 @@
 {
   "tokens": {
     "easyStandard": {
-      "skull": "-X. X is 1 more than the current agenda number.",
-      "cultist": "-3 (-5 instead if there is a _Monster_ enemy at your location).",
-      "tablet": "-3. If there is a _Saturnite_ enemy at your location, reveal another token.",
-      "elderThing": "-3. If you fail and there is a _Dinosaur_ enemy at your location, ready that enemy. That enemy attacks you."
+      "skull": "-X。X为当前密谋编号加1。",
+      "cultist": "-3（如果你所在地点有_Monster_敌人，则为-5）。",
+      "tablet": "-3。如果你所在地点有_Saturnite_敌人，再揭示一枚标记。",
+      "elderThing": "-3。如果你检定失败且你所在地点有_Dinosaur_敌人，将该敌人重置。该敌人攻击你。"
     },
     "hardExpert": {
-      "skull": "-X. X is 2 more than the current agenda number.",
-      "cultist": "-4 (-6 instead if there is a _Monster_ enemy at your location).",
-      "tablet": "-4. If there is a _Saturnite_ enemy at your location, reveal another token.",
-      "elderThing": "-4. If you fail and there is a _Dinosaur_ enemy at your location, ready that enemy. That enemy attacks you."
+      "skull": "-X。X为当前密谋编号加2。",
+      "cultist": "-4（如果你所在地点有_Monster_敌人，则为-6）。",
+      "tablet": "-4。如果你所在地点有_Saturnite_敌人，再揭示一枚标记。",
+      "elderThing": "-4。如果你检定失败且你所在地点有_Dinosaur_敌人，将该敌人重置。该敌人攻击你。"
     }
   },
   "label": {
     "andresRequest": {
-      "takeAndre": "Find the set-aside André Patel story asset and put it into play under the control of any investigator. He does not take up an ally slot for the remainder of the scenario.",
-      "setAside": "Choose one Prop to set aside, out of play"
+      "takeAndre": "找出置于一旁的André Patel剧情支援，并将其放置入场，由任意调查员控制。在剩余的场景中，他不占用盟友槽位。",
+      "setAside": "选择1个_Prop_将其置于一旁，移出游戏"
     },
     "action": {
-      "option": "Each investigator at your location takes 1 damage and 1 horror"
+      "option": "你所在地点的每位调查员受到1点伤害和1点恐惧"
     },
     "breakALeg": {
-      "option": "Choose and discard a non-story _Item_ asset you control"
+      "option": "选择并弃置你控制的1张非剧情_Item_支援"
     },
     "lostAsteroid": {
-      "pay": "Pay 4 resources to automatically succeed"
+      "pay": "支付4点资源以自动成功"
     },
     "tarPit": {
-      "option": "Discard an _Ally_ or _Footware_ asset you control"
+      "option": "弃置你控制的1张_Ally_或_Footware_支援"
     },
     "jungleRiver": {
-      "option": "Discard an _Weapon_ or _Clothing_ asset you control"
+      "option": "弃置你控制的1张_Weapon_或_Clothing_支援"
     },
     "allosaurus": {
-      "option": "Allosaurus defeats an _Ally_ asset you control"
+      "option": "Allosaurus击败你控制的1张_Ally_支援"
     }
   },
   "tooltips": {
     "rocketShip": {
-      "move": "Blast off!"
+      "move": "发射升空！"
     },
     "ruinsOfTheSerpentKing": {
-      "exhaustEnemy": "Choose an enemy at Ruins of the Serpent King and spend X clues, where X is that enemy's fight value: Exhaust that enemy.",
-      "attemptToWrestStaff": "You attempt to wrest the staff from the altar."
+      "exhaustEnemy": "选择蛇王废墟的1个敌人并花费X点线索，X为该敌人的攻击值：耗尽该敌人。",
+      "attemptToWrestStaff": "你试图从祭坛上夺走权杖。"
     },
     "castleHallways": {
-      "haunted": "Choose and discard 1 card with at least 1 {'{'}intellect{'}'} skill icon from your hand. If you cannot, ready The Contessa and move her to this location."
+      "haunted": "从手牌中选择并弃置1张带有至少1个{intellect}技能图标的卡牌。若无法如此做，重置The Contessa并将其移动至此地点。"
     },
     "moonlitGarden": {
-      "haunted": "Heal 2 damage from the nearest enemy. If no damage was healed by this effect, ready The Contessa and move her to this location."
+      "haunted": "治疗最近的敌人2点伤害。如果此效果没有治疗任何伤害，重置The Contessa并将其移动至此地点。"
     },
     "catacombs": {
-      "haunted": "Ready the nearest enemy. It moves and attacks as if it were the enemy phase."
+      "haunted": "重置最近的敌人。其移动和攻击如同处于敌人阶段。"
     }
   },
   "remembered": {
-    "theInvestigatorsMadeTheirCallTime": "The investigators made their call time"
+    "theInvestigatorsMadeTheirCallTime": "调查员们准时到场"
   },
   "intro": {
     "title": "Film Fatale",
-    "body": "<p>You have arrived in Hollywood at the request of your contact, the silent film actor André Patel. According to André, something strange is happening on Lot C. Cameras and props have gone missing, and a series of accidents nearly halted production. Rumors have spread between the cast members that the films are “cursed.” None of it was taken seriously until one of the cast members was found dead.</p><p>The late afternoon sun beats down on the hot pavement as you scan the crowd for signs of André. Half a dozen extras in alien masks whisk past you, followed by a stagehand dragging a large dinosaur foot by wagon. Across the lot, you finally spot him standing with a trio of werewolves. His eyes light up, and he strides briskly through the busy lot once he sees you.</p><p>“Finally!” he takes a bow. “I thought you’d never arrive. And just in time, too! Please, follow me.” As the silent film star leads you across the lot, you catch glimpses of the various sets. A Cosmic Journey features a cheap-looking rocket, a robed wizard, and alien “Saturnites.” Meanwhile, The Forgotten Island is filled with crudely painted pyramids and gargantuan paper mache dinosaurs. A bloodcurdling scream echoes out of the gothic horror set for The Abominable Contessa as you walk past.</p><p>“I don’t think the mishaps lately are just bad luck,” André says gravely. “Unfortunately, my reputation has made it difficult to get a straight answer out of the cast and crew. Nobody wants to tell their star actor that something’s going wrong on set. Which is why I need you to ask around the film sets. See what they think is really going on.” André’s demeanor brightens. “This could be quite fun, actually. I hope you’re up to the task.”</p>"
+    "body": "<p>你应联系人——默片演员André Patel——的邀请来到好莱坞。据André所言，C摄影棚发生了一些怪事。摄影机和道具不翼而飞，一连串事故几乎导致拍摄停摆。演员之间开始流传这些电影“被诅咒了”的谣言。起初没人当真，直到有一名剧组成员被发现身亡。</p><p>午后的阳光炙烤着滚烫的路面，你在人群中搜寻André的身影。六七个戴着外星人面具的临时演员从你身边匆匆走过，随后一名场务拖着一只巨大的恐龙脚道具走过。终于，你在片场对面发现了他——他正站在一群狼人中间。一看到你就两眼放光，快步穿过繁忙的片场向你走来。</p><p>“终于来了！”他鞠了一躬，“我还以为你们不会来了。来得正是时候！请跟我来。”这位默片明星带着你穿过片场，你瞥见了各个布景的一角。《A Cosmic Journey》布景中有一艘廉价的火箭、一位身披长袍的巫师和外星“Saturnites”。与此同时，《The Forgotten Island》中布满了粗制滥造的金字塔和巨大的纸浆恐龙。当你经过《The Abominable Contessa》的哥特式恐怖布景时，一声毛骨悚然的尖叫从中传出。</p><p>“我不认为最近的事故只是倒霉而已，”André严肃地说，“不幸的是，我的名声让我很难从剧组成员口中得到直截了当的答案。没人想告诉他们的明星演员片场出了问题。这就是为什么我需要你们去各个布景打探一下，看看他们认为到底发生了什么。”André的神情又明朗起来，“这其实会挺有意思的。希望你们能胜任这个任务。”</p>"
   },
   "setup": {
-    "gatherSets": "Gather all cards from the *Film Fatale* encounter set. This set is indicated by the following icon:<section class='encounter-sets'><img src='{setImgPath}/film-fatale.png' /></section>",
-    "placeLocations": "Put Central Lot into play, (*Quiet On Set*) side faceup. Put Space Set, Jungle Set, and Gothic Set into play.",
-    "beginPlay": "Each investigator begins play at Central Lot.",
-    "props": "Gather all three _Prop_ assets, shuffle them together, and place them in a stack, facedown, beneath Central Lot.",
-    "setOutOfPlay": "Set the André Patel story asset aside, out of play.",
-    "setSetsOutOfPlay": "Set the following encounter sets aside, out of play: *Cosmic Journey*, *Forgotten Island*, and *Abominable Contessa*. These sets are indicated by the following icons:<section class='encounter-sets'><img src='{setImgPath}/cosmic-journey.png' /><img src='{setImgPath}/forgotten-island.png' /><img src='{setImgPath}/abominable-contessa.png' /></section>",
-    "note": "(Note: *If you are playing* Film Fatale *as a side-story, use the Standalone chaos bag instead of your campaign chaos bag for the duration of the scenario.*)",
-    "begin": "You are now ready to begin."
+    "gatherSets": "收集所有*Film Fatale*遭遇组中的卡牌。该遭遇组由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/film-fatale.png' /></section>",
+    "placeLocations": "将Central Lot放置入场，*Quiet On Set*面朝上。将Space Set、Jungle Set和Gothic Set放置入场。",
+    "beginPlay": "每位调查员从Central Lot开始游戏。",
+    "props": "收集所有三张_Prop_支援，将其洗混后正面朝下叠成一摞，放在Central Lot下方。",
+    "setOutOfPlay": "将André Patel剧情支援置于一旁，移出游戏。",
+    "setSetsOutOfPlay": "将以下遭遇组置于一旁，移出游戏：*Cosmic Journey*、*Forgotten Island*和*Abominable Contessa*。这些遭遇组由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/cosmic-journey.png' /><img src='{setImgPath}/forgotten-island.png' /><img src='{setImgPath}/abominable-contessa.png' /></section>",
+    "note": "（注意：*如果你将*Film Fatale*作为支线故事进行游戏，在本场景期间使用独立混乱袋代替你的战役混乱袋。*）",
+    "begin": "你现在可以开始游戏了。"
   },
   "interlude": {
-    "instructions": "Check the victory display. If there are three Prop assets in the victory display, add a “0” token to the chaos bag and choose one Prop to set aside, out of play. Then, if…",
-    "heliosTelescope": "…the Helios Telescope is not in the victory display, proceed to _A Cosmic Journey_",
-    "staffOfTheSerpent": "…the Staff of the Serpent is not in the victory display, proceed to _The Forgotten Island_",
-    "accursedCape": "…the Accursed Cape is not in the victory display, proceed to _The Abominable Contessa_.",
+    "instructions": "检查胜利区。如果胜利区中有三张Prop支援，向混乱袋中添加1枚“0”标记，并选择1个Prop置于一旁，移出游戏。然后，如果……",
+    "heliosTelescope": "……Helios Telescope不在胜利区中，进入_A Cosmic Journey_",
+    "staffOfTheSerpent": "……Staff of the Serpent不在胜利区中，进入_The Forgotten Island_",
+    "accursedCape": "……Accursed Cape不在胜利区中，进入_The Abominable Contessa_。",
     "aCosmicJourney": {
-      "body": "<p>_A Cosmic Journey_: “It always does seem as though we are missing an extra around here,” André notes. All is quiet on set as you search for the centerpiece prop for A Cosmic Journey. According to some accounts, several fires have mysteriously broken out, each of them near the Helios Telescope. After several minutes of searching, a low metallic growl cuts through the silence, coming from the rocket ship. André puts one hand to the wooden hull. “It’s warm,” he says quietly. The vessel rattles as the film star opens the hatch.</p><p>Following André inside, you feel your footsteps echo on solid metal. What you discover within defies explanation. The ship is far larger and more elaborate inside than out; its paneled walls are covered in metal tubes and glowing consoles. You follow André to a shattered lens cap lying on the floor. “This was part of the telescope, but where is the rest?” he asks. As if in answer, the rocket ship judders to life.</p><p>You rush to a glass porthole and look outside to see the emptiness of deep space, dotted with stars. André looks outside, disbelieving.</p><p>“I don’t think we’re in Hollywood anymore.”</p>",
-      "gatherSets": "Gather the *Cosmic Journey* encounter set. This encounter set is indicated by the following icon:<section class='encounter-sets'><img src='{setImgPath}/cosmic-journey.png' /></section>",
-      "set": "Discard each enemy from play. Move each investigator to Space Set and set each other _Set_ location aside, out of play, discarding all tokens and cards at those locations.",
-      "locations": "Put each location from the *Cosmic Journey* encounter set into play",
-      "rocketShip": "Put the Rocket Ship story asset into play at Space Set. Each investigator enters Rocket Ship.",
-      "placeClues": "Place clues on Space Set up to its clue value.",
-      "saturniteMonarch": "Put the Saturnite Monarch enemy into play at High Ruler’s Bastion, (*Gracious Host*) side faceup.",
-      "acts": "Add act 2a—A Cosmic Journey and act 3a—From Whence They Came to the current act deck.",
-      "storyAsset": "Put the set-aside Helios Telescope story asset into play next to the act deck.",
-      "shuffleRemaining": "Shuffle each remaining card in the *Cosmic Journey* encounter set into the encounter deck, along with the encounter discard pile.",
-      "reelDeck": "Gather each single-sided encounter card from the set-aside *Forgotten Island* and *Abominable Contessa* encounter sets. Shuffle them together to make the “Reel deck.” Place the Reel deck next to the scenario reference card.",
-      "tokens": "Add 2 {'{'}tablet{'}'} tokens to the chaos bag.",
-      "continue": "Continue playing."
+      "body": "<p>_A Cosmic Journey_：“我们这好像总是少一个临时演员，”André说道。当你搜寻《A Cosmic Journey》的核心道具时，片场一片寂静。据一些传闻称，几起神秘的火灾都在Helios Telescope附近爆发。搜寻了几分钟后，一阵低沉的金属咆哮划破寂静，从火箭船中传出。André将一只手贴在木质船壳上。“是热的，”他低声说。随着这位电影明星打开舱门，船体开始颤抖。</p><p>跟随André进入船内，你的脚步声在实心金属上回响。船内的发现超乎你的想象。这艘船的内部远比外观庞大和精致；镶板墙壁上布满了金属管道和发光的控制台。你跟随André来到地板上的一块碎裂的镜头盖旁。“这是望远镜的一部分，但其余的在哪里？”他问道。仿佛是为了回应，火箭船猛然启动。</p><p>你冲到一扇玻璃舷窗前，向外望去，只见深邃太空的虚无，点缀着繁星。André向外面看去，难以置信。</p><p>“我想我们不在好莱坞了。”</p>",
+      "gatherSets": "收集*Cosmic Journey*遭遇组。该遭遇组由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/cosmic-journey.png' /></section>",
+      "set": "弃置场上每个敌人。将每位调查员移动至Space Set，并将每个其他_Set_地点置于一旁，移出游戏，弃置那些地点上的所有标记和卡牌。",
+      "locations": "将*Cosmic Journey*遭遇组中的每个地点放置入场",
+      "rocketShip": "将Rocket Ship剧情支援放置在Space Set。每位调查员进入Rocket Ship。",
+      "placeClues": "在Space Set上放置线索，直到达到其线索值。",
+      "saturniteMonarch": "将Saturnite Monarch敌人放置在High Ruler's Bastion，*Gracious Host*面朝上。",
+      "acts": "将行动2a—A Cosmic Journey和行动3a—From Whence They Came加入当前行动牌堆。",
+      "storyAsset": "将置于一旁的Helios Telescope剧情支援放置入场，放在行动牌堆旁边。",
+      "shuffleRemaining": "将*Cosmic Journey*遭遇组中剩余的每张卡牌与遭遇弃牌堆一起洗入遭遇牌堆。",
+      "reelDeck": "收集置于一旁的*Forgotten Island*和*Abominable Contessa*遭遇组中的每张单面遭遇卡牌。将它们洗混在一起组成“Reel牌堆”。将Reel牌堆放在场景参考卡旁边。",
+      "tokens": "向混乱袋中添加2枚{tablet}标记。",
+      "continue": "继续游戏。"
     },
     "theForgottenIsland": {
-      "body": "<p>_The Forgotten Island_: André follows you through the set dressing of The Forgotten Island: plastic foliage, cheap green turf, the hiss of a fog machine. According to André, one member of the production was found babbling on set with the film’s signature prop, the Staff of the Serpent, in hand. As you search for the prop, the ground begins to feel softer underfoot. Looking down, you see your shoe sinking in wet, loamy soil. The air has grown oppressively humid and is filled with the buzzing of cicadas and the cries of distant birds. You look up to see thick green leaves partially obscuring a bright blue sky. You are no longer in the jungle set but in the jungle itself.</p><p>“What is this madness?” André wipes his brow, then jumps as a long snake slithers across his shoes and into the underbrush. Recoiling from the serpent, you look beyond to a serpentine path that leads deeper into the jungle. Someone—or something— retreated away from Lot C and ventured into this other world. Based on what you heard, the missing film prop seems to be at the heart of this strange phenomenon.</p>",
-      "gatherSets": "Gather the *Forgotten Island* encounter set. This encounter set is indicated by the following icon:<section class='encounter-sets'><img src='{setImgPath}/forgotten-island.png' /></section>",
-      "set": "Discard each enemy from play. Move each investigator to Jungle Path and set each other _Set_ location aside, out of play, discarding all tokens and cards at those locations.",
-      "locations": "Put each location from the *Forgotten Island* encounter set into play.",
-      "seals": "Place 4 resources on Ruins of the Serpent King, as seals. Put the set-aside Staff of the Serpent story asset into play at Ruins of the Serpent King.",
-      "allosaurus": "Spawn the double-sided Allosaurus enemy at Jungle River, (*Indomitable Predator*) side faceup.",
-      "acts": "Add act 2a—The Forgotten Island and act 3a—Destroy the Source to the current act deck.",
-      "shuffleRemaining": "Shuffle each remaining card in the *Forgotten Island* encounter set into the encounter deck, along with the encounter discard pile.",
-      "reelDeck": "Gather each single-sided encounter card from the set-aside *Cosmic Journey* and *Abominable Contessa* encounter sets. Shuffle them together to make the “Reel deck.” Place the Reel deck next to the scenario reference card.",
-      "tokens": "Add 2 {'{'}elderThing{'}'} tokens to the chaos bag.",
-      "continue": "Continue playing."
+      "body": "<p>_The Forgotten Island_：André跟随你穿过《The Forgotten Island》的布景：塑料 foliage、廉价的绿色草皮、雾气机的嘶嘶声。据André所说，一名制作人员被发现时在片场胡言乱语，手中握着该电影的标志性道具——Staff of the Serpent。当你搜寻这件道具时，脚下的地面开始变得越来越软。低头一看，你的鞋子正陷入潮湿肥沃的泥土中。空气变得闷热难耐，充满了蝉鸣和远方鸟类的啼叫。你抬头望去，只见浓密的绿叶部分遮蔽了一片明亮的蓝天。你已不再身处丛林布景中，而是身处真正的丛林里。</p><p>“这是什么疯狂的事？”André擦了擦额头，然后一条长蛇从他的鞋面上滑过，钻进灌木丛中，吓得他跳了起来。从蛇旁边退开后，你望向远方一条蜿蜒深入丛林的小路。有人——或某种东西——从C摄影棚逃离，闯入了这个异世界。根据你听到的消息，那件失踪的电影道具似乎是这奇怪现象的核心。</p>",
+      "gatherSets": "收集*Forgotten Island*遭遇组。该遭遇组由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/forgotten-island.png' /></section>",
+      "set": "弃置场上每个敌人。将每位调查员移动至Jungle Path，并将每个其他_Set_地点置于一旁，移出游戏，弃置那些地点上的所有标记和卡牌。",
+      "locations": "将*Forgotten Island*遭遇组中的每个地点放置入场。",
+      "seals": "在Ruins of the Serpent King上放置4点资源，作为封印。将置于一旁的Staff of the Serpent剧情支援放置在Ruins of the Serpent King。",
+      "allosaurus": "在Jungle River生成双面Allosaurus敌人，*Indomitable Predator*面朝上。",
+      "acts": "将行动2a—The Forgotten Island和行动3a—Destroy the Source加入当前行动牌堆。",
+      "shuffleRemaining": "将*Forgotten Island*遭遇组中剩余的每张卡牌与遭遇弃牌堆一起洗入遭遇牌堆。",
+      "reelDeck": "收集置于一旁的*Cosmic Journey*和*Abominable Contessa*遭遇组中的每张单面遭遇卡牌。将它们洗混在一起组成“Reel牌堆”。将Reel牌堆放在场景参考卡旁边。",
+      "tokens": "向混乱袋中添加2枚{elderThing}标记。",
+      "continue": "继续游戏。"
     },
     "theAbominableContessa": {
-      "body": "<p>_The Abominable Contessa_: “Rumor has it that some of the actors on this production have gotten a little too into their performances. But there’s more. Just last week, an assistant was nearly strangled by the contessa’s Accursed Cape—although they weren’t even wearing it.” André says, leading you onto the set for The Abominable Contessa.</p><p>A pale moon shines in a matte sky, casting long shadows on a field of graves. The backdrop depicts a moody gothic castle with towering spires, sneering gargoyles, and stained-glass windows. Your vision begins to swim as the scenery warps before your eyes. The castle and surroundings come into focus. You look up to see the set roof has disappeared, replaced by a starlit sky, and the walls have been replaced with a sprawling forest. Looming over all of it is the dark castle, suddenly real.</p><p>“This is impossible,” André looks at the bleak landscape. Before you can reply, a howl breaks the stillness. Several nightmarish forms emerge from the nearby trees. Together, you dash up the hill to take refuge in the ominous castle. As the massive doors slam behind you, the sound of maniacal laughter echoes through the vast foyer. A gorgeous woman with pale skin and blood-red lips steps out from the shadows. She holds a large goblet in one hand. “Welcome to my humble home. I am Contessa Demetriou. I assume you are here for the banquet? Unfortunately, it is you who are on the menu!” Cackling, she vanishes in a cloud of bats.</p><p>As the sound of gnashing and clawing intensifies outside, André turns to you. “There’ve been some strange rumors on set about that cape, and now the Contessa is wearing it. Perhaps if we take it from her, we may be able to end…all of this,” he gestures at your surroundings.</p>",
-      "gatherSets": "Gather the *Abominable Contessa* encounter set. This encounter set is indicated by the following icon:<section class='encounter-sets'><img src='{setImgPath}/abominable-contessa.png' /></section>",
-      "set": "Discard each enemy from play. Move each investigator to Gothic Set and set each other _Set_ location aside, out of play, discarding all tokens and cards at those locations.",
-      "locations": "Put each location from the *Abominable Contessa* encounter set into play.",
-      "contessa": "Spawn The Contessa at Throne of Blood, (*Needlessly Smug*) side faceup.",
-      "placeClues": "Place clues on Gothic Set up to its clue value.",
-      "acts": "Add act 2a—The Abominable Contessa and act 3a— Bloodbath to the act deck.",
-      "shuffleRemaining": "Shuffle each remaining card in the *Abominable Contessa* encounter set into the encounter deck, along with the encounter discard pile.",
-      "reelDeck": "Gather each single-sided encounter card from the set-aside *Cosmic Journey* and *Forgotten Island* encounter sets. Shuffle them together to make the “Reel deck.” Place the Reel deck next to the scenario reference card.",
-      "tokens": "Add 2 {'{'}cultist{'}'} tokens to the chaos bag.",
-      "continue": "Continue playing."
+      "body": "<p>_The Abominable Contessa_：“有传言说这部剧的一些演员入戏太深了。但还有更离谱的。就在上周，一名助理差点被Contessa的Accursed Cape勒死——尽管他们甚至都没穿着它。”André说着，带你走上了《The Abominable Contessa》的布景。</p><p>苍白的月亮高悬在哑光的天空中，在墓地间投下长长的阴影。背景是一幅阴郁的哥特式城堡，有着高耸的尖塔、狞笑的滴水嘴兽和彩色玻璃窗。你的视野开始模糊，眼前的景象扭曲变形。城堡和周围的环境变得清晰起来。你抬头望去，布景屋顶消失了，取而代之的是繁星点点的夜空，墙壁则被一片蔓延的森林所取代。凌驾于这一切之上的是那座黑暗的城堡，突然间变得真实起来。</p><p>“这不可能，”André望着这片荒凉的景象说道。还没等你回应，一声嚎叫打破了寂静。几个噩梦般的身影从附近的树丛中浮现。你们一起冲向山丘，躲进那座不祥的城堡中。当巨大的门在身后砰然关上时，一阵疯狂的笑声在空旷的门厅中回荡。一位肤色苍白、唇红如血的美艳女子从阴影中走出。她的一只手中握着一只大酒杯。“欢迎来到我的寒舍。我是Contessa Demetriou。我猜你们是来参加宴会的？不幸的是，你们才是菜单上的菜！”她尖笑着，在一群蝙蝠中消失不见。</p><p>随着外面啃咬和抓挠的声音越来越响，André转向你。“片场有一些关于那件斗篷的奇怪传闻，而现在Contessa正穿着它。也许如果我们能从她手中夺过来，就能结束……这一切，”他指了指周围的环境。</p>",
+      "gatherSets": "收集*Abominable Contessa*遭遇组。该遭遇组由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/abominable-contessa.png' /></section>",
+      "set": "弃置场上每个敌人。将每位调查员移动至Gothic Set，并将每个其他_Set_地点置于一旁，移出游戏，弃置那些地点上的所有标记和卡牌。",
+      "locations": "将*Abominable Contessa*遭遇组中的每个地点放置入场。",
+      "contessa": "在Throne of Blood生成The Contessa，*Needlessly Smug*面朝上。",
+      "placeClues": "在Gothic Set上放置线索，直到达到其线索值。",
+      "acts": "将行动2a—The Abominable Contessa和行动3a—Bloodbath加入行动牌堆。",
+      "shuffleRemaining": "将*Abominable Contessa*遭遇组中剩余的每张卡牌与遭遇弃牌堆一起洗入遭遇牌堆。",
+      "reelDeck": "收集置于一旁的*Cosmic Journey*和*Forgotten Island*遭遇组中的每张单面遭遇卡牌。将它们洗混在一起组成“Reel牌堆”。将Reel牌堆放在场景参考卡旁边。",
+      "tokens": "向混乱袋中添加2枚{cultist}标记。",
+      "continue": "继续游戏。"
     }
   },
   "resolutions": {
     "xp": {
       "bonus": {
-        "score": "Made their call time"
+        "score": "准时到场"
       }
     },
     "noResolution": {
-      "title": "No Resolution",
-      "body": "<p>_If no resolution was reached (each investigator was defeated):_ Whatever madness has gripped Lot C, it has taken you as well. You find difficulty in remembering who you were before today’s events. Are you yourself? Are you just playing a part? As you try to find the truth, the end credits begin to roll.</p><ul><li>Each investigator must search the collection for a random basic _Madness_ or _Flaw_ weakness and permanently add it to their deck. This card does not count toward that investigator’s deck size.</li><li>Proceed to _Fin_.</li></ul>"
+      "title": "无结局",
+      "body": "<p>_如果未达成任何结局（每位调查员均被击败）：_无论何种疯狂攫住了C摄影棚，它也将你一同吞噬。你难以记起在今天这些事发生之前自己是谁。你是你自己吗？你只是在扮演一个角色吗？当你试图寻找真相时，片尾字幕开始滚动。</p><ul><li>每位调查员必须从牌库中搜寻1张随机的基础_Madness_或_Flaw_弱点，并将其永久加入自己的牌组。该卡牌不计入该调查员的牌组大小。</li><li>进入_Fin_。</li></ul>"
     },
     "resolution1": {
-      "title": "Resolution 1",
-      "body": "<p>_Resolution 1:_ Furious, the Monarch fires the Helios Telescope wildly at set pieces and extras alike. As you flee the scene, you look behind you to see André disappear in the path of a kaleidoscopic beam. Once outside, all you can hear is an insidious clicking from Lot C. It almost sounds like laughter.</p><ul><li>Remove the André Patel story asset from the game.</li><li>Proceed to _Fin_.</li></ul>"
+      "title": "结局1",
+      "body": "<p>_结局1：_愤怒的Monarch疯狂地挥舞着Helios Telescope，不分敌我地射向布景和临时演员。当你逃离现场时，你回头看去，只见André消失在一道万花筒般的光束中。到了外面，你只能听到从C摄影棚传来的一阵阴险的咔嗒声。听起来几乎像是笑声。</p><ul><li>将André Patel剧情支援从游戏中移除。</li><li>进入_Fin_。</li></ul>"
     },
     "resolution2": {
-      "title": "Resolution 2",
-      "body": "<p>_Resolution 2_: André pats you on the back, then rubs his eyes with a sigh. “Bien joué, mon ami. I could not have survived this without you.” You hold the telescope, now inert, in your hands as your mind wanders to the amazing things you’ve just seen. Saturn, the alien creatures, and the vastness of space. You won’t need to see A Cosmic Journey when it releases; you’ve already lived it.</p><ul><li>Proceed to _Resolution 5_.</li></ul>"
+      "title": "结局2",
+      "body": "<p>_结局2：_André拍了拍你的后背，然后揉着眼睛叹了口气。“Bien joué, mon ami。没有你们我不可能活下来。”你手中握着现已失效的望远镜，思绪飘向了你刚刚看到的那些令人惊叹的景象。土星、外星生物和浩瀚的太空。你不需要等《A Cosmic Journey》上映再去看了；你已经亲身经历过了。</p><ul><li>进入_Resolution 5_。</li></ul>"
     },
     "resolution3": {
-      "title": "Resolution 3",
-      "body": "<p>_Resolution 3_: “Those giant creatures!” André exclaims. “I never thought it would be possible to witness such things. And you, you were absolutely brilliant. I cannot thank you enough, dear friend.” The film star does not seem rattled in the least at the strange and wondrous horrors you encountered. The remains of the staff’s gem lie shattered at your feet. Maybe you’re not cut out for Hollywood, you think to yourself.</p><ul><li>Proceed to _Resolution 5_.</li></ul>"
+      "title": "结局3",
+      "body": "<p>_结局3：_“那些巨型生物！”André惊叹道，“我从未想过能够亲眼目睹这样的东西。而你，你简直太出色了。我非常感谢你，亲爱的朋友。”这位电影明星对你们遇到的那些奇异而奇妙的恐怖似乎一点也不感到不安。权杖宝石的残骸碎裂在你的脚边。你心想，也许你不适合好莱坞。</p><ul><li>进入_Resolution 5_。</li></ul>"
     },
     "resolution4": {
-      "title": "Resolution 4",
-      "body": "<p>_Resolution 4_: André brushes a heavy dusting of grave dirt off his vest and begins fidgeting with his cane. “I’m not certain, but The Abominable Contessa may have just lost its leading lady. I’m still not sure quite what happened, or why, but I’m glad you were here to help.”</p><ul><li>Proceed to _Resolution 5_.</li></ul>"
+      "title": "结局4",
+      "body": "<p>_结局4：_André掸去背心上的厚厚一层墓土，开始摆弄他的手杖。“我不确定，但《The Abominable Contessa》可能刚刚失去了它的女主角。我仍然不太确定发生了什么，或者为什么，但我很高兴你们在这里帮忙。”</p><ul><li>进入_Resolution 5_。</li></ul>"
     },
     "resolution5": {
-      "title": "Resolution 5",
-      "body": "<p>_Resolution 5_: Some hours later, you find André standing over Erika Strand, the producer. She sits against the wall, head held between her hands. “Rough day, my friend?” André leans down and puts a steaming cup of tea next to her. After a tentative sip, Erika looks to André. “What happened? And why do I feel like I just lost a wrestling match with a train?” she asks.</p><p>André looks over her as his apprehension gives way to curiosity. “I’m not certain, but you definitely weren’t yourself. I suppose we have much to discuss.” Erika nods along as the film star relays the strange and fantastical events of the day. After finishing the tale, André snatches his hat and cane from a nearby table. “I must go. It appears the mystery is not yet fully unraveled, but I bid you all adieu.” The actor turns just as he walks out the door and smiles mischievously. “Nous nous reverrons, mon ami.”</p><ul><li>Proceed to _Fin_.</li></ul>"
+      "title": "结局5",
+      "body": "<p>_结局5：_几小时后，你发现André正站在制片人Erika Strand身旁。她靠墙坐着，双手抱头。“Rough day, my friend?”André俯身，在她旁边放了一杯热茶。她小心翼翼地啜了一口后，Erika抬头看向André。“发生了什么？为什么我感觉自己刚跟火车摔了一跤？”她问道。</p><p>André看着她，他的担忧化为了好奇。“我不确定，但你肯定不对劲。我想我们有很多要谈的。”Erika点头附和，这位电影明星讲述了一天中那些奇异而梦幻的事件。讲完故事后，André从旁边的桌上抓起他的帽子和手杖。“我必须走了。看来谜团还没有完全解开，但我向你们大家道别。”这位演员在走出门口时转过身来，调皮地一笑。“Nous nous reverrons, mon ami。”</p><ul><li>进入_Fin_。</li></ul>"
     },
     "fin": {
       "title": "Fin",
-      "body": "<p>_Fin_: Somewhere off in the distance, a twisted laugh pierces the air. After a few moments, it pauses and yells “… and cut! That’s a wrap.”</p><ul><li>Each investigator earns experience equal to the Victory X value of each card in the victory display.<ul><li>If “the investigators made their call time,” each investigator earns 1 bonus experience.</li><li>_Experience_: {xp}</li></ul></li><li>If the André Patel story asset was under control of an investigator when the scenario ended, any investigator may add him to their deck for the remainder of their campaign. This asset does not count toward that investigator’s deck size.</li><li>If you are playing in Campaign Mode, reset your campaign chaos bag.</li></ul>"
+      "body": "<p>_Fin：_远处传来一阵扭曲的笑声，划破空气。片刻之后，笑声停顿，大喊道：“……卡！杀青了。”</p><ul><li>每位调查员获得等同于胜利区中每张卡牌Victory X值的经验。<ul><li>如果“调查员们准时到场”，每位调查员额外获得1点经验。</li><li>_经验_：{xp}</li></ul></li><li>如果André Patel剧情支援在场景结束时由某位调查员控制，任何调查员都可以将他加入自己的牌组，用于剩余的战役。该支援不计入该调查员的牌组大小。</li><li>如果你正在进行战役模式，重置你的战役混乱袋。</li></ul>"
     }
   }
 }

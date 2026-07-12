@@ -17,15 +17,15 @@
   },
   "label": {
     "witchHauntedWoodsAbandonedMine": {
-      "moveToTheirPool": "Move to their pool",
-      "moveToYourPool": "Move to your pool",
+      "moveToTheirPool": "移入他们的资源池",
+      "moveToYourPool": "移入你的资源池",
       "resourcesToMove": "选择要移动的资源数量"
     },
     "witchHauntedWoodsTheLonelyTree": {
       "youDiscardTheyDraw": "你从手牌中选择并弃掉1张牌，然后处于另一处女巫作祟之林的调查员抽取1张牌。",
-      "viceVersa": "Vice versa"
+      "viceVersa": "反之亦然"
     },
-    "gatherTheDevourerBelow": "Gather Arkham Woods from Return to The Devourer Below?"
+    "gatherTheDevourerBelow": "是否从《重返地底噬魔》中收集阿卡姆密林？"
   },
   "setup": {
     "gatherSets": "收齐以下遭遇组的所有卡牌：*巫异时刻*、*安妮特的女巫集会*、*罪恶之城*、*巫法*、*远古恶魔*、*恐惧打击*，以及*地底噬魔*。这些遭遇组的图标为：<section class='encounter-sets'><img src='{setImgPath}/the-witching-hour.png' /><img src='{setImgPath}/anettes-coven.png' /><img src='{setImgPath}/city-of-sins.png' /><img src='{setImgPath}/witchcraft.png' /><img src='{setImgPath}/ancient-evils.png' /><img src='{setImgPath}/striking-fear.png' /><img src='{setImgPath}/the-devourer-below.png' /></section>在收齐*地底噬魔*遭遇组时，只收齐6张阿卡姆密林地点。不要收齐该遭遇组中的任何其他卡牌。",
@@ -40,13 +40,13 @@
     "label": {
       "avoidFate": "“我怎样才能避免这样的命运呢？”",
       "bullshit": "“一派胡言”",
-      "performTarotReading": "Perform Campaign Reading",
+      "performTarotReading": "执行战役解读",
       "takeCards": "获得高塔 · XVI和权杖王牌"
     },
     "title": "冒险I：巫异时刻",
     "intro1": "<p>_介绍 1_: 这夜凉风习习，是阿卡姆十一月的一个夜晚——这个晚上在独立广场散个步再好不过，或者说在安娜·卡斯洛主动给你算命之前，你是这么认为的。你答应让她给你算命，但你很快就后悔了这个决定。吉普赛占卜师从牌库里抽出的每一张牌，都编织出一个绝望与不幸的故事。审判。节制。正义。隐士。倒吊人。教皇。恋人。战车。命运之轮。安娜即将完成占卜，她抽出最顶上的塔罗牌，将它放在牌阵中央。牌阵中最为重要的这张牌残破、老旧，上面画有不祥的图案：高耸的黑玛瑙建筑。暴风雨如同地狱般在塔顶肆虐，乌云里一道闪电落下。这张牌写著：高塔·XVI。虽然接下来的解牌都很顺利，但看到中央的那张牌还是让你打了个寒颤。此时此刻，它就像一副合上棺盖的棺材，盛装著你的尸体。</p><p>“你跟我说过，让我直接把它给你。”占卜师说道。她盘腿坐在你面前，表情冷酷。从她坚定的目光和冷酷的眼神，你看得出安娜并不满足于这次解牌。“如果只是不幸，你是不会紧张的。”她解释说，“这关系生死。”她望向高塔周围的塔罗牌——它们全都呈现逆位——专注地盯著这些牌。“你看不见的一切都与你对立。唯独你一人挡了它们的路。”她神秘兮兮地说。</p><ul><li>调查员队长必须作出决定(选择以下一项):<ul><li>*“我怎样才能避免这样的命运呢？”* 转至_介绍 2_。</li><li>*“一派胡言”* 转至_介绍 3_.</li></ul></li></ul>",
     "intro2": "<p>_介绍 2_: 安娜点了点头，沉稳地抽出了牌库最顶上的牌，没有看那张牌的内容，直接对你亮牌。那张牌上画的是一根木质权杖，周围是破损的彩绘玻璃。这张牌写著：权杖王牌。“你必须准备好采取行动。”她提出建议，“别犹豫。别后悔。机会来临的时候，你必须行动起来改变命运。”</p><ul><li>在冒险日志记录下*你接受了自己的命运*。将2个{'{'}tablet{'}'}标记加入混乱袋，持续到这个剧本结束。</li><li>在调查员队长抽取本场冒险的起始手牌前，如可能，该调查员从收藏中找出1张“高塔·XVI”和1张“权杖王牌”，将这2张牌加入自己的牌组。调查员队长获得这些卡牌，它们不计入该调查员的卡牌张数。(如果上述卡牌中有任何卡牌不可用，跳过本步骤。)</li><li> 转至_介绍 4_.</li></ul>",
-    "choose": "<p class='basic'>_注：重返未更新_If the investigators resolve _介绍 2_ and accept their fate, instead of resolving the second bullet point of that intro (earning The Tower · XVI and Ace of Rods), the lead investigator may choose to resolve the following:</p><ul><li>Using the Tarot Deck, perform an 8-card Campaign Reading with these specific 8 cards, in this order: Temperance, Justice, Hermit, Hanged Man, Heirophant, Lovers, Chariot, Wheel of Fortune.</li></ul>",
+    "choose": "<p class='basic'>_注：重返未更新_如果调查员结算了_介绍 2_并接受了自己的命运，调查员队长可以选择结算以下内容，以替代该介绍的第二个要点（获得高塔·XVI和权杖王牌）：</p><ul><li>使用塔罗牌组，按照以下顺序用这8张特定卡牌执行一次8张牌的战役解读：节制、正义、隐士、倒吊人、教皇、恋人、战车、命运之轮。</li></ul>",
     "intro3": "<p>_介绍 3_: 安娜得意地笑了。“没错，在某种意义上说，我希望这是一派胡言。”她重复道。她快速地拿起所有摆在你面前的塔罗牌，留下高塔牌在桌面，将其余塔罗牌洗回了牌库。“塔罗牌只会揭示和建议，不会影响，也不会强加。”她的眼神锁定了你，笑容从她脸上消失。“换句话来说，虽然你的命运未成定数，但我向你保证，你面临的危险可不是什么‘一派胡言’，而是真实存在的。”她的眼睛眯了起来，“非常真实。”</p><ul><li>在冒险日志记录下*你拒绝了自己的命运*。将2个{'{'}elderThing{'}'}标记加入混乱袋，持续到这个剧本结束。</li><li>转至_介绍 4_.</li></ul>",
     "intro4": "<p>_介绍 4_: 你看著高塔牌的时候，空气中笼罩著寂静。你的双眼凝视著黑玛瑙高塔，周围的世界溶为虚空。远方回响著滚滚的雷声。“你现在懂了吗？”安娜问道。你不见占卜师的踪影：只听见她紧张的声音。一道闪电划过夜空。“你是不是跟我一样，也看见了自己未来的命运？”</p><p>又一道雷声巨响，你突然醒来。冰冷的雨水打在你身上，将你彻底淋湿。你躺在泥地里，旁边是一条树木繁茂的小路，视野里一个人都没有……"
   },
@@ -76,7 +76,7 @@
     },
     "resolution5": {
       "title": "结局 5",
-      "body": "<p>_结局 5_: You watch as Anette—the leader of the coven— assembles her priestesses once more around the fire. Together, they complete the last rites of their spell. The chill wind becomes a flurry, and their chanting echoes throughout the woods.</p><p>With their spell complete, a dark gale snuffs out the fire at the center of the clearing. Shadows from behind the treeline suddenly twist and coil around the witches, tugging at the edges of their cloaks. One by one, the shadows twist and pull each of them into the darkness beyond…all except for one.</p><p>The witch named Erynn lingers for a moment, peering into your eyes as though to discern your intent. “If you are true, meet me where our ancestors lie buried. There we can talk.” Then, she is gone. You are left with only the soft glow of moonlight to guide you home.</p><ul><li>In your Campaign Log, record the *witches’ spell was cast*.</li><li>In your Campaign Log, record *Erynn wants to meet*.</li><li>In your Campaign Log, under “Mementos Discovered,” record *Mesmerizing Flute* and *Strange Incantation*. Each investigator earns 3 bonus experience as they gain insight into Arkham’s mysterious past.</li><li>Each investigator earns experience equal to the Victory X value of each card in the victory display.</li></ul>"
+      "body": "<p>_结局 5_：你看着安妮特——女巫集会的领导者——再次将她的女祭司们召集到火堆旁。她们一起完成了法术的最后仪式。寒风变成了狂风，她们的吟诵在树林中回荡。</p><p>法术完成后，一阵黑暗的风暴吹熄了空地中央的火焰。树林后面的阴影突然扭曲、缠绕着女巫们，拉扯着她们斗篷的边缘。一个接一个，阴影将她们每个人都拖入了另一头的黑暗之中……除了一个人。</p><p>名叫伊琳的女巫逗留了片刻，凝视着你的眼睛，仿佛在辨别你的意图。“如果你是真的，到我们的祖先安息之处见我。我们可以在那里谈谈。”然后，她消失了。你只剩下柔和的月光指引你回家。</p><ul><li>在你的剧本日志中，记录<em>女巫的法术成功施放</em>。</li><li>在你的剧本日志中，记录<em>伊琳想要见面</em>。</li><li>在你的剧本日志中，在“遗留记忆”下方记录下<em>催眠长笛</em>和<em>奇异咒语</em>。每位调查员获得3点奖励经验值，因为他们对阿卡姆神秘的往昔有了深入了解。</li><li>每位调查员获得经验值，数量等于胜利区所有卡牌的胜利X数值之和。</li></ul>"
     }
   }
 }

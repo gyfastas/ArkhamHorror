@@ -1,95 +1,95 @@
 {
   "tokens": {
     "easyStandard": {
-      "skull": "-X. X is the number of Fire! treacheries in play.",
-      "cultist": "-2. If this is an attack or evasion targeting a _Cultist_ enemy, reveal another token.",
-      "tablet": "-2 (-4 instead if you are at a _Ritual Site_ location).",
-      "elderThing": "-3. If you fail, draw the topmost copy of Fire! in the encounter discard pile."
+      "skull": "-X。X为场上Fire!诡计的数量。",
+      "cultist": "-2。若本次为针对_Cultist_敌人的攻击或躲避，再揭示1个标记。",
+      "tablet": "-2（若你位于_Ritual Site_地点，则改为-4）。",
+      "elderThing": "-3。若你失败，抽取遭遇弃牌堆中最上方的一张Fire!。"
     },
     "hardExpert": {
-      "skull": "-X. X is twice the number of Fire! treacheries in play.",
-      "cultist": "-3. If this is an attack or evasion targeting a _Cultist_ enemy, reveal another token.",
-      "tablet": "-4. If you are at a _Ritual Site_ location, you automatically fail instead.",
-      "elderThing": "-5. If you fail, draw the topmost copy of Fire! in the encounter discard pile."
+      "skull": "-X。X为场上Fire!诡计数量的两倍。",
+      "cultist": "-3。若本次为针对_Cultist_敌人的攻击或躲避，再揭示1个标记。",
+      "tablet": "-4。若你位于_Ritual Site_地点，则你自动失败。",
+      "elderThing": "-5。若你失败，抽取遭遇弃牌堆中最上方的一张Fire!。"
     }
   },
   "setup": {
-    "gatherSets": "Gather all cards from the following encounter sets:<section class='encounter-sets grid'><div><img src='{setImgPath}/queen-of-ash.png' /><span>Queen of Ash</span></div><div><img src='{setImgPath}/ashen-pilgrims.png' /><span>Ashen Pilgrims</span></div><div><img src='{setImgPath}/cosmic-evils.png' /><span>Cosmic Evils</span></div><div><img src='{setImgPath}/cultists.png' /><span>Cultists</span></div><div><img src='{setImgPath}/fire.png' /><span>Fire!</span></div><div><img src='{setImgPath}/hallucinations.png' /><span>Hallucinations</span></div><div><img src='{setImgPath}/reeking-decay.png' /><span>Reeking Decay</span></div><div><img src='{setImgPath}/sewers.png' /><span>Sewers</span></div><div><img src='{setImgPath}/torment.png' /><span>Torment</span></div></section>",
-    "placeUndergroundCistern": "Put Underground Cistern into play.",
-    "sewers": "洗牌 each location in the _Sewers_ encounter set so you do not know which is which and put each of them into play, unrevealed.",
-    "sluiceControl": "Set Sluice Control aside, out of play.",
-    "startAt": "Each investigator begins play at Sewer Culvert.",
-    "checkCampaignLog": "Check the campaign log.",
-    "scouredArkhamForAnswers": "If the investigators scoured Arkham for answers, each investigator begins the game with 1 clue.",
-    "stirredUpTrouble": "*If the investigators stirred up trouble*, find each _Cultist_ enemy in the _Ashen Pilgrims_ and _Cultists_ encounter sets, shuffle them together and put 1 {'{'}perPlayer{'}'} enemies from that set into play, each at a different Sewer Tunnels location.",
-    "killedServantOfFlame": "*If the investigators killed the Servant of Flame*, remove the Servant of Flame enemy from the game. Otherwise, set it aside, out of play.",
-    "placeDoom": "If there are 3 or 4 players in the game, place 1 doom on the agenda. During setup, place 1 doom on the agenda.",
-    "setOutOfPlay": "Gather the _Fire!_ encounter set and set each copy of Fire! aside, out of play, along with both copies of the Collector reward asset and the Elokoss, Queen's Knight, and Herald of Flame enemies."
+    "gatherSets": "收集以下遭遇组的所有卡牌：<section class='encounter-sets grid'><div><img src='{setImgPath}/queen-of-ash.png' /><span>Queen of Ash</span></div><div><img src='{setImgPath}/ashen-pilgrims.png' /><span>Ashen Pilgrims</span></div><div><img src='{setImgPath}/cosmic-evils.png' /><span>Cosmic Evils</span></div><div><img src='{setImgPath}/cultists.png' /><span>Cultists</span></div><div><img src='{setImgPath}/fire.png' /><span>Fire!</span></div><div><img src='{setImgPath}/hallucinations.png' /><span>Hallucinations</span></div><div><img src='{setImgPath}/reeking-decay.png' /><span>Reeking Decay</span></div><div><img src='{setImgPath}/sewers.png' /><span>Sewers</span></div><div><img src='{setImgPath}/torment.png' /><span>Torment</span></div></section>",
+    "placeUndergroundCistern": "将Underground Cistern放置入场。",
+    "sewers": "将_Sewers_遭遇组中的每个地点洗牌，使你不清楚各自的身份，然后将它们未揭示地放置入场。",
+    "sluiceControl": "将Sluice Control移出游戏，放在一旁。",
+    "startAt": "每位调查员从Sewer Culvert开始游戏。",
+    "checkCampaignLog": "查看剧本日志。",
+    "scouredArkhamForAnswers": "若调查员们搜寻了阿卡姆以求答案，每位调查员开始游戏时带有1个线索。",
+    "stirredUpTrouble": "*若调查员们惹上了麻烦*，找出_Ashen Pilgrims_和_Cultists_遭遇组中所有_Cultist_敌人，将它们洗混，然后将该集合中的1{'{'}perPlayer{'}'}个敌人放置入场，每个位于不同的Sewer Tunnels地点。",
+    "killedServantOfFlame": "*若调查员们杀死了Servant of Flame*，将Servant of Flame敌人从游戏中移除。否则，将其放在一旁，移出游戏。",
+    "placeDoom": "若游戏中有3或4名玩家，在密谋上放置1个毁灭标记。在设置期间，在密谋上放置1个毁灭标记。",
+    "setOutOfPlay": "收集_Fire!_遭遇组，将每张Fire!与两张Collector奖励支援以及Elokoss, Queen's Knight和Herald of Flame敌人一起移出游戏，放在一旁。"
   },
   "intro": {
-    "title": "冒险 III: Queen of Ash",
-    "intro1": "<p>_Intro 1_: Dr. Armitage thanks the waitress at Velma’s Diner as she sets two pieces of warm apple pie between you. The head librarian pushes one toward you with a strained smile. “Arkham is changing. The world is changing—for the worse, I fear—but at least we have pie.”</p><p>Together, you and Dr. Armitage piece together a disturbing picture of the situation at hand. “The Brethren of Ash are not conspirators,” Armitage says. “They are thralls, all of them. Thralls of an ancient goddess, one they call ‘Elokoss’.” Dr. Armitage shows you a grotesque woodcut of a gnarled tree with burning branches before continuing.</p><p>“After attending one of the cult’s secret gatherings, some prospective followers develop a strange bruise that marks them as one of Elokoss’s own. These followers are from all walks of life: rich and poor, weak and strong. Most importantly, these thralls have no idea that they are under her sway. Your mysterious pursuer is one such thrall. According to prophecy, the ‘Servant of Flame’ who attacked us at the university is the harbinger of the queen’s return. The servant gathers sacrifices to make way for their queen’s glorious rebirth. A rebirth they predict will happen this very evening.”</p>",
-    "addTokens": "Based on your campaign difficulty, perform the following. If you are playing on…",
-    "easy": "…Easy difficulty, add an {'{'}elderThing{'}'} token to the chaos bag for the remainder of the campaign.",
-    "standard": "…Standard difficulty, add an {'{'}elderThing{'}'} and a {'{'}tablet{'}'} token to the chaos bag for the remainder of the campaign.",
-    "hard": "…Hard difficulty, add an {'{'}elderThing{'}'}, {'{'}tablet{'}'}, and a {'{'}skull{'}'} token to the chaos bag for the remainder of the campaign.",
-    "expert": "…Expert difficulty, add an {'{'}elderThing{'}'}, {'{'}tablet{'}'}, {'{'}cultist{'}'}, and a {'{'}skull{'}'} token to the chaos bag for the remainder of the campaign.",
-    "checkCampaignLog": "Check your campaign log.",
-    "discovered": "*If the investigators discovered the cult’s whereabouts*, proceed to _Intro 2_.",
-    "otherwise": "Otherwise, skip to _Intro 3_.",
-    "intro2": "<p>_Intro 2_: The thought of your friend being sacrificed chills you to your core. Rather than piece together circumstantial evidence, you suggest that you search the Servant of Flame’s residence for some clue. Your search turns up several leads. An invitation to a secret meeting. A pair of scuffed muddy boots. A record of bootlegging operations in the Waterfront District. A photo of three faces lit by candlelight in the dark. Everything points to the Arkham sewers.</p><p>“A bit foolish, wouldn’t you think, for a cult that worships fire to conduct their business in the sewers?” Armitage chuckles. “But I believe you are correct.” Together, you resolve to scour the sewers for any trace of your friend.</p><p class='basic right'>Proceed to _Setup_.</p>",
-    "intro3": "<p>_Intro 3_: The thought of your friend being sacrificed chills you to your core. Together, you and Dr. Armitage pore over the precious few clues you have gathered. After several hours of mind-numbing analysis, Armitage theorizes that the Brethren of Ash are conducting their ritual in the Arkham sewers.</p><p>“A bit foolish, wouldn’t you think, for a cult that worships fire to conduct their business in the sewers?” Armitage chuckles. “But it’s the only lead we’ve got.”</p><p>Together, you resolve to scour the sewers for any trace of your friend.</p><ul><li>During setup, place 1 doom on the agenda.</li></ul><p class='basic right'>Proceed to _Setup_.</p>"
+    "title": "冒险 III：灰烬女王",
+    "intro1": "<p>_Intro 1_：当Velma's Diner的女服务员在你们之间放下两块温热苹果派时，Dr. Armitage向她道了谢。这位图书馆馆长带着一丝勉强的微笑，将其中一块推向你。“阿卡姆正在改变。世界正在改变——我恐怕是越来越糟——但至少我们还有派。”</p><p>你同Dr. Armitage一起，拼凑出了眼前局势的一幅令人不安的图景。“Brethren of Ash不是阴谋家，”Armitage说。“他们都是奴仆，无一例外。一位古老女神的奴仆，他们称她为‘Elokoss’。”Dr. Armitage向你展示了一幅怪诞的木刻版画，画的是一棵枝干燃烧的扭曲树木，然后继续说道。</p><p>“在参加了一次教派秘密集会之后，一些准信徒身上会出现一块奇怪的瘀伤，这标记着他们已成为Elokoss的眷属。这些信徒来自各行各业：贫富贵贱，强弱皆有。最重要的是，这些奴仆完全不知道自己已受她的控制。你们那位神秘的追踪者正是这样的奴仆。根据预言，在大学里袭击我们的‘Servant of Flame’是女王回归的先兆。这位仆从收集祭品，为他们女王光荣的重生铺平道路。他们预言这次重生就将在今夜发生。”</p>",
+    "addTokens": "根据你的战役难度，执行以下操作。若你在……",
+    "easy": "……简单难度，将一个{'{'}elderThing{'}'}标记加入混乱袋，并在剩余战役中保留。",
+    "standard": "……标准难度，将一个{'{'}elderThing{'}'}和一个{'{'}tablet{'}'}标记加入混乱袋，并在剩余战役中保留。",
+    "hard": "……困难难度，将一个{'{'}elderThing{'}'}、一个{'{'}tablet{'}'}和一个{'{'}skull{'}'}标记加入混乱袋，并在剩余战役中保留。",
+    "expert": "……专家难度，将一个{'{'}elderThing{'}'}、一个{'{'}tablet{'}'}、一个{'{'}cultist{'}'}和一个{'{'}skull{'}'}标记加入混乱袋，并在剩余战役中保留。",
+    "checkCampaignLog": "查看你的剧本日志。",
+    "discovered": "*若调查员们发现了教派的藏身之处*，前往_Intro 2_。",
+    "otherwise": "否则，跳过至_Intro 3_。",
+    "intro2": "<p>_Intro 2_：想到你的朋友将被献祭，你不寒而栗。与其拼凑间接证据，你建议搜查Servant of Flame的住所以寻找线索。你的搜查发现了若干线索。一张秘密集会的邀请函。一双沾满泥巴的磨损靴子。一条滨水区私酒生意的记录。一张黑暗中烛光照亮的三张面孔的照片。所有线索都指向了阿卡姆的下水道。</p><p>“你不觉得有些愚蠢吗，一个崇拜火焰的教派竟然在下水道里进行他们的勾当？”Armitage笑道。“但我相信你是对的。”你们一起决心彻底搜查下水道，寻找朋友的任何踪迹。</p><p class='basic right'>前往_Setup_。</p>",
+    "intro3": "<p>_Intro 3_：想到你的朋友将被献祭，你不寒而栗。你同Dr. Armitage一起仔细研究了你们收集到的宝贵线索。经过几个小时的令人头脑麻木的分析后，Armitage推测Brethren of Ash正在阿卡姆的下水道中进行他们的仪式。</p><p>“你不觉得有些愚蠢吗，一个崇拜火焰的教派竟然在下水道里进行他们的勾当？”Armitage笑道。“但这是我们唯一的线索。”</p><p>你们一起决心彻底搜查下水道，寻找朋友的任何踪迹。</p><ul><li>在设置期间，在密谋上放置1个毁灭标记。</li></ul><p class='basic right'>前往_Setup_。</p>"
   },
   "resolutions": {
     "noResolution": {
-      "title": "No 结局",
-      "body": "<p>_If no resolution was reached (each investigator resigned or was defeated)_: Dr. Armitage barely escapes the sewers alive, wracked with guilt at leaving his companions behind. By dawn, an unquenchable fire has spread through all of Easttown, claiming countless lives. Although the Arkham Fire Department tries its best, the flames rage for three days before finally dying out. Those who fled whisper of unspeakable visions—a terrifying, ghoulish face staring out of the flames—that still haunt them. Doctors and nurses are still unable to identify the source of the victims' strange bruises, which will not heal. Any trace of Armitage's companions, as well as the Brethren of Ash, has been eradicated in the inferno.</p><ul><li>In your campaign log, record that *Elokoss was reborn*.</li><li>Each investigator is _killed_.</li><li>The investigators lose the campaign.</li></ul>"
+      "title": "无结局",
+      "body": "<p>_若未达成任何结局（每位调查员撤退或被击败）_：Dr. Armitage勉强活着逃出了下水道，因抛下同伴而饱受愧疚折磨。黎明时分，一场无法扑灭的大火席卷了整个东城区，夺走了无数生命。尽管阿卡姆消防队竭尽全力，火势仍肆虐了三天才终于熄灭。那些逃离的人低声诉说着难以名状的幻象——一张可怕的、食尸鬼般的面孔从火焰中凝视着他们——至今仍困扰着他们。医生和护士仍然无法查明受害者身上那些奇怪瘀伤的来源，而这些瘀伤始终无法愈合。Armitage的同伴们以及Brethren of Ash的所有踪迹，都在这场大火中被彻底抹除。</p><ul><li>在你的剧本日志中，记录<em>Elokoss已重生</em>。</li><li>每位调查员<em>死亡</em>。</li><li>调查员们输掉了战役。</li></ul>"
     },
     "resolution1": {
       "title": "结局 1",
-      "body": "<p>_Resolution 1_: Against all odds, the vessel of the ancient evil Elokoss has been destroyed, and the cult's plans to bring her to this plane foiled. Dr. Armitage tends to the cultists as they reawaken. You find your friend among them, frightened and confused, but otherwise unharmed. As you explain the awful events of the evening, they listen intently. While escorting them and the rest of the innocents out of the sewers, you notice a strange, familiar mark on their neck. The bruise has lightened, and is only faintly visible, but it is still there.</p><p>It may only be a matter of time until the mark reawakens, and more followers of the Queen of Ash rise again to resurrect their goddess. You vow you will be ready, should that day come again.</p><ul><li>In your campaign log, record that *the investigators defeated Elokoss and the Brethren of Ash*.</li><li>Each investigator earns experience equal to the _victory X_ value of each card in the victory display.<ul><li>Each investigator earns 5 bonus experience for defeating Elokoss and for saving their friend.</li></ul></li><li>The investigators have earned the Collector campaign reward card. Add both copies of this card to the player card pool.</li><li>Each investigator suffers 2 mental trauma and 2 physical trauma from their horrific experiences.</li><li>The investigators win the campaign!</li></ul>"
+      "body": "<p>_结局 1_：尽管希望渺茫，远古邪恶Elokoss的容器已被摧毁，教派将她带到这个位面的计划也被挫败。Dr. Armitage照料着苏醒过来的教众。你在他们中间找到了你的朋友，惊恐而困惑，但所幸安然无恙。当你讲述这个可怕的夜晚所发生的事情时，他们聚精会神地听着。在护送他们和其余无辜者离开下水道时，你注意到朋友脖子上有一个奇怪的、熟悉的印记。那块瘀伤已经变淡，只能隐约可见，但它依然存在。</p><p>也许用不了多久，这个印记就会再次苏醒，更多Queen of Ash的追随者会再次崛起以复活他们的女神。你发誓，如果那一天再次到来，你一定会做好准备。</p><ul><li>在你的剧本日志中，记录<em>调查员们击败了Elokoss和Brethren of Ash</em>。</li><li>每位调查员获得等同于胜利区中每张卡牌_victory X_值的经验。<ul><li>每位调查员因击败Elokoss并救出了朋友而获得5点额外经验。</li></ul></li><li>调查员们已获得Collector战役奖励卡牌。将这两张卡牌加入玩家卡牌池。</li><li>每位调查员因这段恐怖经历承受2点精神创伤和2点肉体创伤。</li><li>调查员们赢得了战役！</li></ul>"
     },
     "resolution2": {
       "title": "结局 2",
-      "body": "<p>_Resolution 2_: A howling wind pelts you with cinders. Dr. Armitage pulls a battered tome out of the hands of a fallen cultist and chants a guttural, inhuman language. A loud crack, as of splitting timber, resounds through the cistern, and the flaming tree turns to powdery ash before your very eyes. All around you, the cultists drop their weapons and stop in their tracks, looking suddenly lost. They are no longer under Elokoss's sway.</p><p>You find your friend among them, frightened and confused, but otherwise unharmed. All trace of the mark on their neck has vanished, and the rest of the cult seem to have returned to normal, with no memory of the events of the evening. Still, your experience tonight leaves you fearful. In the months ahead, the slightest hint of smoke sets your pulse racing. The flames have subsided, but you can't shake the nagging feeling that somewhere deep below the city, the embers of Elokoss's rage continue to smolder.</p><ul><li>In your campaign log, record that *the investigators stopped Elokoss's glorious rebirth*.</li><li>Each investigator earns experience equal to the _victory X_ value of each card in the victory display.</li><li>Each investigator earns 5 bonus experience for stopping a blasphemous ritual.</li><li>The investigators have earned the Collector campaign reward card. Add both copies of this card to the player card pool.</li><li>Each investigator suffers 2 mental trauma and 2 physical trauma from the events of the evening.</li><li>The investigators win the campaign!</li></ul>"
+      "body": "<p>_结局 2_：呼啸的狂风将灰烬劈头盖脸地打向你。Dr. Armitage从一名倒下的邪教徒手中夺过一本破旧的典籍，用低沉沙哑的、非人的语言念诵起来。一声如同木材爆裂般的巨响在蓄水池中回荡，那棵燃烧的树木就在你眼前化作了粉末状的灰烬。你周围，邪教徒们纷纷丢下武器，僵在原地，突然显得茫然失措。他们不再受Elokoss的控制了。</p><p>你在他们中间找到了你的朋友，惊恐而困惑，但所幸安然无恙。他们脖子上的印记已完全消失，其余教众似乎也恢复了正常，对这个夜晚的事件毫无记忆。尽管如此，你今晚的经历仍让你心有余悸。在接下来的几个月里，最微弱的一丝烟味都会让你心跳加速。火焰已经平息，但你无法摆脱一种萦绕心头的感觉：在城市的深处某处，Elokoss怒火的余烬仍在闷烧。</p><ul><li>在你的剧本日志中，记录<em>调查员们阻止了Elokoss的光荣重生</em>。</li><li>每位调查员获得等同于胜利区中每张卡牌_victory X_值的经验。</li><li>每位调查员因阻止了一场亵渎仪式而获得5点额外经验。</li><li>调查员们已获得Collector战役奖励卡牌。将这两张卡牌加入玩家卡牌池。</li><li>每位调查员因这个夜晚的事件承受2点精神创伤和2点肉体创伤。</li><li>调查员们赢得了战役！</li></ul>"
     },
     "resolution3": {
       "title": "结局 3",
-      "body": "<p>_Resolution 3_: The old sluice gate screeches open, loosing a deluge of fetid sewage. Down the corridors, you hear the torrent of water accompanied by the screams of countless cultists. Rather than try to run, you accept your fate. It is clear that there is no escape. You did what had to be done. As the muck rises rapidly to your ankles, then your knees, then your neck, you think of your friend and Dr. Armitage, and the countless others who have likely drowned. You sacrificed yourself and them to stop the return of an ancient evil. You only hope your sacrifice was not in vain.</p><ul><li>In your campaign log, record that *the investigators flooded the Brethren of Ash's summoning ritual*.</li><li>Each investigator who did not resign is _killed_.</li><li>Each investigator who did resign earns experience equal to the _victory X_ value of each card in the victory display.<ul><li>Each investigator earns 3 bonus experience for escaping the deluge.</li></ul></li><li>The investigators have earned the Collector campaign reward card. Add both copies of this card to the player card pool.</li><li>Each surviving investigator suffers 3 mental trauma, as they are wracked with guilt for leaving their friends behind.</li><li>The investigators win the campaign, but it is only a matter of time until the followers of Elokoss rise again…</li></ul>"
+      "body": "<p>_结局 3_：老旧的水闸发出刺耳的尖叫，打开后释放出大量污秽的污水。沿着走廊，你听到汹涌的水流伴随着无数邪教徒的尖叫声。你没有试图逃跑，而是接受了命运。显然已无处可逃。你做了必须做的事。当污秽的泥水迅速涨到你的脚踝、膝盖、脖子时，你想起了你的朋友和Dr. Armitage，以及无数可能已经溺亡的人。你牺牲了自己和他们，以阻止远古邪恶的归来。你只希望自己的牺牲没有白费。</p><ul><li>在你的剧本日志中，记录<em>调查员们淹没了Brethren of Ash的召唤仪式</em>。</li><li>每位未撤退的调查员<em>死亡</em>。</li><li>每位撤退的调查员获得等同于胜利区中每张卡牌_victory X_值的经验。<ul><li>每位调查员因从洪水中逃脱而获得3点额外经验。</li></ul></li><li>调查员们已获得Collector战役奖励卡牌。将这两张卡牌加入玩家卡牌池。</li><li>每位存活的调查员承受3点精神创伤，因为他们因抛下朋友而饱受愧疚折磨。</li><li>调查员们赢得了战役，但用不了多久，Elokoss的追随者必将再次崛起……</li></ul>"
     },
     "xp": {
-      "resolution3": "for escaping the deluge",
-      "bonus": "bonus experience"
+      "resolution3": "因从洪水中逃脱",
+      "bonus": "额外经验"
     }
   },
   "codex": {
     "servantOfFlame": {
       "title": "{'{'}codex{'}'} 法典 Φ: Servant of Flame",
-      "intro": "<p>By defeating the Servant of Flame, you have brought them to their senses. As you take off their mask, they look up at you, confused.</p><p class='basic'>_Check your campaign log and resolve one of the following:_</p>",
+      "intro": "<p>通过击败Servant of Flame，你使他们恢复了理智。当你摘下面具时，他们困惑地抬头看着你。</p><p class='basic'>_查看你的剧本日志并结算以下之一：_</p>",
       "davidRenfield": {
-        "body": "<p>_If David Renfield is the harbinger of Elokoss:_</p><p>David snarls as you try to help him stand. “Leave me. I am a willing servant. I welcomed her into me. And now she will purge all in her cleansing flame,” he laughs weakly before drawing his last breath.</p><p class='basic right'>Each investigator may search their deck for a _Tome_ or _Spell_ card and play it, ignoring all costs.</p>"
+        "body": "<p>_若David Renfield是Elokoss的先兆者：_</p><p>当你试图扶他站起来时，David咆哮道：“放开我。我是自愿的仆从。我欢迎她进入我的身体。现在她将以净化的火焰焚烧一切，”他虚弱地笑着，咽下了最后一口气。</p><p class='basic right'>每位调查员可以搜寻其牌库中的一张_Tome_或_Spell_卡牌，并免费打出它。</p>"
       },
       "corneliaAkely": {
-        "body": "<p>_If Cornelia Akely is the harbinger of Elokoss:_</p><p>Cornelia stares, bewildered, at her bloody hands. “I thought it was all a nightmare,” she says as you help her to her feet. She looks you over and her face furrows. “You’re hurt. I can help.”</p><p class='basic right'>Each investigator heals 3 damage.</p>"
+        "body": "<p>_若Cornelia Akely是Elokoss的先兆者：_</p><p>Cornelia盯着自己血迹斑斑的双手，茫然失措。“我以为那只是一场噩梦，”当你扶她站起来时，她说道。她打量了你一番，眉头紧锁。“你受伤了。我能帮忙。”</p><p class='basic right'>每位调查员回复3点伤害。</p>"
       },
       "naomiOBannion": {
-        "body": "<p>_If Naomi O’Bannion is the harbinger of Elokoss:_</p><p>“What kind of party is this?” Naomi bellows, then gives you a murderous look. “And who the hell are you?” You do your best to explain the situation as you help her to her feet.</p><p class='basic right'>Each investigator gains 5 resources.</p>"
+        "body": "<p>_若Naomi O'Bannion是Elokoss的先兆者：_</p><p>“这是什么鬼派对？”Naomi大吼道，然后恶狠狠地瞪着你。“你他妈又是谁？”你一边尽力解释情况，一边扶她站起来。</p><p class='basic right'>每位调查员获得5点资源。</p>"
       },
       "sgtEarlMonroe": {
-        "body": "<p>_If Sgt. Earl Munroe is the harbinger of Elokoss:_</p><p>The officer’s face is frozen in a look of terror as you take off the mask. “Where am I?” he asks, almost childlike. “And what did I do?” he looks at his blood-splattered clothing in horror.</p><p class='basic right'>Each investigator may search their deck for a _Weapon_ asset and play it, ignoring all costs.</p>"
+        "body": "<p>_若Sgt. Earl Munroe是Elokoss的先兆者：_</p><p>当你摘下面具时，这位警官的脸上凝固着恐惧的表情。“我在哪里？”他问道，几乎像个孩子。“我做了什么？”他惊恐地看着自己血迹斑斑的衣服。</p><p class='basic right'>每位调查员可以搜寻其牌库中的一张_Weapon_支援，并免费打出它。</p>"
       },
       "abigailForeman": {
-        "body": "<p>_If Abigail Foreman is the harbinger of Elokoss:_</p><p>Abigail clasps your hands tightly as you pull off her mask. “Finish her. Elokoss must not awaken,” she coughs. The librarian hands you a crumpled note before passing out.</p><p class='basic right'>Each investigator may draw up to 3 cards.</p>"
+        "body": "<p>_若Abigail Foreman是Elokoss的先兆者：_</p><p>当你摘下面具时，Abigail紧紧抓住你的手。“消灭她。Elokoss绝不能苏醒，”她咳嗽着说。这位图书馆员递给你一张皱巴巴的纸条，然后昏了过去。</p><p class='basic right'>每位调查员可以抽取最多3张卡牌。</p>"
       },
       "margaretLiu": {
-        "body": "<p>_If Margaret Liu is the harbinger of Elokoss:_</p><p>“This is just like that debacle at the Tick Tock Club,” Ms. Liu seethes as you help her to her feet. The singer is remarkably unfazed by the surrounding chaos. Rather than ask about the debacle, you point her in the direction of the exit.</p><p class='basic right'>Each investigator heals 3 horror.</p>"
+        "body": "<p>_若Margaret Liu是Elokoss的先兆者：_</p><p>“这简直跟Tick Tock Club的那场闹剧一模一样，”当你扶她站起来时，Liu女士怒道。这位歌手对周围的混乱出奇地镇定。与其询问那场闹剧的细节，你为她指明了出口的方向。</p><p class='basic right'>每位调查员回复3点恐惧。</p>"
       },
       "label": {
         "davidRenfield": {
-          "search": "搜索 your deck for a _Tome_ or _Spell_ card and play it, ignoring all costs."
+          "search": "搜索你的牌库中的一张_Tome_或_Spell_卡牌并打出它，忽略所有费用。"
         },
         "sgtEarlMonroe": {
-          "search": "搜索 your deck for a _Weapon_ asset and play it, ignoring all costs."
+          "search": "搜索你的牌库中的一张_Weapon_支援并打出它，忽略所有费用。"
         }
       }
     }

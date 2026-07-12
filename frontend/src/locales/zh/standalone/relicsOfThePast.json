@@ -1,101 +1,101 @@
 {
   "specialRules": [
     {
-      "title": "Challenge Scenario",
-      "body": "<p class='basic'>Challenge scenarios are special print-and-play scenarios that utilize existing products in the Arkham Horror: The Card Game collection, along with additional print-and-play cards, to create new content. These scenarios are designed with certain prerequisites in mind, in order to craft a challenging puzzle-like experience.</p><p class='basic'><i>Relics of the Past</i> centers around the investigator Monterey Jack, and therefore has the following prerequisite: Monterey Jack must be chosen as one of the investigators when playing this scenario.</p>"
+      "title": "挑战剧本",
+      "body": "<p class='basic'>挑战剧本是利用《诡镇奇谈：卡牌版》现有产品以及额外的打印即玩卡牌来创造新内容的特殊打印即玩剧本。这些剧本在设计时考虑了特定的前提条件，以营造具有挑战性的解谜式体验。</p><p class='basic'><i>Relics of the Past</i>围绕调查员Monterey Jack展开，因此具有以下前提条件：进行此剧本时必须选择Monterey Jack作为调查员之一。</p>"
     },
     {
-      "title": "Explore",
-      "body": "<p class='basic'>Some abilities in this scenario are identified with an <b>Explore</b> action designator. Such abilities are generally used to find new locations to put into play, and are initiated using the \"activate\" action.</p><ul><li>When resolving <b>Explore</b> abilities found in this challenge scenario, follow all of the rules as outlined on page 3 of <i>The Forgotten Age</i> campaign guide, with the following exceptions:</li><li>If an enemy is drawn from the exploration deck, it is resolved as normal. If it is discarded, place it in the encounter discard pile as you would normally. This is considered an \"unsuccessful\" exploration.</li><li>If a story asset is drawn from the exploration deck, resolve its revelation effect. This is considered a \"successful\" exploration.</li></ul>"
+      "title": "探索",
+      "body": "<p class=\"basic\">本剧本中的某些能力带有<b>探索</b>行动标识。此类能力通常用于找到新的地点并放置入场，通过\"激活\"行动来触发。</p><ul><li>在结算本挑战剧本中的<b>探索</b>能力时，遵循<i>The Forgotten Age</i>战役指南第3页列出的所有规则，但有以下例外：</li><li>如果从探索牌堆中抽到了敌人，按正常方式结算。如果它被弃掉，像平常一样将其放入遭遇弃牌堆。这被视为一次\"未成功\"的探索。</li><li>如果从探索牌堆中抽到了剧情支援，结算其显现效果。这被视为一次\"成功\"的探索。</li></ul>"
     },
     {
-      "title": "Supplies",
-      "body": "<p class='basic'><i>Relics of the Past</i> uses a list of supplies unique to this scenario. Supplies have no inherent effect, but may be referenced by card abilities. Each investigator may choose one of the supplies listed below to bring for the expedition (if there is only one investigator, they may choose two supplies instead).</p><ul><li><b>Chalk:</b> For writing on stone surfaces.</li><li><b>Compass:</b> Can help keep your bearings.</li><li><b>Journal:</b> To keep a record of the events of the expedition.</li><li><b>Satchel:</b> A safe place to store anything you find in the tomb.</li><li><b>Torches:</b> Can light up dark areas, or set sconces alight.</li></ul><p class='basic'>If playing <i>Relics of the Past</i> as a side-story in part of a larger campaign, supplies from <i>Relics of the Past</i> are not carried over into following scenarios. Additionally, if playing <i>Relics of the Past</i> as part of a side-story in <i>The Forgotten Age</i> campaign, any supplies used in the campaign are not available for use while playing <i>Relics of the Past</i>.</p>"
+      "title": "补给",
+      "body": "<p class=\"basic\"><i>Relics of the Past</i>使用本剧本独有的补给列表。补给本身没有效果，但可能被卡牌能力引用。每位调查员可以从以下列表中选择一种补给带入探险（如果只有一名调查员，他可以选择两种补给）。</p><ul><li><b>粉笔：</b>用于在石质表面上书写。</li><li><b>指南针：</b>可以帮助你辨认方向。</li><li><b>日记：</b>用于记录探险中的事件。</li><li><b>挎包：</b>可以安全存放你在墓穴中找到的任何物品。</li><li><b>火把：</b>可以照亮黑暗区域，或点燃壁灯。</li></ul><p class=\"basic\">如果作为支线故事将<i>Relics of the Past</i>加入更大的战役中进行游戏，本剧本的补给不会带入后续剧本。此外，如果在<i>The Forgotten Age</i>战役中作为支线故事进行<i>Relics of the Past</i>，战役中使用过的补给在游玩<i>Relics of the Past</i>期间不可使用。</p>"
     }
   ],
   "tokens": {
     "easyStandard": {
-      "skull": "-X. X is the number of locations with 1 or more doom on them.",
-      "cultist": "-1. If you are poisoned, reveal another token.",
-      "tablet": "-3. If you fail, place 1 doom on your location.",
-      "elderThing": "-3. If you fail, the nearest ready unengaged _Serpent_ enemy moves once toward your location."
+      "skull": "-X。X为带有1个或更多Doom的地点数量。",
+      "cultist": "-1。如果你已中毒，展示另一枚混乱标记。",
+      "tablet": "-3。如果你检定失败，在你的地点上放置1个Doom。",
+      "elderThing": "-3。如果你检定失败，最近的未交战的就绪的_Serpent_敌人向你的地点移动一次。"
     },
     "hardExpert": {
-      "skull": "-X. X is 1 more than the number of locations with 1 or more doom on them.",
-      "cultist": "-2. If you are poisoned, reveal another token.",
-      "tablet": "-4. Place 1 doom on your location.",
-      "elderThing": "-5. After this test resolves, the nearest ready unengaged _Serpent_ enemy moves once toward your location."
+      "skull": "-X。X比带有1个或更多Doom的地点数量多1。",
+      "cultist": "-2。如果你已中毒，展示另一枚混乱标记。",
+      "tablet": "-4。在你的地点上放置1个Doom。",
+      "elderThing": "-5。本次检定结算后，最近的未交战的就绪的_Serpent_敌人向你的地点移动一次。"
     }
   },
   "intro": {
-    "title": "Challenge Scenario: Relics of the Past",
-    "body": "<p><i>To better understand our future, we must first understand our past. It didn't take long for the reports of Miskatonic University's failed expedition to the jungles of Mexico to reach your ears. Stories of step pyramids, mythical serpent-people, and otherworldly artifacts in places previously thought uninhabited have piqued your interest. It didn't take you long to pack your bags and make plans to head down and investigate it yourself. The Miskatonic University expedition made it into the ruins but struggled to make any progress. Your heart races as you begin to consider what other forgotten treasures lie undiscovered in the heart of the tomb.</i></p>",
+    "title": "挑战剧本：Relics of the Past",
+    "body": "<p><i>为了更好地理解我们的未来，我们必须先了解我们的过去。密斯卡托尼克大学前往墨西哥丛林的失败探险报告很快传到了你的耳中。阶梯金字塔、神话中的蛇人，以及先前被认为无人居住的地方出现的异界遗物等故事，激起了你的兴趣。你很快收拾好行囊，计划亲自前去调查。密斯卡托尼克大学的探险队进入了遗迹，但几乎毫无进展。当你开始思索在这座墓穴深处还埋藏着什么被遗忘的珍宝时，你的心跳加速了。</i></p>",
     "supplies": {
-      "title": "Supplies",
-      "body": "<p><i>Relics of the Past</i> uses a list of supplies unique to this scenario. Supplies have no inherent effect, but may be referenced by card abilities. Each investigator may choose one of the supplies listed below to bring for the expedition (if there is only one investigator, they may choose two supplies instead).</p>"
+      "title": "补给",
+      "body": "<p><i>Relics of the Past</i>使用本剧本独有的补给列表。补给本身没有效果，但可能被卡牌能力引用。每位调查员可以从以下列表中选择一种补给带入探险（如果只有一名调查员，他可以选择两种补给）。</p>"
     }
   },
   "label": {
     "supplies": {
-      "question": "Choose a supply to bring for the expedition",
-      "chalk": "Chalk: For writing on stone surfaces.",
-      "compass": "Compass: Can help keep your bearings.",
-      "journal": "Journal: To keep a record of the events of the expedition.",
-      "satchel": "Satchel: A safe place to store anything you find in the tomb.",
-      "torches": "Torches: Can light up dark areas, or set sconces alight."
+      "question": "选择一种补给带入探险",
+      "chalk": "粉笔：用于在石质表面上书写。",
+      "compass": "指南针：可以帮助你辨认方向。",
+      "journal": "日记：用于记录探险中的事件。",
+      "satchel": "挎包：可以安全存放你在墓穴中找到的任何物品。",
+      "torches": "火把：可以照亮黑暗区域，或点燃壁灯。"
     },
-    "placeDoomOnYourLocation": "Place 1 doom on your location",
-    "nearestEnemyAttacksYou": "The nearest enemy attacks you",
+    "placeDoomOnYourLocation": "在你的地点上放置1个Doom",
+    "nearestEnemyAttacksYou": "最近的敌人攻击你",
     "vengeantPast": {
-      "question": "{name}: choose one",
-      "dealDamage": "Deal 1 damage to that asset's controller",
-      "dealHorror": "Deal 1 horror to that asset's controller",
-      "shuffleAsset": "Shuffle that asset into the exploration deck"
+      "question": "{name}：选择一项",
+      "dealDamage": "对该支援的控制者造成1点伤害",
+      "dealHorror": "对该支援的控制者造成1点恐惧",
+      "shuffleAsset": "将该支援洗入探索牌堆"
     },
     "innerChamber": {
-      "doNotDrawAnother": "Do not draw an additional card"
+      "doNotDrawAnother": "不抽取额外卡牌"
     },
     "ancientHall": {
-      "question": "Any investigator at Ancient Hall may spend 3 resources to cancel this effect",
-      "doNotCancel": "Shuffle the top card of the encounter deck into the exploration deck"
+      "question": "任何位于Ancient Hall的调查员可以花费3个资源来取消此效果",
+      "doNotCancel": "将遭遇牌堆顶的卡牌洗入探索牌堆"
     },
     "swap": {
-      "question": "Monterey Jack may either upgrade Trusty Bullwhip to its advanced version, or downgrade the advanced version of Buried Secrets to its original version",
-      "questionMust": "Monterey Jack must either upgrade Buried Secrets to its advanced version, or downgrade the advanced version of Trusty Bullwhip to its original version",
-      "upgradeTrustyBullwhip": "Upgrade Trusty Bullwhip to its advanced version",
-      "downgradeBuriedSecrets": "Downgrade Buried Secrets to its original version",
-      "upgradeBuriedSecrets": "Upgrade Buried Secrets to its advanced version",
-      "downgradeTrustyBullwhip": "Downgrade Trusty Bullwhip to its original version",
-      "doNotSwap": "Do not swap"
+      "question": "Monterey Jack可以将Trusty Bullwhip升级为其进阶版本，或将Buried Secrets的进阶版本降级为原始版本",
+      "questionMust": "Monterey Jack必须将Buried Secrets升级为其进阶版本，或将Trusty Bullwhip的进阶版本降级为原始版本",
+      "upgradeTrustyBullwhip": "将Trusty Bullwhip升级为其进阶版本",
+      "downgradeBuriedSecrets": "将Buried Secrets降级为其原始版本",
+      "upgradeBuriedSecrets": "将Buried Secrets升级为其进阶版本",
+      "downgradeTrustyBullwhip": "将Trusty Bullwhip降级为其原始版本",
+      "doNotSwap": "不交换"
     }
   },
   "supplies": {
-    "question": "Choose a supply to bring for the expedition",
-    "chalk": "Chalk: For writing on stone surfaces.",
-    "compass": "Compass: Can help keep your bearings.",
-    "journal": "Journal: To keep a record of the events of the expedition.",
-    "satchel": "Satchel: A safe place to store anything you find in the tomb.",
-    "torches": "Torches: Can light up dark areas, or set sconces alight."
+    "question": "选择一种补给带入探险",
+    "chalk": "粉笔：用于在石质表面上书写。",
+    "compass": "指南针：可以帮助你辨认方向。",
+    "journal": "日记：用于记录探险中的事件。",
+    "satchel": "挎包：可以安全存放你在墓穴中找到的任何物品。",
+    "torches": "火把：可以照亮黑暗区域，或点燃壁灯。"
   },
   "setup": {
-    "gatherSets": "Gather all cards from the following encounter sets: *Relics of the Past*, *The Doom of Eztli*, *Agents of Yig*, *Deadly Traps*, *Forgotten Ruins*, *Poison*, *Serpents*, *Yig's Venom*, *Chilling Cold*, *Locked Doors*, and *Midnight Masks*. These sets are indicated by the following icons:<section class='encounter-sets'><img src='{setImgPath}/rop.png' /><img src='{setImgPath}/the-doom-of-eztli.png' /><img src='{setImgPath}/agents-of-yig.png' /><img src='{setImgPath}/deadly-traps.png' /><img src='{setImgPath}/forgotten-ruins.png' /><img src='{setImgPath}/poison.png' /><img src='{setImgPath}/serpents.png' /><img src='{setImgPath}/yigs-venom.png' /><img src='{setImgPath}/chilling-cold.png' /><img src='{setImgPath}/locked-doors.png' /><img src='{setImgPath}/midnight-masks.png' /></section>When gathering *The Midnight Masks* encounter set, only gather the 5 treachery cards (2x False Lead and 3x Hunting Shadow). Do not gather the locations, act, agenda, and scenario reference cards from that set.",
-    "removeCards": "Remove the original scenario reference card, acts, and agendas from *The Doom of Eztli* encounter set from the game. Use the new scenario reference card, acts, and agendas provided in the *Relics of the Past* encounter set. Additionally, remove the following cards from *The Doom of Eztli* encounter set from the game: the Relic of Ages asset, the Harbinger of Valusia enemy, and the Secret Passage, Ancient Hall, and Chamber of Time locations.",
-    "explorationDeck": "Build the exploration deck. This is done by taking the five single-sided locations and shuffling them together with each of the following: one copy each of the Deep Dark and Final Mistake treacheries, and three copies of Pit Viper. If playing on Hard or Expert difficulty, also shuffle in one copy of Locked Door and one copy of Entombed.",
-    "setAside": "Set the following cards aside, out of play: the Vengeant Past treachery, the Inner Chamber location, the three Brood of Yig enemies, and each of the four _*Ancient*_ story assets.",
-    "placeEntryway": "Put the Entryway into play. Each investigator begins play in the Entryway.",
-    "poisoned": "Set aside each Poisoned weakness that is not already in an investigator's deck."
+    "gatherSets": "收集以下遭遇牌组中的所有卡牌：*Relics of the Past*、*The Doom of Eztli*、*Agents of Yig*、*Deadly Traps*、*Forgotten Ruins*、*Poison*、*Serpents*、*Yig's Venom*、*Chilling Cold*、*Locked Doors*和*Midnight Masks*。这些牌组由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/rop.png' /><img src='{setImgPath}/the-doom-of-eztli.png' /><img src='{setImgPath}/agents-of-yig.png' /><img src='{setImgPath}/deadly-traps.png' /><img src='{setImgPath}/forgotten-ruins.png' /><img src='{setImgPath}/poison.png' /><img src='{setImgPath}/serpents.png' /><img src='{setImgPath}/yigs-venom.png' /><img src='{setImgPath}/chilling-cold.png' /><img src='{setImgPath}/locked-doors.png' /><img src='{setImgPath}/midnight-masks.png' /></section>收集*The Midnight Masks*遭遇牌组时，只收集5张诡计卡牌（2张False Lead和3张Hunting Shadow）。不要收集该牌组中的地点、Act、Agenda和剧本参考卡。",
+    "removeCards": "将*The Doom of Eztli*遭遇牌组中的原始剧本参考卡、Act和Agenda从游戏中移除。使用*Relics of the Past*遭遇牌组中提供的新剧本参考卡、Act和Agenda。此外，将*The Doom of Eztli*遭遇牌组中的以下卡牌从游戏中移除：Relic of Ages支援、Harbinger of Valusia敌人，以及Secret Passage、Ancient Hall和Chamber of Time地点。",
+    "explorationDeck": "构建探索牌堆。将五张单面地点与以下卡牌各一张一起洗牌：Deep Dark和Final Mistake诡计，以及三张Pit Viper。如果在困难或专家难度下进行游戏，再洗入一张Locked Door和一张Entombed。",
+    "setAside": "将以下卡牌放到一边，移出游戏：Vengeant Past诡计、Inner Chamber地点、三个Brood of Yig敌人，以及四张_*Ancient*_剧情支援各一张。",
+    "placeEntryway": "将Entryway放置入场。每位调查员从Entryway开始游戏。",
+    "poisoned": "将每张不在调查员牌组中的Poisoned弱点放到一边。"
   },
   "resolutions": {
     "xp": {
-      "journal": "The investigator with the journal resigned"
+      "journal": "携带日记的调查员已撤退"
     },
     "resolution1": {
-      "title": "Resolution 1",
-      "body": "<p>_Resolution 1_: With a lash of your whip you swing over the final gap, and a quick roll gets you under the closing stone door before it seals behind you. You rise to your feet, looking out over the jungle before you, breathing the humid air once more. Checking your gear one last time, you see a scaly, serpentine stowaway has found its way into your bag. Grabbing it behind the head, you toss it softly into the grass and watch as it slithers away with a hiss.</p><p>You'll have to be satisfied with what you've learned, and what you've found, in the Ruins of Eztli. Time to put the jungle behind you.</p><ul><li>Monterey Jack earns experience equal to the combined Victory X value of each _Ancient_ story asset in the victory display.<ul><li>_Experience_: {montereyXp}</li></ul></li><li>Each other investigator earns experience equal to the combined Victory X value of each enemy and location in the victory display.<ul><li>_Experience_: {xp}</li></ul></li><li>Check the supplies of each investigator who resigned. If the investigator with the journal resigned, each investigator earns 1 bonus experience.</li><li>Monterey Jack may either upgrade Trusty Bullwhip to its advanced version, or downgrade the advanced version of Buried Secrets to its original version.</li></ul>"
+      "title": "结局 1",
+      "body": "<p><i>结局1</i>：你挥动鞭子，荡过最后一道裂隙，迅速一滚，在石门关闭之前钻了过去。你站起身来，望着眼前的丛林，再次呼吸着潮湿的空气。最后一次检查装备时，你发现一条鳞甲蛇状的不速之客溜进了你的背包。你抓住它的头后部，轻轻将它抛入草丛中，看着它嘶嘶作响地爬走了。</p><p>你对在埃兹特里废墟中学到的知识和发现的物品，只能感到满足了。是时候将这片丛林抛在身后了。</p><ul><li>Monterey Jack获得等同于胜利区中每张_Ancient_剧情支援的Victory X值合计的经验值。<ul><li><i>经验值</i>：{montereyXp}</li></ul></li><li>其他每位调查员获得等同于胜利区中每个敌人和地点的Victory X值合计的经验值。<ul><li><i>经验值</i>：{xp}</li></ul></li><li>检查每位撤退调查员的补给。如果携带日记的调查员撤退了，每位调查员额外获得1点经验值。</li><li>Monterey Jack可以将Trusty Bullwhip升级为其进阶版本，或将Buried Secrets的进阶版本降级为原始版本。</li></ul>"
     },
     "resolution2": {
-      "title": "Resolution 2",
-      "body": "<p>_Resolution 2_: You race down the ruined corridor, the hissing of pursuing snake monstrosities echoing off the stone behind you. Your path leads you to a deep pit, and you are faced with a choice: try to cross the gap, or turn around to face your pursuers. You reach to your belt and retrieve your bullwhip, deciding to use it to cross the chasm. You lash the whip at an exposed tree root near the ceiling, and start your swing.</p><p>With a heart-wrenching crack, the root snaps under your weight and you plummet into the chasm. You bounce off of sharp rocks as you tumble down, eventually landing in a shallow stream at the bottom. You spit blood, and then look up to see the eyes of the serpent-people peering down at you from far above, before they retreat back the way they came.</p><p>You struggle to stand, and consider the stream at your feet. You stumble along, following its path, hoping it will eventually lead you out.</p><ul><li>Each investigator earns experience equal to the combined Victory X value of each card in the victory display.<ul><li>_Experience_: {xp}</li></ul></li><li>Monterey Jack must either upgrade Buried Secrets to its advanced version, or downgrade the advanced version of Trusty Bullwhip to its original version.</li></ul>"
+      "title": "结局 2",
+      "body": "<p><i>结局2</i>：你沿着残破的走廊狂奔，身后追赶的蛇怪发出的嘶嘶声在石壁上回荡。你的道路通向一道深坑，你面临一个选择：尝试跨越裂隙，还是转身面对追兵。你伸手从腰间抽出牛鞭，决定用它荡过深渊。你挥鞭缠住天花板上裸露的树根，开始荡起。</p><p>随着一声令人心碎的断裂声，树根在你体重下折断，你坠入深渊。你在坠落过程中撞向尖锐的岩石，最终落在底部浅浅的溪流中。你吐出一口鲜血，抬头看到蛇人的眼睛从高处俯视着你，然后它们撤退了回去。</p><p>你挣扎着站起来，看着脚下的溪流。你跌跌撞撞地沿着溪流前行，希望它最终能带你出去。</p><ul><li>每位调查员获得等同于胜利区中每张卡牌的Victory X值合计的经验值。<ul><li><i>经验值</i>：{xp}</li></ul></li><li>Monterey Jack必须将Buried Secrets升级为其进阶版本，或将Trusty Bullwhip的进阶版本降级为原始版本。</li></ul>"
     }
   }
 }

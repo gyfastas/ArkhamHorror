@@ -1,71 +1,71 @@
 {
   "tooltips": {
     "arkhamPoliceStation": {
-      "moveToConnecting": "{'{'}fast{'}'}: Move to a connecting location.",
-      "captureCultist": "{'{'}fast{'}'} Choose a non-weakness _Cultist_ enemy at this location and spend clues equal to its remaining health: Parley. Add that enemy to the victory display."
+      "moveToConnecting": "{'{'}fast{'}'}：移动到一个连接地点。",
+      "captureCultist": "{'{'}fast{'}'}选择此地点的一个非弱点_Cultist_敌人，并花费等同于其剩余生命值的线索：交涉。将该敌人加入胜利区。"
     },
     "captureTheConspirators": {
-      "flipConspirator": "{'{'}fast{'}'} The investigators spend 1 {'{'}perPlayer{'}'} clues, as a group: Flip over a facedown conspirator at your location and put it into play engaged with you.",
-      "exhaustCultist": "{'{'}fast{'}'} Spend 1 resource: Exhaust a _Cultist_ enemy engaged with you (*it remains engaged*). Only Roland Banks may trigger this ability."
+      "flipConspirator": "{'{'}fast{'}'}调查员们作为一个团队花费1{'{'}perPlayer{'}'}线索：翻转你所在地点的一个面朝下的阴谋者，并将其面朝上放入游戏与你交战。",
+      "exhaustCultist": "{'{'}fast{'}'}花费1资源：横置一个与你交战的_Cultist_敌人（*它保持交战状态*）。只有Roland Banks可以触发此能力。"
     }
   },
-  "specialRules": "每个在场的地点下面都面朝下藏着一名邪教徒敌人，作为阴谋者。幕允许调查员作为一个团队花费线索来翻转他们所在地点的阴谋者并将其面朝上放入游戏，而阴谋者可以在阿卡姆警察局通过花费等于其剩余生命值的线索来被捕。",
+  "specialRules": "每个在场的地点下面都面朝下藏着一名邪教徒敌人，作为阴谋者。密谋允许调查员作为一个团队花费线索来翻转他们所在地点的阴谋者并将其面朝上放入游戏，而阴谋者可以在Arkham Police Station通过花费等于其剩余生命值的线索来被捕。",
   "tokens": {
     "easyStandard": {
-      "skull": "-X. X is the number of _Cultist_ enemies in the victory display, to a maximum of 5.",
-      "cultist": "-2. If a _Cultist_ enemy is engaged with you, reveal an additional chaos token.",
-      "tablet": "-3. Ready each _Cultist_ enemy engaged with you.",
-      "elderThing": "-4. If you fail, Roland Banks takes 1 damage."
+      "skull": "-X。X是胜利区中_Cultist_敌人的数量，最多为5。",
+      "cultist": "-2。如果有一个_Cultist_敌人与你交战，揭示一个额外的混乱标记。",
+      "tablet": "-3。准备每个与你交战的_Cultist_敌人。",
+      "elderThing": "-4。如果你失败，Roland Banks受到1点伤害。"
     },
     "hardExpert": {
-      "skull": "-X. X is 1 plus the number of _Cultist_ enemies in the victory display.",
-      "cultist": "-3. If a _Cultist_ enemy is engaged with you, reveal an additional chaos token.",
-      "tablet": "-4. Ready each _Cultist_ enemy engaged with you.",
-      "elderThing": "-5. If you fail, Roland Banks takes 1 damage."
+      "skull": "-X。X等于1加上胜利区中_Cultist_敌人的数量。",
+      "cultist": "-3。如果有一个_Cultist_敌人与你交战，揭示一个额外的混乱标记。",
+      "tablet": "-4。准备每个与你交战的_Cultist_敌人。",
+      "elderThing": "-5。如果你失败，Roland Banks受到1点伤害。"
     }
   },
   "intro": {
-    "title": "Challenge Scenario: By the Book",
-    "body": "<p>Red tape is stifling. Ever since you arrived in Arkham, your cases have gotten harder and harder to navigate. You thought you would be tracking down smugglers and mobsters, not imaginary monsters. But the longer your absurd cases remain open, the more you begin to think maybe they aren't so absurd, after all. And perhaps that means the monsters aren't imaginary, either.</p><p>The Bureau has countless guidelines for handling cases of all sorts, but it is eerily silent on the matter of human sacrifices. So when you were told about the bodies found inside the Black Cave, you weren't sure where to begin. Questioning the locals and loved ones of the deceased yielded nothing of value. The evidence left behind in the cave was unhelpful, to say the least—offerings and writings proclaiming the sacrifices to be gifts, along with depictions of a monstrous tree. So you did what you do best: you put your nose to the ground and found the thread connecting all of the deaths.</p><p>One man lies at the center of all of the victims: Mr. Damien Grey. The congressman is not from Arkham, has no relatives or loved ones in the area, and is on no committee that would require his presence in town. And yet, he's been staying in Arkham for the past few months, his purpose unknown. And he is connected to each of the victims through no more than two degrees of separation, which smells fishy to you. Fishier still is the police escort that follows Mr. Grey through town 24/7, despite the fact that there have been no threats on the congressman's well-being.</p><p>You have to get to the bottom of this mystery, and soon. Now you see that damned tree everywhere. More people go missing by the day, and some have even claimed to see goatlike monsters prowling the alleyways. But if Mr. Grey is indeed behind this, you'll have to be careful. Falsely accusing a politician would certainly spell the end of your career. Time to do what you came to do: dig up the proof, discover the truth, and bring the culprits in for questioning. Every \"i\" dotted, every \"t\" crossed.</p><p class='basic right'>Proceed to _Setup_.</p>"
+    "title": "挑战场景：循规蹈矩",
+    "body": "<p>繁文缛节令人窒息。自从你来到Arkham，你的案件就变得越来越难处理。你原以为你会追捕走私犯和黑帮分子，而不是虚构的怪物。但你的荒诞案件悬而未决的时间越长，你就越开始觉得也许它们毕竟并不那么荒诞。也许这意味着怪物也不是虚构的。</p><p>调查局有无数处理各类案件的指导方针，但涉及人祭时却诡异地保持沉默。所以当有人告诉你Black Cave内发现的尸体时，你不知道该从哪里开始。询问当地人和死者的亲人没有获得任何有价值的信息。洞穴里留下的证据更是毫无帮助——祭品和文字宣称这些牺牲是礼物，还有一棵怪树的图画。所以你做了你最擅长的事：你埋头苦干，找到了连接所有死亡事件的那根线。</p><p>有一个人处于所有受害者的中心：Damien Grey先生。这位国会议员并非来自Arkham，在该地区没有亲属或亲人，也没有要求他在镇上出现的任何委员会。然而，过去几个月他一直住在Arkham，目的不明。而且他与每个受害者之间最多只有两度分离，这让你觉得很可疑。更可疑的是，尽管从未有人威胁过这位国会议员的安全，却有一队警察护卫全天候跟着他穿梭于城镇。</p><p>你必须尽快查清这个谜团。现在你看到那该死的树无处不在。越来越多的人每天失踪，甚至有人声称看到山羊般的怪物在小巷里徘徊。但如果Grey先生确实是幕后黑手，你必须小心。错误地指控一位政客无疑会毁掉你的职业生涯。是时候做你来这里要做的事了：挖掘证据，发现真相，然后……</p>"
   },
   "setup": {
-    "gatherSets": "Gather all cards from the following encounter sets: <i>By the Book</i>, <i>The Midnight Masks</i>, <i>Agents of Shub-Niggurath</i>, <i>Cult of Umôrdhoth</i>, <i>Chilling Cold</i>, <i>Dark Cult</i>, <i>Nightgaunts</i>, and <i>Striking Fear</i>. These sets are indicated by the following icons:<section class='encounter-sets'><img src='{setImgPath}/by-the-book.png' /><img src='{setImgPath}/midnight-masks.png' /><img src='{setImgPath}/agents-of-shub.png' /><img src='{setImgPath}/cult-of-umordhoth.png' /><img src='{setImgPath}/chilling-cold.png' /><img src='{setImgPath}/dark-cult.png' /><img src='{setImgPath}/nightgaunts.png' /><img src='{setImgPath}/striking-fear.png' /></section>",
-    "removeCards": "Remove the original scenario reference card, act deck, and agenda deck from <i>The Midnight Masks</i> encounter set from the game, along with the Your House location and both copies of the Mysterious Chanting treachery. Use the new scenario reference, act, and agenda cards provided in the <i>By the Book</i> encounter set.",
-    "chooseLocations": "Choose one of the two Downtown locations and one of the two Southside locations at random and put them into play. Remove the other versions of Downtown and Southside from the game.",
-    "placeLocations": "Put the Northside, Easttown, Rivertown, St. Mary's Hospital, Graveyard, Miskatonic University, and Arkham Police Station locations into play.",
-    "startAt": "Each investigator begins play at the Arkham Police Station.",
-    "conspirators": "Shuffle the 9 _Cultist_ enemies from the <i>Cult of Umôrdhoth</i> and <i>Dark Cult</i> encounter sets together, then place one of those enemies facedown underneath each location in play, as a conspirator.",
-    "returnToConspirators": "<section style='display: flex; flex-direction: row; gap: 1em;'>You may optionally decide to gather the cards included in the *Return to the Cult of Umôrdhoth* encounter set, as well, if your collection includes them. This set is indicated by the icon to the right. If you do, shuffle the 3 cards from this encounter set with the 9 _Cultist_ enemies from above, and remove 3 of the 12 cards at random from the game without looking at them. Then place one of the remaining enemies facedown underneath each location in play, as a conspirator.<section class='encounter-sets' style='flex-shrink: 0'><img src='{setImgPath}/return-cult.png' align='right' /></section></section>",
-    "rolandClue": "Roland Banks begins the game with 1 clue (from the token pool)."
+    "gatherSets": "收集以下遭遇牌组的所有卡牌：<i>By the Book</i>、<i>The Midnight Masks</i>、<i>Agents of Shub-Niggurath</i>、<i>Cult of Umôrdhoth</i>、<i>Chilling Cold</i>、<i>Dark Cult</i>、<i>Nightgaunts</i>和<i>Striking Fear</i>。这些牌组由以下图标指示：<section class='encounter-sets'><img src='{setImgPath}/by-the-book.png' /><img src='{setImgPath}/midnight-masks.png' /><img src='{setImgPath}/agents-of-shub.png' /><img src='{setImgPath}/cult-of-umordhoth.png' /><img src='{setImgPath}/chilling-cold.png' /><img src='{setImgPath}/dark-cult.png' /><img src='{setImgPath}/nightgaunts.png' /><img src='{setImgPath}/striking-fear.png' /></section>",
+    "removeCards": "从游戏中移除<i>The Midnight Masks</i>遭遇牌组中的原始场景参考卡、行动牌组和密谋牌组，以及Your House地点和两张Mysterious Chanting诡计。使用<i>By the Book</i>遭遇牌组中提供的新场景参考卡、行动和密谋卡牌。",
+    "chooseLocations": "随机选择两个Downtown地点之一和两个Southside地点之一，并将它们放入游戏。从游戏中移除其他版本的Downtown和Southside。",
+    "placeLocations": "将Northside、Easttown、Rivertown、St. Mary's Hospital、Graveyard、Miskatonic University和Arkham Police Station地点放入游戏。",
+    "startAt": "每位调查员从Arkham Police Station开始游戏。",
+    "conspirators": "将<i>Cult of Umôrdhoth</i>和<i>Dark Cult</i>遭遇牌组中的9个_Cultist_敌人洗混，然后在每个在场地点下面面朝下放置其中一个，作为阴谋者。",
+    "returnToConspirators": "<section style='display: flex; flex-direction: row; gap: 1em;'>如果你的收藏中有的话，你可以选择额外收集*Return to the Cult of Umôrdhoth*遭遇牌组中的卡牌。该牌组由右侧图标指示。如果你这样做，将这个遭遇牌组中的3张卡牌与上面的9个_Cultist_敌人洗混，然后随机从12张卡牌中移除3张，不要查看它们。然后在每个在场地点下面面朝下放置其中一个剩余敌人，作为阴谋者。<section class='encounter-sets' style='flex-shrink: 0'><img src='{setImgPath}/return-cult.png' align='right' /></section></section>",
+    "rolandClue": "Roland Banks以1个线索（从标记池中）开始游戏。"
   },
   "label": {
     "returnTo": {
-      "include": "Include the _Return to the Cult of Umôrdhoth_ encounter set",
-      "exclude": "Do not include the _Return to the Cult of Umôrdhoth_ encounter set"
+      "include": "包含_Return to the Cult of Umôrdhoth_遭遇牌组",
+      "exclude": "不包含_Return to the Cult of Umôrdhoth_遭遇牌组"
     }
   },
   "timeHasRunOut": {
-    "title": "Time Has Run Out",
-    "body": "<p>\"It's not enough,\" your superior scolds you. \"I'm sorry, but it's just too contrived for me to believe. And if I don't believe it, the courts won't, either. I mean, honestly. Cults? Human sacrifices?\"</p><p>You grit your teeth and slam your hand down on the myriad documents and evidence you've collected. It's all there, you insist.</p><p>\"It's been weeks and you don't have a real case here. Just a lot of circumstantial mumbo-jumbo,\" he deflects. \"And besides, Mr. Grey is a cornerstone of this community. That you would disparage him with these accusations...\" The hint of derision towards you in his voice gives him away. Is he on Grey's payroll? Or worse? Either way, it's clear arguing won't get you anywhere. You know better than to make a fuss. You'll have to keep your head down and do things your own way if you want to make a difference in Arkham.</p><p>Remove a _Cultist_ enemy in the victory display from the game (Mr. Grey, if able).</p>"
+    "title": "时间耗尽",
+    "body": "<p>\"这不够，\"你的上级训斥你。\"抱歉，但这对我来说太牵强了我无法相信。如果我不信，法庭也不会信。我是说真的。邪教？人祭？\"</p><p>你咬紧牙关，将手重重拍在你收集的无数文件和证据上。全都在那里，你坚持道。</p><p>\"这都几周了你还没有一个真正的案子。只是一堆间接的胡说八道，\"他推脱道。\"而且，Grey先生是这个社区的基石。你居然用这些指控来诽谤他……\"他语气中对你的轻蔑暗示暴露了他。他在Grey的 payroll上吗？还是更糟？无论如何，争吵显然不会有任何结果。你知道最好不要惹麻烦。如果你想在Arkham有所作为，你必须低调行事，用自己的方式做事。</p><p>从游戏中移除一个胜利区中的_Cultist_敌人（如果可以，选择Mr. Grey）。</p>"
   },
   "resolutions": {
     "resolution1": {
-      "title": "Resolution 1",
-      "body": "<p>_Resolution 1:_ Your evidence presented and the case closed, you return to your typical day-to-day of investigating bootleggers and common criminals. Those responsible for the murders—those you could catch, anyway—are safely behind bars. With the proof you collected, not even Mr. Grey's extensive influence can pardon their crimes.</p><p>But returning to your usual cases has proven difficult. Nagging worries pull at your thoughts. Something compelled Mr. Grey and the others to commit these heinous crimes. To sacrifice human lives in the pursuit of some dark, sinister purpose.</p><p>A rot lies beneath the surface of this town like mold hides in the foundations of an old, rotting house. With so much left unknown, how can you be sure the guidelines of the Bureau account for what you've seen? What if next time, you have to break the rules to get to the truth? What will you do then?</p><ul><li>Roland Banks earns {rolandXp} experience, equal to the combined Victory X value of each enemy in the victory display.</li><li>Each other investigator earns {otherXp} experience, equal to the combined Victory X value of each location in the victory display.</li><li>If the number of _Cultist_ enemies in the victory display is 4-5, Roland Banks begins the next scenario with 1 additional card in hand. If 6-7, 2 additional cards. If 8-9, 3 additional cards. If 10, 3 additional cards, and choose and remove any non-symbol token from the chaos bag, for the remainder of the campaign.</li><li>If Mr. Grey is in the victory display, Roland Banks may either upgrade Roland's .38 Special to its advanced version, or downgrade the advanced version of Cover Up to its original version.</li></ul>"
+      "title": "结局1",
+      "body": "<p>_结局1_：你的证据已呈交，案件已结案，你回到日常追查私酒贩和普通罪犯的工作。那些对谋杀负责的人——那些你能抓住的人——已被安全地关入监狱。凭借你收集的证据，即使是Grey先生的广泛影响力也无法赦免他们的罪行。</p><p>但回到日常案件已被证明是困难的。不断的担忧拉扯着你的思绪。某种东西驱使Grey先生和其他人犯下这些可怕的罪行。以牺牲人类生命为代价追求某种黑暗、邪恶的目的。</p><p>一种腐朽潜伏在这座城镇的表面之下，就像霉菌隐藏在一栋老旧、腐烂的房屋的地基中。还有这么多未知，你怎么能确定调查局的指导方针能解释你所看到的一切？如果下次你必须打破规则才能找到真相呢？到那时你会怎么做？</p><ul><li>Roland Banks获得{rolandXp}经验，等于胜利区中每个敌人的Victory X值之和。</li><li>其他每位调查员获得{otherXp}经验，等于胜利区中每个地点的Victory X值之和。</li><li>如果胜利区中的_Cultist_敌人数量为4-5，Roland Banks在下一个场景开始时手牌多1张。如果为6-7，多2张。如果为8-9，多3张。如果为10，多3张，并从混乱袋中选择一个非符号标记移除，在战役剩余时间内生效。</li><li>如果Mr. Grey在胜利区中，Roland Banks可以选择将Roland's .38 Special升级为高级版本，或将Cover Up的高级版本降级为原始版本。</li></ul>"
     },
     "resolution2": {
-      "title": "Resolution 2",
-      "body": "<p>_Resolution 2:_ No amount of procedure or training could have prepared you for the monsters that emerged during your investigation—both the human ones and the literal ones. Despite your best efforts, you were forced to close the case and lay low. Any further involvement might have been the very end of you. Mr. Grey and his goons may never face the proper consequences for their heinous acts. But at least now you know of the true rot that lies beneath the surface of this town. You'll be better prepared next time. Rules or no rules.</p><ul><li>Roland Banks earns {rolandXp} experience, equal to the combined Victory X value of each enemy in the victory display.</li><li>Each other investigator earns {otherXp} experience, equal to the combined Victory X value of each location in the victory display.</li><li>Roland Banks must either upgrade Cover Up to its advanced version, or downgrade the advanced version of Roland's .38 Special to its original version.</li></ul>"
+      "title": "结局2",
+      "body": "<p>_结局2_：没有任何程序或训练能让你为调查中出现的怪物做好准备——无论是人类怪物还是字面意义上的怪物。尽管你尽了最大努力，你还是被迫结案并低调行事。再深入参与可能就是你的末日。Grey先生和他的打手们可能永远不会为他们令人发指的罪行承担应有的后果。但至少现在你知道了这座城镇表面之下真正的腐朽。下次你会准备得更好。无论规则如何。</p><ul><li>Roland Banks获得{rolandXp}经验，等于胜利区中每个敌人的Victory X值之和。</li><li>其他每位调查员获得{otherXp}经验，等于胜利区中每个地点的Victory X值之和。</li><li>Roland Banks必须选择将Cover Up升级为高级版本，或将Roland's .38 Special的高级版本降级为原始版本。</li></ul>"
     },
     "label": {
-      "removeChaosToken": "Choose and remove any non-symbol token from the chaos bag, for the remainder of the campaign",
-      "advancedReward": "Mr. Grey is in the victory display. Roland Banks may either upgrade Roland's .38 Special to its advanced version, or downgrade the advanced version of Cover Up to its original version",
-      "doNotSwap": "Do not swap any cards",
-      "upgradeRolands38Special": "Upgrade Roland's .38 Special to its advanced version"
+      "removeChaosToken": "从混乱袋中选择一个非符号标记移除，在战役剩余时间内生效",
+      "advancedReward": "Mr. Grey在胜利区中。Roland Banks可以选择将Roland's .38 Special升级为高级版本，或将Cover Up的高级版本降级为原始版本",
+      "doNotSwap": "不交换任何卡牌",
+      "upgradeRolands38Special": "将Roland's .38 Special升级为高级版本"
     },
-    "advancedPenalty": "Roland Banks must either upgrade Cover Up to its advanced version, or downgrade the advanced version of Roland's .38 Special to its original version",
-    "downgradeCoverUp": "Downgrade the advanced version of Cover Up to its original version",
-    "upgradeCoverUp": "Upgrade Cover Up to its advanced version",
-    "downgradeRolands38Special": "Downgrade the advanced version of Roland's .38 Special to its original version"
+    "advancedPenalty": "Roland Banks必须选择将Cover Up升级为高级版本，或将Roland's .38 Special的高级版本降级为原始版本",
+    "downgradeCoverUp": "将Cover Up的高级版本降级为原始版本",
+    "upgradeCoverUp": "将Cover Up升级为高级版本",
+    "downgradeRolands38Special": "将Roland's .38 Special的高级版本降级为原始版本"
   }
 }

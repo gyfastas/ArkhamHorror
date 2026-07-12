@@ -1,157 +1,157 @@
 {
   "specialRules": [
     {
-      "title": "敌人-Locations",
-      "body": "<p class='basic'>This scenario introduces a new cardtype: enemy-location. An enemy-location is both an enemy and a location, and that enemy is considered to be at that location. Investigators may fight, evade, and investigate enemy-locations.</p><ul><li>Enemy-locations cannot be moved by card effects.</li><li>When instructed to flip a location to its enemy-location side or vice versa, keep all investigators, enemies, attachments, and tokens on that location.</li><li>Locations with a seal on them are considered “sealed” and cannot be flipped to their enemy-location side by a predation test.<ul><li>An unsealed location is a location with no seals on it.</li></ul></li><li>When an enemy-location is defeated, add it to the victory display, leaving behind an empty space. Then, simultaneously slide each location that was above it in its column down one floor to fill that empty space. Place each investigator, story asset, and enemy that was at the defeated enemy-location at the newly-moved location.<ul><li>If there are no locations above the empty space in its column, choose a location adjacent to the empty space and place each investigator, story asset, and enemy in the chosen location.</li><li>If the entire middle column is removed, slide the entire left column one step to the right, so that the two remaining columns are adjacent. (They remain the left and right columns, respectively; there is no middle column.)</li></ul></li></ul>"
+      "title": "敌人-地点",
+      "body": "<p class='basic'>本场景引入一种新的卡牌类型：敌人-地点。敌人-地点同时是敌人和地点，且该敌人被视为位于该地点。调查员可以战斗、躲避和调查敌人-地点。</p><ul><li>敌人-地点无法被卡牌效果移动。</li><li>当指示将地点翻至其敌人-地点面或反之亦然时，保留该地点上的所有调查员、敌人、附属物和标记。</li><li>带有封印的地点被视为“已封印”，无法通过掠食检定翻至其敌人-地点面。<ul><li>未封印的地点是指其上没有封印的地点。</li></ul></li><li>当敌人-地点被击败时，将其加入胜利区，留下一个空位。然后，同时将其所在列中位于其上方的每个地点向下滑动一层以填补该空位。将被击败的敌人-地点上的每个调查员、剧情支援和敌人放置到新移动的地点上。<ul><li>如果该空位所在列中没有位于其上方的地点，选择一个与该空位相邻的地点，并将每个调查员、剧情支援和敌人放置到所选地点上。</li><li>如果整个中间列被移除，将整个左列向右滑动一步，使剩余的两列相邻。（它们仍然分别是左列和右列；不再有中间列。）</li></ul></li></ul>"
     }
   ],
   "cost": {
-    "removeSeal": "移除 a seal from your location"
+    "removeSeal": "从你所在的地点移除一个封印"
   },
   "tokens": {
     "easyStandard": {
-      "skull": "-X. X is your current floor number (to a minimum of 1).",
-      "cultist": "-1. If your location is an enemy, exhaust it.",
-      "tablet": "-3. If you fail, heal 1 damage from the nearest enemy-location.",
-      "elderThing": "-4. If you fail, and it is agenda 2a or 3a, after this test resolves, remove this token from the chaos bag and add it to the predation bag."
+      "skull": "-X。X为你当前楼层数（最少为1）。",
+      "cultist": "-1。如果你所在的地点是敌人，将其耗尽。",
+      "tablet": "-3。如果你检定失败，治疗最近的敌人-地点1点伤害。",
+      "elderThing": "-4。如果你检定失败，且当前密谋为2a或3a，在此检定结算后，从混乱袋中移除此标记并将其加入掠食袋。"
     },
     "hardExpert": {
-      "skull": "-X. X is twice your current floor number (to a minimum of 2).",
-      "cultist": "-2. If you succeed and your location is an enemy, exhaust it.",
-      "tablet": "-4. If you fail, heal 1 damage from the nearest enemy-location.",
-      "elderThing": "-5. If it is agenda 2a or 3a, after this test resolves, remove this token from the chaos bag and add it to the predation bag."
+      "skull": "-X。X为你当前楼层数的两倍（最少为2）。",
+      "cultist": "-2。如果你检定成功且你所在的地点是敌人，将其耗尽。",
+      "tablet": "-4。如果你检定失败，治疗最近的敌人-地点1点伤害。",
+      "elderThing": "-5。如果当前密谋为2a或3a，在此检定结算后，从混乱袋中移除此标记并将其加入掠食袋。"
     }
   },
   "intro": {
-    "title": "冒险: Hemlock House",
-    "body": "<p class='basic unindented'>Check your Campaign Log.</p>",
-    "nightSkip": "If it is _Night 1_ or _Night 2_, skip to _Intro 4_. Otherwise:",
-    "day1": "If it is _Day 1_, proceed to _Intro 1_.",
-    "day2": "If it is _Day 2_, skip to _Intro 2_.",
-    "day3": "If it is _Day 3_, skip to _Intro 3_.",
+    "title": "冒险：铁杉屋",
+    "body": "<p class='basic unindented'>检查你的剧本日志。</p>",
+    "nightSkip": "如果是_夜晚1_或_夜晚2_，跳过至_导入4_。否则：",
+    "day1": "如果是_白天1_，前往_导入1_。",
+    "day2": "如果是_白天2_，跳过至_导入2_。",
+    "day3": "如果是_白天3_，跳过至_导入3_。",
     "intro1": {
-      "title": "Intro 1",
-      "body": "<p>_Intro 1_: “Oh, please, it’s not haunted.” Theo smiles nonchalantly as he pulls his truck to a stop in front of the towering, shingle style manor. “Old Gideon says a lot of things about this place. But old Gideon also believes in underwater kingdoms filled with fish people,” he laughs. “I’m sure there’s something to it. Rumor is, there’s some kinda infestation in there. Rats, probably. Maybe even some wild animals taking refuge from the woods. It’s an old house, y’know? Lots of nooks in the walls, places for them to hide. Brother William asked Ms. Park to find and repair ’em, clear out whatever’s hiding in the walls, but she hasn’t gotten around to it yet. I still got all those supplies in my truck, if you feel like helping out.”</p><p>You unload several planks of wood, a box of tools, and a bucket of some foul-smelling chemical mixture from the back of Theo’s truck. As he drives off, you stare up at the crumbling manor. There is something crooked and unsettling in the arrangement of its windows, the slant of its gambrel roofs. The house’s previous grandeur has not set right with the landscape, perhaps by some crack in its foundation—or, if the rumors are right, whatever lives within its walls.</p><p class='basic right'>Proceed to _Setup_.</p>"
+      "title": "导入1",
+      "body": "<p>_导入1_：“哦，拜托，这里可没有闹鬼。”Theo漫不经心地微笑着，将卡车停在这座高耸的木瓦风格庄园前。“老Gideon对这里说了很多东西。但老Gideon还相信水底下有满是鱼人的王国呢，”他笑道。“我确信这里面有点名堂。传言说，这里面有什么东西在侵扰。大概是老鼠吧。也许甚至还有一些从树林里逃出来的野生动物。这是座老房子，你懂吧？墙里有很多藏匿处，它们可以躲在里面。William修士请Park女士去找出来并修补好，把躲在墙里的东西清理干净，但她还没开始做呢。如果你愿意帮忙，我卡车上还有那些物资。”</p><p>你从Theo的卡车后厢卸下几块木板、一箱工具，还有一桶散发着恶臭的化学混合物。当他开车离去时，你抬头凝视着这座摇摇欲坠的庄园。窗户的排列、复折屋顶的倾斜，都透着一种歪斜而不安的感觉。这座房子曾经的宏伟与周围的景观格格不入，或许是因为地基的裂缝——又或者，如果传言属实，是因为住在墙里的东西。</p><p class='basic right'>前往_设置_。</p>"
     },
     "intro2": {
-      "title": "Intro 2",
-      "body": "<p>_Intro 2_: The rear wheels of Theo’s truck spit up mud as it putters toward the cape, where the shingle style manor towers atop a ruinous hill. “There it is,” Theo says, pointing at the silhouette of the manor, barely visible through the torrent of rain beating down on the windshield. “Old Gideon says a lot of things about this place. But old Gideon also believes in underwater kingdoms filled with fish people,” he laughs. “I’m sure there’s something to it. Rumor is, there’s some kinda infestation in there. Rats, probably. Maybe even some wild animals taking refuge from the woods. It’s an old house, y’know? Lots of nooks in the walls, places for them to hide. Gotta be even worse with all this rain.”</p><p>Having seen firsthand the kinds of terrors that dwell on Hemlock Isle, you know better than to assume the house’s other inhabitants to be mere rats or raccoons. You ask Theo what Mr. Hemlock wants done to the place, which elicits a brief chuckle. “He asked Ms. Park to repair the place and clear out whatever’s hiding in the walls. They’re both there right now, I think, if you wanna help out or chat with them. Can’t believe he still thinks the place is salvageable, but hey, who am I to judge?”</p><p>Theo drops you off in front of the crumbling manor so you don’t have to plod through mud and rain. You shudder as you glance up at its crooked frame. There is something deeply unsettling about the arrangement of its windows and the slant of its gambrel roofs. Whatever grandeur this house may have had in its past life is long gone. It is but a shell of its former self—and you suspect the cause still dwells within its walls.</p><p class='basic right'>Proceed to _Setup_.</p>"
+      "title": "导入2",
+      "body": "<p>_导入2_：Theo的卡车的后轮溅起泥浆，缓缓驶向海岬，那座木瓦风格的庄园矗立在破败的山顶上。“就是那儿，”Theo指着庄园的轮廓说道，它在猛烈敲打车窗的暴雨中几乎难以辨认。“老Gideon对这里说了很多东西。但老Gideon还相信水底下有满是鱼人的王国呢，”他笑道。“我确信这里面有点名堂。传言说，这里面有什么东西在侵扰。大概是老鼠吧。也许甚至还有一些从树林里逃出来的野生动物。这是座老房子，你懂吧？墙里有很多藏匿处，它们可以躲在里面。下了这么大的雨，情况肯定更糟了。”</p><p>既然你已经亲眼见识过栖息在铁杉岛上的恐怖之物，你绝不会天真地以为这座房子的其他居民只是老鼠或浣熊。你问Theo，Hemlock先生想怎么处理这个地方，他发出一声短促的轻笑。“他请Park女士来修缮这里，把躲在墙里的东西清理干净。我想他们现在都在那里，如果你想去帮忙或者跟他们聊聊的话。真不敢相信他还觉得这个地方能救回来，不过，嘿，我哪有资格评判？”</p><p>Theo让你在摇摇欲坠的庄园前下车，免得你跋涉于泥泞和暴雨之中。当你抬头瞥见它歪斜的框架时，不禁打了个寒颤。窗户的排列、复折屋顶的倾斜，都透着一种深深的不安。这座房子往昔的辉煌早已不复存在。它不过是昔日残存的空壳——而你怀疑其原因仍然蛰伏于墙壁之内。</p><p class='basic right'>前往_设置_。</p>"
     },
     "intro3": {
-      "title": "Intro 3",
-      "body": "<p>_Intro 3_: “Considering what Brother William was prattling on about last night at the dance? Yeah, maybe it is haunted. I dunno.” Theo sighs as his truck pulls to a stop in front of the towering, shingle style manor. Dark clouds loom over its gambrel roofs, its frame crooked and misshapen. Its attic truss is burnt almost to the frame, its outer wall exposed to the elements by extensive fire damage. “Old Gideon says a lot of things about this place. But old Gideon also believes in underwater kingdoms filled with fish people. Still…” Theo sighs, shaking his head. “Maybe there is something to it all. I thought if there was an infestation, it was probably rats, y’know? Maybe even some wild animals taking refuge from the woods. But Brother William looked downright terrified when he came back into town yesterday. Who knows?”</p><p>You ask Theo what Mr. Hemlock was doing here—perhaps you can help figure out what’s wrong with the place. “Last I checked, he asked Ms. Park to repair the place and clear out whatever’s hiding in the walls. That was a couple days ago. Ms. Park’s still here, but after yesterday I don’t think Brother William’s gonna be venturing anywhere near this place until it’s cleaned up.”</p><p>You point the fire damage out to Theo, who gives a whistle in response. “Yeah, that’s new. I did hear some pretty close thunder during that storm last night. Wouldn’t be surprised if that was from lightning. Lucky the rain must’ve put the fire out.” You wonder if it was in fact fortune that kept the old manor standing, or something else entirely. As if in response to your ruminations, something slithers just out of view from the exposed floor of the attic. You ask Theo if he saw it, but he only shrugs. “Saw what? You don’t plan on heading up there, do you? Be careful. This place was decrepit even before the storm.” He turns the ignition off and gets out of the truck, joining you under the awning of the manor’s front porch. “I’ll come with, ok? I won’t go all the way up there, but just in case something happens, I’ll be here.”</p><p>You nod. Having seen firsthand the kinds of terrors that dwell on Hemlock Isle, you know better than to assume the house’s other inhabitants to be mere rats or raccoons. It might be nice having Theo and his truck on hand for a swift exit. Taking in a deep breath, you glance once more at the manor’s crooked frame. There is something deeply unsettling about the arrangement of its windows and the slant of its roofs. Whatever grandeur this house may have had in its past life is long gone. It is but a shell of its former self—and you suspect the cause still dwells within its walls.</p><p>Upon entering the house, you immediately climb its inner staircase up to the attic, leaving Theo downstairs. Scarred by fire damage and partially exposed to the wind, the decrepit bedroom bears no trace of whatever creature you saw from below. With each of your steps, the old building groans precariously. You cannot help but wonder if it is in fact the rumbling of an empty stomach…</p><p class='basic right'>Proceed to _Setup_.</p>"
+      "title": "导入3",
+      "body": "<p>_导入3_：“考虑到William修士昨晚在舞会上絮絮叨叨说的那些话？是啊，也许这里确实闹鬼。我不知道。”Theo叹了口气，将卡车停在这座高耸的木瓦风格庄园前。乌云笼罩着它的复折屋顶，框架扭曲变形。阁楼的桁架几乎被烧成了框架，外墙因大面积的火灾损坏而暴露在风雨中。“老Gideon对这里说了很多东西。但老Gideon还相信水底下有满是鱼人的王国呢。不过……”Theo叹了口气，摇了摇头。“也许这一切确实有什么名堂。我想如果有什么在侵扰，大概是老鼠吧，你懂吧？也许甚至还有一些从树林里逃出来的野生动物。但William修士昨天回到镇上时看起来彻底吓坏了。谁知道呢？”</p><p>你问Theo，Hemlock先生在这里做什么——也许你能帮忙弄清楚这地方出了什么问题。“据我上次所知，他请Park女士来修缮这里，把躲在墙里的东西清理干净。那是几天前的事了。Park女士还在这里，但过了昨天，我觉得William修士在清理完成之前不会靠近这个地方一步。”</p><p>你向Theo指出火灾损坏，他回应地吹了声口哨。“是啊，那是新的。昨晚暴风雨中我确实听到了很近的雷声。如果是闪电引起的话，我一点也不惊讶。幸好雨一定把火扑灭了。”你怀疑这座老庄园究竟是靠运气才得以屹立不倒，还是别的原因。仿佛回应你的沉思一般，有什么东西从阁楼裸露的地板边缘爬过，刚好超出你的视线。你问Theo是否看到了，但他只是耸耸肩。“看到什么？你不会打算上去吧？小心点。这地方在暴风雨之前就已经破败不堪了。”他关掉点火器，从卡车上下来，和你一起站在庄园前门的遮篷下。“我跟你一起，好吗？我不会全程上去，但万一出了什么事，我就在这里。”</p><p>你点了点头。既然你已经亲眼见识过栖息在铁杉岛上的恐怖之物，你绝不会天真地以为这座房子的其他居民只是老鼠或浣熊。有Theo和他的卡车在身边随时准备快速撤离，也许会让人安心些。深吸一口气，你再次瞥了一眼庄园歪斜的框架。窗户的排列、屋顶的倾斜，都透着一种深深的不安。这座房子往昔的辉煌早已不复存在。它不过是昔日残存的空壳——而你怀疑其原因仍然蛰伏于墙壁之内。</p><p>进入房子后，你立即沿着内部楼梯爬向阁楼，把Theo留在楼下。被火灾损坏所摧残、部分暴露在风中的破败卧室，没有留下任何你从下方看到的生物的痕迹。随着你的每一步，这座老建筑都危险地呻吟着。你不禁怀疑，这是否真的是空肚子的隆隆声……</p><p class='basic right'>前往_设置_。</p>"
     },
     "intro4": {
-      "title": "Intro 4",
-      "body": "<p>_Intro 4_: Theo’s truck slows to a halt as you pull up in front of the towering, shingle style manor. From what you’ve been told, the old Hemlock House is infested with something or other—what exactly is a matter of some debate. Before lending you his truck for the night, Theo made mention of rats in the walls, or potentially wild animals taking refuge from the woods, not to mention the storm brewing on the horizon. But you’re not so sure. After all, you’ve already seen firsthand the kinds of terrors that dwell on Hemlock Isle—you know better than to assume mere rats or raccoons to be the issue.</p><p>Approaching the crumbling manor, you find a stockpile of supplies tucked away near its entrance: several planks of wood, a box of tools, and a bucket of some foul-smelling chemical mixture. According to Theo, Mr. Hemlock had asked Judith to try to fix the place up and clear out whatever was infesting its walls. Seems like she hasn’t gotten very far yet. You look up at the house’s crooked frame, set against a backdrop of dark stormclouds. There is something deeply unsettling about the arrangement of its windows and the slant of its gambrel roofs. Whatever grandeur this house may have had in its past life is long gone. It is but a shell of its former self—and you suspect the cause still dwells within its walls.</p><p class='basic right'>Proceed to _Setup_.</p>"
+      "title": "导入4",
+      "body": "<p>_导入4_：当你驶近这座高耸的木瓦风格庄园时，Theo的卡车缓缓停了下来。据你所知，老铁杉屋里盘踞着某种东西——具体是什么尚有争议。在借给你卡车过夜之前，Theo提到了墙里的老鼠，或者可能是从树林里逃出来的野生动物，更不用说地平线上正在酝酿的暴风雨了。但你并不那么确定。毕竟，你已经亲眼见识过栖息在铁杉岛上的恐怖之物——你绝不会天真地以为问题只是老鼠或浣熊。</p><p>走近这座摇摇欲坠的庄园，你在入口附近发现了一堆物资：几块木板、一箱工具，还有一桶散发着恶臭的化学混合物。据Theo说，Hemlock先生曾请Judith来尝试修缮这里，把盘踞在墙里的东西清理干净。看起来她还没取得多大进展。你抬头看着房子歪斜的框架，背景是暗沉的暴风雨云。窗户的排列、复折屋顶的倾斜，都透着一种深深的不安。这座房子往昔的辉煌早已不复存在。它不过是昔日残存的空壳——而你怀疑其原因仍然蛰伏于墙壁之内。</p><p class='basic right'>前往_设置_。</p>"
     }
   },
   "setup": {
-    "gatherSets": "Gather all cards from the following encounter sets: *Hemlock House*, *Agents of the Colour*, *Blight*, *Fire!*, *Transfiguration*, *Locked Doors*, and *Rats*. These sets are indicated by the following icons:<section class='encounter-sets'><img src='{setImgPath}/hemlock-house.png' /><img src='{setImgPath}/agents-of-the-colour.png' /><img src='{setImgPath}/blight.png' /><img src='{setImgPath}/fire.png' /><img src='{setImgPath}/transfiguration.png' /><img src='{setImgPath}/locked-doors.png' /><img src='{setImgPath}/rats.png' /></section>",
-    "currentDaySet": "In addition, check the Campaign Log for the current day and gather its corresponding encounter set for *The First Day*, *The Second Day*, or *The Final Day*. These sets are indicated by the following icons:<section class='encounter-sets'><img src='{setImgPath}/the-first-day.png' /><img src='{setImgPath}/the-second-day.png' /><img src='{setImgPath}/the-final-day.png' /></section>",
-    "currentDayMarker": "Check your 战役日志 for the current day and time. Put the Time Marker card into play on its corresponding (_Day {'{'}day{'}'}_) or (_Night {'{'}night{'}'}_) side.",
-    "againstTheHouse": "Set Act 2a: _Against the House_ aside, out of play.",
-    "houseStirsV1": "If it is _Day/Night 1_ or _Day 3_, remove Agenda 2a: _The House Stirs (v.II)_ from the game.",
-    "houseStirsV2": "Otherwise, remove Agenda 2a: _The House Stirs (v.I)_ from the game.",
-    "locations": "Gather all 13 locations. Set the _Shapeless Cellar_ location and one random copy of the _Bedroom_ location aside, out of play. Put each remaining location into play, _Dormant_ side faceup, according to the Location Placement diagram on page 15.",
-    "firstFloor": "放置 the _Parlor_, _Foyer_, and _Dining Room_ in a row exactly as shown. This is the 1st Floor.",
-    "shuffleFloors": "洗牌 each remaining location and place six of these locations into play in two rows above the 1st Floor.",
-    "topBedroom": "Put the set-aside _Bedroom_ location into play in the middle column on the 4th Floor.",
-    "removeRemaining": "移除 each remaining location from the game.",
-    "startAtFoyer": "If it is _Day/Night 1_ or _Day/Night 2_, each investigator begins play at the Foyer.",
-    "startAtBedroom": "If it is _Day 3_, each investigator begins play at the Bedroom on the 4th floor.",
-    "residents": "If it is (_Day {'{'}day{'}'}_), gather each story asset from the *Residents* encounter set. This set is indicated by the following icon:<section class='encounter-sets'><img src='{setImgPath}/residents.png' /></section>",
-    "gideonAndSylvie": "If it is _Day 1_, put _Gideon Mizrah_ into play at the Parlor location. Put the _Little Sylvie_ story asset into play at a Bedroom location on the lowest floor.",
-    "william": "If it is _Day 1_ or _Day 2_, put _William Hemlock_ into play at the Bedroom location on the 4th Floor.",
-    "judith": "If it is _Day 2_ or _Day 3_, put _Judith Park_ into play at the Parlor location.",
-    "theo": "If it is _Day 3_, put _Theo Peters_ into play at the Foyer location.",
-    "removeResidents": "移除 the rest of the *Residents* encounter set from the game.",
-    "predatoryHouse": "Set the double-sided _The Predatory House_ story card aside, out of play. This story card has a different scenario reference card on its other side and will enter play during the scenario.",
-    "setOutOfPlay": "Set all five _Fire!_ treacheries and all copies of the _Out of the Walls_ and _Pulled In_ treacheries aside, out of play.",
-    "shuffleEncounter": "洗牌 the remaining encounter cards to build the encounter deck."
+    "gatherSets": "收集以下遭遇牌组中的所有卡牌：*Hemlock House*、*Agents of the Colour*、*Blight*、*Fire!*、*Transfiguration*、*Locked Doors*和*Rats*。这些牌组由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/hemlock-house.png' /><img src='{setImgPath}/agents-of-the-colour.png' /><img src='{setImgPath}/blight.png' /><img src='{setImgPath}/fire.png' /><img src='{setImgPath}/transfiguration.png' /><img src='{setImgPath}/locked-doors.png' /><img src='{setImgPath}/rats.png' /></section>",
+    "currentDaySet": "此外，检查剧本日志中当前的天数，并收集对应的遭遇牌组*The First Day*、*The Second Day*或*The Final Day*。这些牌组由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/the-first-day.png' /><img src='{setImgPath}/the-second-day.png' /><img src='{setImgPath}/the-final-day.png' /></section>",
+    "currentDayMarker": "检查你的剧本日志，了解当前的天数和时间。将时间标记卡牌以对应的（_白天 {'{'}day{'}'}_）或（_夜晚 {'{'}night{'}'}_）面朝上放置入场。",
+    "againstTheHouse": "将Act 2a：_Against the House_放到一旁，移出游戏。",
+    "houseStirsV1": "如果是_白天/夜晚1_或_白天3_，将Agenda 2a：_The House Stirs (v.II)_从游戏中移除。",
+    "houseStirsV2": "否则，将Agenda 2a：_The House Stirs (v.I)_从游戏中移除。",
+    "locations": "收集所有13个地点。将_Shapeless Cellar_地点和一张随机_Bedroom_地点放到一旁，移出游戏。按照第15页的地点放置图示，将每个剩余地点以_Dormant_面朝上放置入场。",
+    "firstFloor": "按照图示，将_Parlor_、_Foyer_和_Dining Room_排成一排。这是1楼。",
+    "shuffleFloors": "洗混每个剩余地点，并将其中六个地点在1楼上方排成两行放置入场。",
+    "topBedroom": "将一旁放着的_Bedroom_地点在4楼的中间列放置入场。",
+    "removeRemaining": "将每个剩余地点从游戏中移除。",
+    "startAtFoyer": "如果是_白天/夜晚1_或_白天/夜晚2_，每位调查员在_Foyer_开始游戏。",
+    "startAtBedroom": "如果是_白天3_，每位调查员在4楼的_Bedroom_开始游戏。",
+    "residents": "如果是（_白天 {'{'}day{'}'}_），收集*Residents*遭遇牌组中的所有剧情支援。该牌组由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/residents.png' /></section>",
+    "gideonAndSylvie": "如果是_白天1_，将_Gideon Mizrah_在_Parlor_地点放置入场。将_Little Sylvie_剧情支援在最低层的_Bedroom_地点放置入场。",
+    "william": "如果是_白天1_或_白天2_，将_William Hemlock_在4楼的_Bedroom_地点放置入场。",
+    "judith": "如果是_白天2_或_白天3_，将_Judith Park_在_Parlor_地点放置入场。",
+    "theo": "如果是_白天3_，将_Theo Peters_在_Foyer_地点放置入场。",
+    "removeResidents": "将*Residents*遭遇牌组的剩余卡牌从游戏中移除。",
+    "predatoryHouse": "将双面的_The Predatory House_剧情卡牌放到一旁，移出游戏。该剧情卡牌另一面有一张不同的场景参考卡，并将在场景期间放置入场。",
+    "setOutOfPlay": "将所有五张_Fire!_诡计和所有_Out of the Walls_及_Pulled In_诡计的复制放到一旁，移出游戏。",
+    "shuffleEncounter": "洗混剩余的遭遇卡牌以构建遭遇牌堆。"
   },
   "enemyLocations": {
-    "title": "敌人-Locations",
-    "body": "<h3>Enemy-Locations</h3><div class='columns' style='padding-right: 30px;'><p class='basic' style='padding-left: 0; margin-left: 0;'>This scenario introduces a new cardtype: enemy-location. An enemy-location is both an enemy and a location, and that enemy is considered to be at that location. Investigators may fight, evade, and investigate enemy-locations.</p><div style='flex:1; margin-top: -40px;' class='fan-thin'><img style='object-fit: contain;' src='{setImgPath}/../cards/10532.avif' /><img style='object-fit: contain;' src='{setImgPath}/../cards/10533b.avif' /></div></div>",
-    "noMove": "敌人-locations cannot be moved by card effects.",
-    "keepEntities": "When instructed to flip a location to its enemy-location side or vice versa, keep all investigators, enemies, attachments, and tokens on that location.",
-    "sealed": "Locations with a seal on them are considered “sealed” and cannot be flipped to their enemy-location side by a predation test.",
-    "unsealed": "An unsealed location is a location with no seals on it.",
-    "defeat": "When an enemy-location is defeated, add it to the victory display, leaving behind an empty space. Then, simultaneously slide each location that was above it in its column down one floor to fill that empty space. Place each investigator, story asset, and enemy that was at the defeated enemy-location at the newly-moved location.",
-    "noAbove": "If there are no locations above the empty space in its column, choose a location adjacent to the empty space and place each investigator, story asset, and enemy in the chosen location.",
-    "middleEmpty": "If the entire middle column is removed, slide the entire left column one step to the right, so that the two remaining columns are adjacent. (They remain the left and right columns, respectively; there is no middle column.)"
+    "title": "敌人-地点",
+    "body": "<h3>敌人-地点</h3><div class='columns' style='padding-right: 30px;'><p class='basic' style='padding-left: 0; margin-left: 0;'>本场景引入一种新的卡牌类型：敌人-地点。敌人-地点同时是敌人和地点，且该敌人被视为位于该地点。调查员可以战斗、躲避和调查敌人-地点。</p><div style='flex:1; margin-top: -40px;' class='fan-thin'><img style='object-fit: contain;' src='{setImgPath}/../cards/10532.avif' /><img style='object-fit: contain;' src='{setImgPath}/../cards/10533b.avif' /></div></div>",
+    "noMove": "敌人-地点无法被卡牌效果移动。",
+    "keepEntities": "当指示将地点翻至其敌人-地点面或反之亦然时，保留该地点上的所有调查员、敌人、附属物和标记。",
+    "sealed": "带有封印的地点被视为“已封印”，无法通过掠食检定翻至其敌人-地点面。",
+    "unsealed": "未封印的地点是指其上没有封印的地点。",
+    "defeat": "当敌人-地点被击败时，将其加入胜利区，留下一个空位。然后，同时将其所在列中位于其上方的每个地点向下滑动一层以填补该空位。将被击败的敌人-地点上的每个调查员、剧情支援和敌人放置到新移动的地点上。",
+    "noAbove": "如果该空位所在列中没有位于其上方的地点，选择一个与该空位相邻的地点，并将每个调查员、剧情支援和敌人放置到所选地点上。",
+    "middleEmpty": "如果整个中间列被移除，将整个左列向右滑动一步，使剩余的两列相邻。（它们仍然分别是左列和右列；不再有中间列。）"
   },
   "predationTest": {
-    "title": "Predation Test",
-    "cultist": "Set this token aside.",
-    "tablet": "Each enemy-location attacks each investigator at that location. If no attack was made by this effect, the lead investigator draws the top card of the encounter deck. Return this token and each set-aside token to the predation bag.",
-    "elderthing": "Set this token aside. Find the unsealed, _Dormant_ location nearest to the lead investigator. Flip that location to its enemy-location side.",
-    "unknown": "An unknown token was drawn from the predation bag."
+    "title": "掠食检定",
+    "cultist": "将此标记放到一旁。",
+    "tablet": "每个敌人-地点攻击该地点上的每个调查员。如果此效果没有造成攻击，主调查员抽取遭遇牌堆顶部的卡牌。将此标记和每个放到一旁的标记返回到掠食袋。",
+    "elderthing": "将此标记放到一旁。找到距离主调查员最近的未封印、_Dormant_地点。将该地点翻至其敌人-地点面。",
+    "unknown": "从掠食袋中抽取了一个未知标记。"
   },
   "resolutions": {
     "noResolution": {
-      "title": "No 结局",
-      "body": "<p>_No Resolution_: An awful clamor resounds through the house as the walls close in, threatening to collapse—to consume you like prey. Terrified, you burst through the front door and flee.</p><p class='basic right'>Skip to _Resolution 2_.</p>"
+      "title": "无结局",
+      "body": "<p>_无结局_：随着墙壁逼近，整座房子发出可怕的轰鸣，威胁着要坍塌——将你像猎物一样吞噬。你惊恐万分，冲破前门逃了出去。</p><p class='basic right'>跳过至_结局2_。</p>"
     },
     "resolution1": {
-      "title": "结局 1",
-      "body": "<p>_Resolution 1_: At long last, the horrors of Hemlock House are behind you. You can only hope the house’s “infestation” is gone.</p><p class='basic right'>Proceed to _Resolution 2_.</p>"
+      "title": "结局1",
+      "body": "<p>_结局1_：终于，铁杉屋的恐怖已经抛在了你身后。你只能希望房子里的“侵扰”已经消失了。</p><p class='basic right'>前往_结局2_。</p>"
     },
     "resolution2": {
-      "title": "结局 2",
-      "body": "<p>_Resolution 2_: “Miskatonic Survey, June 1926. Members Marquez, Musgrave, et alii. Survey of Hemlock House complete. Organism defies comprehension. Colony of octopodial and gastropodial species infested the entire house. Creature(s) appear to have evolved in the house proper. Further observation needed.”</p><ul><li>Remove 1 {'{'}elderThing{'}'} token from the predation bag. Return any remaining {'{'}elderThing{'}'} tokens in the predation bag to the chaos bag for the remainder of the campaign.</li><li>If the investigators “found _Little Sylvie_,” an investigator may add the _Little Sylvie_ story asset to their deck. It does not count toward that investigator’s deck size.</li><li>Each investigator earns experience equal to the Victory X value of each card in the victory display. Bonus experience is awarded based on the number of seals in play and the number of enemy-locations in the victory display when the scenario ended.</li><li>In the “Areas Surveyed” section of your Campaign Log, check off _Hemlock Harbor_.</li></ul>"
+      "title": "结局2",
+      "body": "<p>_结局2_：“密斯卡托尼克调查，1926年6月。成员Marquez、Musgrave等。铁杉屋调查完成。该生物无法理解。八足类和腹足类物种的群落盘踞了整座房子。该生物似乎是在房子本身内进化的。需要进一步观察。”</p><ul><li>从掠食袋中移除1个{'{'}elderThing{'}'}标记。将掠食袋中剩余的{'{'}elderThing{'}'}标记返回到混乱袋中，用于剩余的战役。</li><li>如果调查员“找到了_Little Sylvie_”，一位调查员可以将_Little Sylvie_剧情支援加入其牌组。该卡牌不计入该调查员的牌组大小。</li><li>每位调查员获得等同于胜利区中每张卡牌的Victory X值的经验。额外经验基于游戏结束时在场上封印的数量和胜利区中敌人-地点的数量来授予。</li><li>在剧本日志的“已调查区域”部分，勾选_Hemlock Harbor_。</li></ul>"
     },
     "xp": {
-      "bonus": "Bonus experience",
-      "sealsBonus": "for sealing the house",
-      "enemyLocationsBonus": "for taming the predators"
+      "bonus": "额外经验",
+      "sealsBonus": "因封印房屋",
+      "enemyLocationsBonus": "因驯服掠食者"
     }
   },
   "codex": {
     "label": {
-      "judithRight": "Judith is right. There’s nothing here to salvage.",
-      "williamRight": "It is William’s home. We should respect his wishes."
+      "judithRight": "Judith说得对。这里没什么可挽救的。",
+      "williamRight": "这是William的家。我们应该尊重他的意愿。"
     },
     "william": {
       "title": "{'{'}codex{'}'} 法典 4: William Hemlock",
-      "day1FoundSylvie": "<p>_If it is Day 1 and an investigator controls the Little Sylvie story asset:_</p><p>“Wait! That doll—there she is!” William reaches for the doll, tears welling in his eyes. He stares into the doll’s dead eyes, his smile gentle, nostalgic. “My mother always loved this one. People said it looked like her.” You ask William what he intends to do now that he’s recovered it. “Well, it’s just a doll, but…it’s also a symbol,” he explains. “A symbol of my heritage. Where I came from. If I can just get mother to remember…perhaps we can rebuild. Start our legacy anew.” He shakes your hand vigorously. “Thank you for finding this. I truly appreciate it.”</p><p class='basic right'>Take control of William Hemlock. Remember that you “found Little Sylvie.” Increase William Hemlock’s Relationship Level. Each investigator earns 1 bonus experience.</p>",
-      "day1Otherwise": "<p>_Otherwise, if it is Day 1:_</p><p>You ask William if there’s anything from his old home you should be watching out for. “This house is filled with old family trinkets and valuables. There’s one in particular I’d love to find, an old doll.” You had expected perhaps a valuable piece of jewelry or an heirloom, not a doll. William seems to catch on quickly. “I always liked playing with dolls. But my mother loved them even more.” He sighs wistfully. “I remember she had a special doll, one she always kept nearby. I wonder…if I show it to her, will she remember? Will she become her old self again…?”</p><p class='basic right'>Each investigator gains 1 clue (from the token pool). For the rest of the scenario, the Little Sylvie story asset gains “{'{'}action{'}'}: Take control of Little Sylvie.” The investigator who controls Little Sylvie may trigger this codex again.</p>",
-      "day2Argument": "<p>_If it is Day 2 and both William Hemlock and Judith Park are at the same location:_</p><p>“Finally,” William says as you enter the room where Judith stands, arms crossed. “Where have you been? I hired you because I needed your help, not to stomp around my childhood home brooding.” The two square off, tension thick in the air…</p><p class='basic right'>Proceed to _Codex Σ: The Argument_.</p>",
-      "day2Otherwise": "<p>_Otherwise, if it is Day 2:_</p><p>William paces back and forth, wincing at every creak of the old house. You ask him if everything is ok, eliciting a deep sigh from the melancholy heir. “Oh, yes, everything is jake. Judith has run off and left me here alone, I can’t find my mother’s doll anywhere, and my childhood home is crumbling before my very eyes,” he says bitterly. “Help me find Judith, won’t you? That bearcat is supposed to be protecting me and helping me clean this place up.” He follows you close behind, eyes darting from shadow to shadow as the house growls angrily.</p><p class='basic right'>Take control of William Hemlock. You may trigger this codex again if both William Hemlock and Judith Park are at the same location.</p>"
+      "day1FoundSylvie": "<p>_如果是白天1且一位调查员操控着Little Sylvie剧情支援：_</p><p>“等等！那个娃娃——她在那里！”William伸手去拿娃娃，泪水在眼眶中打转。他凝视着娃娃空洞的眼睛，笑容温柔而怀旧。“我母亲一直很喜欢这个。人们说它长得像她。”你问William，既然他找到了它，打算怎么做。“嗯，这只是个娃娃，但……它也是个象征，”他解释道。“我传承的象征。我来自哪里。如果我能让我母亲想起来……也许我们可以重建。重新开始我们的传承。”他热情地握着你的手。“谢谢你找到这个。我真的很感激。”</p><p class='basic right'>取得_William Hemlock_的操控权。记住你“找到了_Little Sylvie_”。提升_William Hemlock_的关系等级。每位调查员获得1点额外经验。</p>",
+      "day1Otherwise": "<p>_否则，如果是白天1：_</p><p>你问William，他的老家里有什么东西需要留意的。“这座房子里满是旧时的家族小饰品和贵重物品。我特别想找到其中一个，一个旧娃娃。”你原本期待的是某种贵重的珠宝或传家宝，而不是一个娃娃。William似乎很快明白了。“我一直喜欢玩娃娃。但我母亲更喜欢。”他怅然若失地说道。“我记得她有一个特别的娃娃，她总是把它放在身边。我想……如果我把它给她看，她会想起来吗？她会变回原来的自己吗……？”</p><p class='basic right'>每位调查员获得1个线索（从标记池中）。在本场景剩余时间内，_Little Sylvie_剧情支援获得“{'{'}action{'}'}：取得_Little Sylvie_的操控权。”操控_Little Sylvie_的调查员可以再次触发此法典。</p>",
+      "day2Argument": "<p>_如果是白天2且_William Hemlock_和_Judith Park_都在同一地点：_</p><p>“终于，”当你走进Judith双臂交叉站立的房间时，William说道。“你们去哪儿了？我雇用你们是因为我需要帮助，不是让你们在我童年家里闷闷不乐地踱来踱去。”两人对峙着，空气中弥漫着紧张的气氛……</p><p class='basic right'>前往_法典Σ：The Argument_。</p>",
+      "day2Otherwise": "<p>_否则，如果是白天2：_</p><p>William来回踱步，每听到老房子的吱嘎声就皱一下眉头。你问他是否一切都好，这位忧郁的继承人深深叹了口气。“哦，是啊，一切都很好。Judith跑掉了，把我一个人留在这里，我到处都找不到我母亲的娃娃，而我的童年家园正在我眼前崩塌，”他苦涩地说道。“帮我找到Judith，好吗？那个厉害角色本该保护我并帮我清理这个地方。”他紧紧跟在你身后，眼睛在阴影之间来回扫视，房子愤怒地低吼着。</p><p class='basic right'>取得_William Hemlock_的操控权。如果_William Hemlock_和_Judith Park_都在同一地点，你可以再次触发此法典。</p>"
     },
     "gideon": {
       "title": "{'{'}codex{'}'} 法典 6: Gideon Mizrah",
-      "helping": "<p>_If “you are helping Gideon”:_</p><p>You pull an old, yellowed map from a book and hold it up to Gideon. “Yes!” He exclaims, taking it from your hands and looking it over. “This is exactly what I was looking for. Thankee kindly!”</p><p class='basic right'>Increase Gideon Mizrah’s Relationship Level. Each investigator earns 1 bonus experience.</p>",
-      "otherwise": "<p>_Otherwise:_</p><p>Gideon barely looks up from a musty book as you approach. “I don’t suppose ye’ve ever heard the story of the _Delilah_?” You tell him no, but you think you’re about to. He laughs. “The Delilah was a fishing vessel that mapped this island years ago.” He grabs another book as he rambles on about not only the Delilah, but also three other tangential stories. At length, you glean that the old man is looking for a map somewhere in the parlor.</p><p class='basic right'>You may cancel the next predation that would take place. Remember “you are helping Gideon.” An investigator may trigger this codex again.</p>"
+      "helping": "<p>_如果“你正在帮助Gideon”：_</p><p>你从一本书中抽出一张泛黄的老地图，举到Gideon面前。“对！”他惊呼道，从你手中接过地图仔细端详。“这正是我一直在找的。太感谢了！”</p><p class='basic right'>提升_Gideon Mizrah_的关系等级。每位调查员获得1点额外经验。</p>",
+      "otherwise": "<p>_否则：_</p><p>当你走近时，Gideon几乎没有从一本发霉的书中抬起头来。“我猜你们从没听说过_Delilah_的故事吧？”你告诉他没有，但你觉得你马上就要听到了。他笑道。“Delilah是一艘多年前绘制这座岛屿地图的渔船。”他抓起另一本书，滔滔不绝地讲起了Delilah，以及另外三个离题的故事。最后，你得知这位老人正在客厅里寻找一张地图。</p><p class='basic right'>你可以取消下一次将要发生的掠食。记住“你正在帮助Gideon”。一位调查员可以再次触发此法典。</p>"
     },
     "judith": {
       "title": "{'{'}codex{'}'} 法典 7: Judith Park",
-      "day2Argument": "<p>_If it is Day 2 and both William Hemlock and Judith Park are at the same location:_</p><p>“There you are,” Judith struts to where William stands daydreaming. He snaps out of his reverie as she approaches, finger pointed at his chest. “You said this place had a rat problem, not…not _this_,” she says, gesturing vaguely. The two square off, tension thick in the air…</p><p class='basic right'>Proceed to _Codex Σ: The Argument_.</p>",
-      "day2Otherwise": "<p>_Otherwise, if it is Day 2:_</p><p>Judith rolls her eyes as you ask her what she’s doing here. “William was here yesterday, but he got creeped out, so he asked me to come with him today to babysit him. Then he ran upstairs to ‘ponder his legacy’ and ‘ruminate upon his forebears’ or whatever nonsense.” She shakes her head. “Look, between you and me, this place is a wreck. Let’s find William, I’ll talk to him, and leave this place to rot. You with me?”</p><p class='basic right'>Take control of Judith Park. You may trigger this codex again if both William Hemlock and Judith Park are at the same location.</p>",
-      "day3": "<p>_If it is Day 3:_</p><p>“Rats. ‘Rats,’ he said!” Judith scoffs. “Rats, my ass…” she trails off into grumbles, then faces you with a stern expression. “This place is a cesspool. There’s something in the walls that I swear is following me.” Any fear within her seems to have settled into anger. “It’s no wonder he didn’t want to come back with me today. There’s no ‘legacy’ here. Just a bunch of ugly furniture, and whatever creature has taken up residence.” You ask what she thinks should be done. “It’s too dangerous to be left alone as it is.” She may be right—it would surely upset William, but left as is, this house is a danger to him and the rest of Hemlock Isle.</p><p class='basic right'>Take control of Judith Park. Remember that “Judith is remodeling.”</p>"
+      "day2Argument": "<p>_如果是白天2且_William Hemlock_和_Judith Park_都在同一地点：_</p><p>“你在这儿啊，”Judith趾高气扬地走到William正在白日做梦的地方。当她走近，手指着他的胸口时，他才从幻想中惊醒过来。“你说这地方有老鼠问题，不是……不是_this_，”她含糊地比划着说道。两人对峙着，空气中弥漫着紧张的气氛……</p><p class='basic right'>前往_法典Σ：The Argument_。</p>",
+      "day2Otherwise": "<p>_否则，如果是白天2：_</p><p>当你问她在这里做什么时，Judith翻了个白眼。“William昨天来过这里，但他被吓坏了，所以他让我今天跟他一起来照看他。然后他跑上楼去‘沉思他的传承’和‘反思他的祖先’之类的鬼话。”她摇了摇头。“听着，咱们私底下说，这地方就是个废墟。我们找到William，我跟他说两句，然后让这地方烂掉。你跟我一起吗？”</p><p class='basic right'>取得_Judith Park_的操控权。如果_William Hemlock_和_Judith Park_都在同一地点，你可以再次触发此法典。</p>",
+      "day3": "<p>_如果是白天3：_</p><p>“老鼠。‘老鼠’，他说！”Judith嗤之以鼻。“老鼠，我的……”她嘟囔着，然后板着脸面对你。“这地方是个粪坑。墙里有什么东西，我发誓它在跟踪我。”她内心的任何恐惧似乎都已化为愤怒。“难怪他今天不想跟我回来。这里没有什么‘传承’。只有一堆丑陋的家具，以及不管什么盘踞在这里的生物。”你问她认为应该怎么做。“照这样下去太危险了，不能放任不管。”她也许是对的——这肯定会惹恼William，但放任不管的话，这座房子对他和铁杉岛的其他人都是个威胁。</p><p class='basic right'>取得_Judith Park_的操控权。记住“Judith is remodeling。”</p>"
     },
     "theo": {
       "title": "{'{'}codex{'}'} 法典 8: Theo Peters",
-      "body": "<p>“No no no no no!” You hear Theo’s scream long before you see the young man running down the hallway. He barrels into you, nearly knocking you over. “Woah. I thought you were—” he looks over his shoulder. The hallway is dead silent. “You look like you might need some protection. Well, don’t worry. I can, uh. Protect you,” he puts on a fake swagger as he helps you to your feet.</p><p class='basic right'>Take control of Theo Peters.</p>"
+      "body": "<p>“不不不不不！”你还没看到那个年轻人从走廊跑下来，就先听到了Theo的尖叫。他撞在你身上，差点把你撞倒。“哇。我以为你是——”他回头看了一眼。走廊里死一般的寂静。“你看起来可能需要一些保护。嗯，别担心。我，呃。可以保护你，”他装出一副趾高气扬的样子，一边扶你站起来。</p><p class='basic right'>取得_Theo Peters_的操控权。</p>"
     },
     "marquez": {
       "title": "{'{'}codex{'}'} 法典 Θ: Dr. Rosa Marquez",
-      "body": "<p>“I hate all of this,” Dr. Marquez inspects a bookshelf. “Earlier, I was in the library and it came alive. There’s something almost…reanimating the dead wood. I’d say it was impossible, but nothing feels impossible anymore,” she laughs emptily.</p><p class='basic right'>Draw 3 cards. Choose an enemy-location in play and deal it 1 damage.</p>"
+      "body": "<p>“我讨厌这一切，”Marquez博士检查着书架。“早些时候，我在图书馆里，它活过来了。有什么东西几乎……在复活死木头。我想说这不可能，但现在已经没有什么是不可能的了，”她空洞地笑道。</p><p class='basic right'>抽取3张卡牌。选择一个在场的敌人-地点并对其造成1点伤害。</p>"
     },
     "argument1": {
       "title": "{'{'}codex{'}'} 法典 Σ: The Argument",
-      "body": "<p>_The Argument 1_: “Look, William, this place is a dump. There’s junk everywhere. It’s filthy, it’s rundown, and whatever is living in the walls, it sure as hell isn’t rats,” Judith explains.</p><p>William scowls. “This ‘dump’ is my childhood home. My family’s enduring legacy.”</p><p>“If this was my family’s legacy, I’d change my name. Someone needs to tear this place down,” Judith retorts.</p><p>“I am _not_ tearing this house down!” William shouts. “That is absolutely unconscionable!” The two continue arguing, getting more and more heated, until you realize this argument won’t resolve itself on its own. You step in, voicing your thoughts…</p><p class='basic right'>The investigator resolving this codex must decide (choose one).</p>"
+      "body": "<p>_The Argument 1_：“听着，William，这地方是个垃圾场。到处都是破烂。又脏又破败，而且住在墙里的东西，它绝对不是老鼠，”Judith解释道。</p><p>William怒目而视。“这个‘垃圾场’是我的童年家园。我家族持久的传承。”</p><p>“如果这是我的家族传承，我会改名字。得有人把这地方拆了，”Judith反驳道。</p><p>“我_not_要拆这座房子！”William喊道。“这绝对不可理喻！”两人继续争吵，越来越激烈，直到你意识到这场争吵不会自行解决。你介入其中，说出了你的想法……</p><p class='basic right'>解决此法典的调查员必须做出决定（选择一项）。</p>"
     },
     "argument2": {
       "title": "{'{'}codex{'}'} The Argument 2",
-      "body": "<p>_The Argument 2_: William’s gaze snaps to you, eyes pleading. Maybe he’s finally realized the truth. Perhaps he doesn’t care. “Alright, then,” he almost whispers. “Do as you will. The legacy of the Hemlocks is in tatters, and nobody seems to care. Why should you?” He departs, head hung low.</p><p class='basic right'>Remove William Hemlock from the game. Each investigator may draw 1 card. Increase Judith Park’s Relationship Level. Each investigator earns 1 bonus experience.</p>"
+      "body": "<p>_The Argument 2_：William的目光猛然转向你，眼中带着恳求。也许他终于意识到了真相。也许他不在乎了。“好吧，那么，”他几乎是低声说道。“随你便。Hemlock家族的传承已经支离破碎，似乎没人在乎。你为什么要在乎呢？”他垂着头离开了。</p><p class='basic right'>将_William Hemlock_从游戏中移除。每位调查员可以抽取1张卡牌。提升_Judith Park_的关系等级。每位调查员获得1点额外经验。</p>"
     },
     "argument3": {
       "title": "{'{'}codex{'}'} The Argument 3",
-      "body": "<p>_The Argument 3_: Judith glares at you. “Really? You too?” She rubs her eyes and swears under her breath. “Fine. Hold the whole festival here for all I care. But don’t come asking me for help when the place falls down. Or worse.” She gathers her things and makes for the door.</p><p class='basic right'>Remove Judith Park from the game. Each investigator may draw 1 card. Increase William Hemlock’s Relationship Level. Each investigator earns 1 bonus experience.</p>"
+      "body": "<p>_The Argument 3_：Judith怒视着你。“真的吗？你也这样？”她揉了揉眼睛，低声咒骂。“好吧。随你们在这里举办整个节日。但等这地方塌了，或者更糟的时候，别来找我帮忙。”她收拾好东西，朝门口走去。</p><p class='basic right'>将_Judith Park_从游戏中移除。每位调查员可以抽取1张卡牌。提升_William Hemlock_的关系等级。每位调查员获得1点额外经验。</p>"
     },
     "xp": {
-      "bonus": "Bonus experience"
+      "bonus": "额外经验"
     }
   }
 }

@@ -1,146 +1,146 @@
 {
   "interlude1": {
     "part1": {
-      "title": "Interlude I: Puzzle Pieces",
-      "body": "<p>You have no idea who this woman is or how she knows you, yet she seems comfortable and familiar with you. You strain your memory trying to think of how you might have met, but it’s no use. You’re certain she is a complete stranger. Having woken up in a cold, wet prison with no memories, you aren’t feeling very sociable. Your fear and distrust must show, because the woman backs off and narrows her eyes. “What is it? What’s wrong?”</p><p>You respond by asking the woman if you know her. “You truly don’t remember? Well, that’s going to complicate things. What do you recall? Do you remember anything?”</p><p>You relate to the woman the flashes of recollection that you experienced earlier…</p>"
+      "title": "幕间 I：拼图碎片",
+      "body": "<p>你完全不知道这个女人是谁，也不明白她为何认识你，但她看起来对你既自在又熟悉。你拼命回想自己可能在何时见过她，但徒劳无功。你确信她完全是个陌生人。你在一处冰冷潮湿的监狱中醒来，毫无记忆，此刻毫无社交的心情。你的恐惧与不信任一定写在了脸上，因为那个女人退后一步，眯起眼睛。“怎么了？出什么事了？”</p><p>你反问那女人你是否认识她。“你真的不记得了？唉，这下事情就复杂了。你记得什么？你什么都想不起来吗？”</p><p>你向她讲述你早前经历的记忆闪回……</p>"
     },
     "aMeetingWithThomasDawson": {
-      "title": "If a meeting with Thomas Dawson is listed under “Memories Recovered”:",
-      "body": "<p>You put two and two together and ask if the woman is Miss Harper. “Ah, so you do remember me?” she asks with a playful smirk, but you shake your head in response and explain that you only remember being hired by a man named Thomas Dawson to find her. “But that was…oh. You have forgotten a lot, haven’t you? Speaking of Dawson, where is he? Did you see him down there?”</p><p>Your thoughts turn to the twisted, mangled face that triggered your flashback. Agent Harper’s expression turns dour as she watches your eyes. “…I see. I wish he hadn’t come to this forsaken town. Those brutes are going to pay for this.” You ask who she thinks is responsible for Dawson’s death, and she raises her eyebrows in response. “Right, you don’t remember. As far as I know, the last time anybody saw either of you was just before you visited the Esoteric Order of Dagon. Draw your own conclusions.”</p>"
+      "title": "如果在“找回的记忆”下列出了“与托马斯·道森的会面”：",
+      "body": "<p>你灵光一闪，问那女人是不是哈珀小姐。“啊，所以你的确记得我？”她带着一丝玩味的笑容问道，但你摇了摇头，解释说只记得被一个名叫托马斯·道森的人雇佣来寻找她。“但那是……哦。你忘了很多东西，不是吗？说到道森，他在哪？你在下面看到他了吗？”</p><p>你的思绪转向那张扭曲、残缺的脸，正是它触发了你的记忆闪回。哈珀特工注视着你的眼睛，表情变得阴沉。“……我明白了。我真希望他没来过这个被遗弃的小镇。那些畜生会为这件事付出代价的。”你问她认为谁该为道森的死负责，她挑了挑眉作为回应。“是啊，你不记得了。据我所知，最后一次有人见到你们俩，就是在你们进入达贡密教之前。你自己得出结论吧。”</p>"
     },
     "noMemoriesRecovered": {
-      "title": "If nothing is listed under “Memories Recovered”:",
-      "body": "<p>You shake your head. You remember nothing. “That’s going to make this difficult,” the woman says with a sigh. “All right. Well, I’ll tell you what I know. I am Agent Elina Harper. My understanding is that you were hired by my boss, Agent Thomas Dawson, thanks to your deeper understanding of…well, of things that don’t really make sense to the rest of us.” You ask what task you were hired to perform, and the woman smirks. “You were hired to find me, actually. The Order wasn’t all too happy about that. It’s a bit of a long story. Let’s get out of here first, and then I can catch you up on all that.”</p>"
+      "title": "如果在“找回的记忆”下什么也没有列出：",
+      "body": "<p>你摇了摇头。你什么都不记得。“这让事情变得困难了，”那女人叹了口气说道。“好吧。那我就把我知道的告诉你。我是艾莉娜·哈珀特工。据我所知，你被我的上司托马斯·道森特工雇佣了，因为你对……呃，对那些我们常人无法理解的东西有着更深刻的理解。”你问她你被雇佣来执行什么任务，那女人露出了得意的笑容。“实际上，你被雇来寻找我。密教对此可不怎么高兴。说来话长。我们先离开这里，然后我再把一切都告诉你。”</p>"
     },
     "aBattleWithAHorrifyingDevil": {
-      "title": "If a battle with a horrifying devil is listed under “Memories Recovered”:",
-      "body": "<p>You tell Agent Harper about your battle with some kind of aquatic creature. “Devil Reef,” she says, shuddering. “Whatever is going on in this town, Devil Reef is at the heart of it. Let’s hope we don’t have to head back that way anytime soon…and let’s hope that thing stays dead.”</p>"
+      "title": "如果在“找回的记忆”下列出了“与可怕恶魔的战斗”：",
+      "body": "<p>你告诉哈珀特工，你曾与某种水生生物战斗。“魔鬼礁石，”她颤抖着说。“不管这个小镇正在发生什么，魔鬼礁石都是核心。希望我们不必在短期内再返回那里……也希望那东西已经死了。”</p>"
     },
     "aDecisionToStickTogether": {
-      "title": "If a decision to stick together is listed under “Memories Recovered”:",
-      "body": "<p>“So you and Dawson were looking for me together, then? Interesting.” She considers this for a moment. “I guess even the extraordinary Captain Dawson can be rattled from time to time. It’s somewhat gratifying to know he cared that much about finding me. Still…” her gaze wanders toward the horizon. “All right, Dawson. I’ll make sure you didn’t die in vain. I’ll burn this whole town to the ground if I have to.”</p>"
+      "title": "如果在“找回的记忆”下列出了“决定团结一致”：",
+      "body": "<p>“所以你和道森是一起来找我的？有意思。”她沉思了片刻。“我猜即使是非凡的道森队长，偶尔也会感到不安。知道他如此关心找到我，多少让人有些欣慰。不过……”她的目光移向地平线。“好吧，道森。我绝不会让你的死白费。如果有必要，我会把整座小镇烧成灰烬。”</p>"
     },
     "anEncounterWithASecretCult": {
-      "title": "If an encounter with a secret cult is listed under “Memories Recovered”:",
-      "body": "<p>You describe your memory from inside some kind of cult headquarters. “Sounds like that must have taken place inside the Esoteric Order of Dagon building on the north side of town,” Agent Harper reasons. “That organization is vile: I just know it. I have no evidence to bring back, though, and it sounds like you’ve forgotten everything you learned.” She curses under her breath.</p>"
+      "title": "如果在“找回的记忆”下列出了“与秘密邪教的遭遇”：",
+      "body": "<p>你描述了你从某个邪教总部内部得来的记忆。“听起来那一定发生在小镇北边达贡密教的建筑里，”哈珀特工推断道。“那个组织很邪恶：我就是知道。不过，我没有任何证据可以带回去，而且听起来你已经把学到的所有东西都忘了。”她低声咒骂了一句。</p>"
     },
     "part2": {
-      "title": "Interlude I: Puzzle Pieces",
-      "body": "<p>You point to the strange, crimson horizon behind Agent Harper and note aloud the alignment of the sun and the moon. “That began just after you and Agent Dawson entered the Order’s headquarters,” she explains. “That was almost three days ago. I have no idea what it means, but I can’t imagine it is anything good. All of Innsmouth’s been locked tight lately. Not a soul in sight. You’re lucky I figured out where to look for you.”</p><p>Your mind reels. The last thing you remember before waking up in that dank pit was enjoying a pleasant late-summer’s eve in Arkham. Now you’re in another town altogether, and your memory is filled with gaping holes. You wonder aloud what the date is, and Agent Harper replies: “It’s the twenty-fourth of September. I don’t know when exactly you arrived in Innsmouth or how much of your memory is missing. Isn’t there anything else you remember? Anything at all?”</p><p>The water sloshes against your feet as you struggle to remember. In minutes, the tide has risen several inches, and there’s no sign of it slowing down. You fix your gaze on the woman who stands before you—her weary eyes, her disheveled clothes, the red marks on her wrists—and something triggers in your recollection.</p><p>“Wake up. We’re almost there.” The memory lurks at the precipice of your consciousness, threatening to draw you into the darkness. “Hey. Wake up, I said.” You clutch your forehead as searing pain bounces throughout your skull. “Wake up, dammit!”</p><p>Darkness pulls at the edges of your vision. More memories come flooding back…</p>"
+      "title": "幕间 I：拼图碎片",
+      "body": "<p>你指向哈珀特工身后那片奇异的深红色地平线，大声指出太阳与月亮的对齐。“那就在你和道森特工进入密教总部之后开始的，”她解释道。“那是差不多三天前的事了。我不知道这意味着什么，但我无法想象这会是什么好事。最近整个印斯茅斯都封锁得严严实实。一个人影都看不到。你能找到这里算你幸运。”</p><p>你的头脑一片混乱。在从那处潮湿的深坑中醒来之前，你最后记得的是在阿卡姆享受一个愉快的夏末夜晚。现在你身处另一个小镇，而且你的记忆里满是巨大的空洞。你大声问今天是几号，哈珀特工回答：“今天是九月二十四日。我不知道你具体是什么时候到达印斯茅斯的，也不清楚你丢失了多少记忆。你难道什么都不记得了吗？哪怕一点点？”</p><p>海水拍打着你的双脚，你拼命回忆。几分钟内，潮水已经上涨了好几英寸，而且丝毫没有减缓的迹象。你凝视着站在你面前的女人——她疲惫的双眼、凌乱的衣服、手腕上的红色痕迹——有什么东西触发了你的记忆。</p><p>“醒醒。我们快到了。”那段记忆潜伏在你意识的边缘，威胁着要把你拖入黑暗。“嘿。我说，醒醒。”你捂住额头，剧烈的疼痛在你的头颅中回荡。“该死的，醒醒！”</p><p>黑暗拉扯着你视野的边缘。更多的记忆如潮水般涌回……</p>"
     },
     "xp": {
-      "aMeetingWithThomasDawson": "A meeting with Thomas Dawson",
-      "aBattleWithAHorrifyingDevil": "A battle with a horrifying devil",
-      "aDecisionToStickTogether": "A decision to stick together",
-      "anEncounterWithASecretCult": "An encounter with a secret cult"
+      "aMeetingWithThomasDawson": "与托马斯·道森的会面",
+      "aBattleWithAHorrifyingDevil": "与可怕恶魔的战斗",
+      "aDecisionToStickTogether": "决定团结一致",
+      "anEncounterWithASecretCult": "与秘密邪教的遭遇"
     }
   },
   "interlude2": {
     "theSyzygy1": {
-      "title": "The Syzygy 1",
-      "body": "<p><b>The Syzygy 1:</b> Light flashes in your mind. Shadows drown your thoughts as the memory fades. You are lying once again on the rocky beach off the coast, your skull pounding in agony. Agent Harper leans over you with worry etched in her brow. “Hey! Hey, you finally awake?”</p><p>You sit up, your muscles aching. It looks like the tide rose several more inches while you were out. The cold water laps at your ankles and soaks into your shoes. “What happened?” she says. “What did you see?”</p>"
+      "title": "朔望 1",
+      "body": "<p><b>朔望 1：</b>光芒在你的脑海中闪过。阴影淹没你的思绪，记忆随之淡去。你再次躺在海岸边的岩石沙滩上，头颅因剧痛而抽痛。哈珀特工俯身看着你，眉间刻满了担忧。“嘿！嘿，你终于醒了？”</p><p>你坐起身，肌肉酸痛。看起来在你昏迷期间，潮水又上涨了好几英寸。冰冷的海水拍打着你的脚踝，浸透了你的鞋子。“发生了什么事？”她问道。“你看到了什么？”</p>"
     },
     "theSyzygy2": {
-      "title": "The Syzygy 2",
-      "body": "<p><b>The Syzygy 2:</b> You tell Harper you remember your mission to find her, but that after a week of searching, you hadn’t been able to do so. The last thing you remember was somebody slipping a notebook under your hotel room door with some information regarding an organization called the “Esoteric Order of Dagon.”</p><p>“Oh. Yeah, that was me. Sorry I couldn’t stick around and chat, but I had some other business to attend to,” she explains. She tells you that after several days in captivity, she finally managed to get the upper hand against her captor and free herself, but she was injured in the process. As if to prove her story, she opens her trenchcoat, and you see dark bloodstains seeping through her button-up shirt. Several bandages peek out beneath the fabric. “Just barely missed my kidney. Lucky me, eh?”</p><p>You complain that you were wasting your time searching high and low for her, and she scoffs. “Hardly! You learned more in one week than I did in two. I knew that you were onto something, and I wanted to help out, but I was still being followed. So I dropped off the one solid bit of research I’d found and laid low for a while. It was you who did the rest, really.” Sadly, you remember nothing of “the rest.”</p>"
+      "title": "朔望 2",
+      "body": "<p><b>朔望 2：</b>你告诉哈珀，你记得寻找她的任务，但经过一周的搜寻，你一无所获。你最后记得的是有人从酒店房门下塞进一本笔记本，里面记载着关于一个名为“达贡密教”的组织的信息。</p><p>“哦。对，那是我。抱歉我没法留下来聊天，但我还有其他事情要处理，”她解释道。她告诉你，在被囚禁了几天之后，她终于设法占据上风，摆脱了绑架者，但在此过程中受了伤。仿佛为了证明她的话，她敞开风衣，你看到深色的血迹渗透了她的衬衫。几块绷带从布料下露出。“差一点就伤到肾了。算我命大，是吧？”</p><p>你抱怨说自己浪费了那么多时间到处找她，她却不屑一顾。“才不是！你一周之内了解到的东西比我两周还多。我知道你在追查什么，我也想帮忙，但我当时还在被人跟踪。所以我放下了唯一找到的那点可靠研究，然后躲了一阵子。剩下的其实都是你做的，真的。”遗憾的是，你对“剩下的”部分毫无记忆。</p>"
     },
     "theSyzygy3": {
-      "title": "The Syzygy 3",
-      "body": "<p><b>The Syzygy 3:</b> You tell Harper you remember your mission to find her and the interrogation of her kidnapper. She grins. “Thanks again for that, by the way. I really did have things under control, though,” she jokes. “Do you remember anything after that?”</p><p>You shake your head. The last thing you remember was the mention of an organization called the “Esoteric Order of Dagon.”</p><p>Harper mutters a curse under her breath. “That’s unfortunate. But amnesia or not, at least I know I can trust you. Whether you remember it or not, you’ve come through for me in the past.”</p>"
+      "title": "朔望 3",
+      "body": "<p><b>朔望 3：</b>你告诉哈珀，你记得寻找她的任务，以及审问她绑架者的经过。她咧嘴一笑。“顺便再说一次谢谢。不过我当时确实已经掌控了局面，”她开玩笑道。“那之后你还记得什么吗？”</p><p>你摇了摇头。你最后记得的是提到一个名为“达贡密教”的组织。</p><p>哈珀低声咒骂了一句。“真不走运。但不管有没有失忆，至少我知道我可以信任你。无论你是否记得，你过去都为我挺身而出过。”</p>"
     },
     "theSyzygy4": {
-      "title": "The Syzygy 4",
-      "body": "<p><b>The Syzygy 4:</b> “Don’t worry,” she says, “I’ll catch you up. There’s a lot you still don’t remember.” Just then, a resounding crash of thunder echoes on the eastern horizon, and a powerful wave smashes against the jetties. The sky is a deep crimson red behind blackening storm clouds that swirl around the sun and the moon. The celestial bodies hang together in perfect alignment. “That can’t be good.” Harper’s lips turn rigid with concern. “Okay, new plan. Let’s get back to Innsmouth. I’ll explain what I know along the way.”</p>"
+      "title": "朔望 4",
+      "body": "<p><b>朔望 4：</b>“别担心，”她说，“我会把你没记住的都补上。还有很多你仍然不记得的东西。”就在此时，一声震耳欲聋的雷鸣在东边地平线上回响，一道巨浪猛击防波堤。天空一片深红，黑色的风暴云在太阳和月亮周围盘旋。天体悬挂在完美的对齐位置。“这可不是什么好兆头。”哈珀的嘴唇因担忧而变得紧绷。“好吧，新计划。我们回印斯茅斯去。路上我会把我知道的都解释给你听。”</p>"
     }
   },
   "interlude3": {
     "beneathTheWaves1": {
-      "title": "Beneath the Waves 1",
-      "body": "<p>You bounce through your memories, struggling to return to the present. You remember a dark cell. A knife at your throat. A man with wide, unblinking eyes, wearing a long hooded robe. “Oceiros,” another voice calls, “these ones were found in Dagon’s lair as well. We believe they were the ones snooping around Devil Reef.”</p><p>Oceiros nods. The knife at your throat digs deeper. “Take what they have stolen to the lighthouse at once,” he commands. “It is time to begin our great work. None will disrupt the Order’s business ever again.”</p><p>Your mind snaps back to the present. The rumbling of an automobile engine grows as your senses return. Agent Harper grips your shoulder and peers into your eyes. “Another vision,” she utters with a hint of surprise. “Do you remember something? What was it?”</p><p>You shake the ache from your pounding skull and ask Harper if the name Oceiros means anything. “Oceiros Marsh? He’s the keeper of the old lighthouse on Falcon Point,” she replies. “Why? What did you see?”</p>"
+      "title": "波涛之下 1",
+      "body": "<p>你在记忆中颠簸，挣扎着回到现实。你记得一间黑暗的牢房。一把刀抵在你的喉咙上。一个双眼圆睁、一眨不眨的男人，穿着长长的带帽长袍。“奥西罗斯，”另一个声音喊道，“这些人也是在达贡的巢穴里发现的。我们相信他们就是在魔鬼礁石附近窥探的那些人。”</p><p>奥西罗斯点了点头。抵在你喉咙上的刀又深了一分。“把他们偷走的东西立刻送到灯塔去，”他命令道。“是时候开始我们的伟大工程了。再也不会有人扰乱密教的事务了。”</p><p>你的思绪猛然回到现实。随着你的感官恢复，汽车引擎的轰鸣声越来越响。哈珀特工抓住你的肩膀，凝视着你的眼睛。“又一个幻象，”她带着一丝惊讶说道。“你想起什么了吗？是什么？”</p><p>你摇了摇抽痛的头颅，问哈珀“奥西罗斯”这个名字是否意味着什么。“奥西罗斯·马什？他是猎鹰岬那座旧灯塔的看守人，”她回答。“怎么了？你看到了什么？”</p>"
     },
-    "purpleKey": "<p>You describe the idol found in the undersea grotto. Agent Harper nods along with you. “I remember seeing something like that in some of the notes I found while you were off investigating the reef. It depicts some kind of ancient deity—something those vile creatures worship.” Her voice lowers to little more than a whisper. “Something I suspect is no myth.” You ask where the idol is now, and she shakes her head. “I suspect it was taken from you when you were thrown into that pit,” she replies.</p>",
-    "whiteKey": "<p>You recall the strange mantle you found submerged in the depths of Devil Reef. “Yes, I remember seeing that,” Harper says with a snap of her fingers. “One of the ‘priests’ in that accursed Esoteric Order of Dagon wore it when I first arrived in Innsmouth. It must have been taken to the lighthouse with the rest of your belongings when you were captured at the Order’s headquarters. If we’re lucky, it’ll still be there…”</p>",
-    "blackKey": "<p>You tell Agent Harper about the temple with the two statues you discovered within Devil Reef, and about the crown you stole. “That sounds like the ‘Headdress of Y’ha-nthlei’ I read about while I was researching the Order. I’m impressed you were able to make off with it. Whatever it is, it sounds pretty important to the Order. Although I still have no clue what ‘Y’ha-nthlei’ is.” You remark that you don’t have the crown anymore, and she nods. “It must have been taken from you and brought to the lighthouse with the rest of your things before you lost your memories,” she explains.</p>",
-    "noKeys": "<p>You struggle to remember anything of value beyond your initial exploration of the reef. You recall the uncanny creatures you fought, the various islands you explored, and the steadily rising tides, but no more. Secrets must be hidden in those reefs, but either you were unable to find them, or you simply don’t recall. Your head throbs with pain as you struggle to summon memories from the void within your mind. “That’s okay,” Agent Harper says, placing a hand on your shoulder. “We’ll figure this out together.”</p>",
-    "beneathTheWaves2": "<p>“It seems your memories are starting to return,” Agent Harper says with a tentative grin. “How do you feel?”</p><p>You struggle to find a reply that fits. Part of you is relieved to have your memories returning, but the rest of you wishes they hadn’t been so vivid. You wonder once more if you should simply take this opportunity to drive back to Arkham and never set foot in Innsmouth again. Then your gaze meets Harper’s, and you see the fierce resolve within her eyes. The same resolve that stirs in you.</p><p>You say nothing, but she seems to understand. “This must be a lot to take in. For now, let’s focus on getting to Falcon Point. If what you say is true, and Oceiros is part of the Esoteric Order of Dagon, there should be answers there.” She looks over her shoulder, peering into the western horizon. The sun dips just below the treeline, bathing the sky in deep scarlet. “Something tells me this isn’t over.”</p>",
+    "purpleKey": "<p>你描述了在海底洞穴中找到的偶像。哈珀特工随你一起点头。“我记得在你去调查礁石的时候，我在一些笔记里看到过类似的东西。它描绘的是某种古老的神祇——某种那些邪恶生物崇拜的东西。”她的声音压低到几乎耳语。“某种我怀疑并非神话的东西。”你问偶像现在在哪里，她摇了摇头。“我猜是在你被扔进那个深坑的时候，被人从你身上拿走了，”她回答。</p>",
+    "whiteKey": "<p>你回忆起在魔鬼礁石深处找到的奇怪斗篷。“对，我记得见过那个东西，”哈珀打了个响指说道。“在我第一次来到印斯茅斯的时候，那个该死的达贡密教里有一个‘祭司’就穿着它。你在密教总部被捕时，它一定是和你的其他物品一起被带到了灯塔。如果我们运气好的话，它应该还在那里……”</p>",
+    "blackKey": "<p>你告诉哈珀特工关于你在魔鬼礁石中发现的有两座雕像的神庙，以及你偷走的那顶头冠。“听起来就像我在研究密教时读到的‘伊哈·恩斯雷的头冠’。真佩服你能把它带走。不管它是什么，听起来对密教相当重要。虽然我还是不知道‘伊哈·恩斯雷’是什么。”你说那头冠已经不在你手里了，她点了点头。“一定是在你失去记忆之前，被人从你身上拿走，和你的其他东西一起带到了灯塔，”她解释道。</p>",
+    "noKeys": "<p>你拼命回忆，却想不起最初探索礁石之外任何有价值的东西。你记得你战斗过的那些诡异生物、你探索过的各个岛屿，以及不断上涨的潮水，但仅此而已。礁石之中一定隐藏着秘密，但要么是你没能找到它们，要么就是你根本想不起来。你的头颅随着痛苦的搏动而抽痛，你挣扎着从那片内心虚空召唤记忆。“没关系，”哈珀特工说着，把手放在你的肩上。“我们会一起搞清楚的。”</p>",
+    "beneathTheWaves2": "<p>“看来你的记忆开始恢复了，”哈珀特工带着试探性的笑容说道。“你感觉怎么样？”</p><p>你挣扎着找到一个合适的回答。你的一部分因记忆回归而松了一口气，但你的另一部分却希望那些记忆不要如此鲜明。你再次怀疑自己是否应该借此机会直接开车回阿卡姆，永远不再踏足印斯茅斯。然后你的目光与哈珀的相遇，你看到了她眼中强烈的决心。同样激荡在你内心的决心。</p><p>你什么也没说，但她似乎明白了。“这一定很难接受。现在，我们先专注于到达猎鹰岬。如果你说的是真的，而且奥西罗斯是达贡密教的一员，那么那里应该会有答案。”她回头望向西方地平线。太阳刚好沉到树线以下，将天空染成深红色。“有种直觉告诉我，这一切还没结束。”</p>",
     "xp": {
-      "purpleKey": "The idol was brough to the lighthouse.",
-      "whiteKey": "The mantle was brought to the lighthouse.",
-      "blackKey": "The headdress was brought to the lighthouse."
+      "purpleKey": "偶像被带到灯塔。",
+      "whiteKey": "斗篷被带到灯塔。",
+      "blackKey": "头冠被带到灯塔。"
     }
   },
   "interlude4": {
     "hiddenTruths": {
-      "title": "Interlude IV: Hidden Truths",
-      "body": "<p>As soon as your mind returned to the present, you began formulating your plan. A plan to enter the realm of the Deep Ones and end their conspiracy once and for all. “This is ridiculous, you know that, right?” Harper asks. You nod. Of course it’s ridiculous. You’ve spent the last two days on the run. Chased. Hunted. Tormented.</p><p>But you’ve also spent the last two days recovering the memories you’ve forgotten. And what you’ve seen is something you can’t possibly ignore. You have seen the deity the Esoteric Order of Dagon is named for, and you understand what the Order plans to do. The alignment of the celestial bodies in the sky, the steadily rising tides, the tumultuous, fluctuating weather, the creatures emerging from the deep, all of it is tied together. You have seen it. There will come a flood, a great disaster to wipe out humanity, so only the deep remains. The great city in the reef shall rise once more and become the beating heart of all life on Earth.</p><p>There are still gaps in your memory, but all this you know to be true. All of Innsmouth is consumed by this conspiracy. The Order controlled the town through its oaths and the secret wealth it hoarded from the deep. It was no wonder they treated outsiders like yourself with such scorn.</p><p>You give Harper a knowing glare. She sighs and nods. “I know. It’s the only way.” Together, the two of you plot your course. Abandoned ships still litter the harbor of Innsmouth. Under the cover of night, you must commandeer one of them, sail to Devil Reef, and descend once more into the antediluvian ruins in the depths below the forsaken islands. That is where the other entrance to the city lies. Y’ha-nthlei.</p><p>Your skin prickles with cold shivers as you utter the word aloud. Harper grimaces, though you can sense the determination behind her steely gaze. “I’m going to see this mission through, Dawson. For you.”</p><p>You lay out all of the information you’ve uncovered and the relics you’ve obtained despite the horrors arrayed against you. You know the way to Y’ha-nthlei is sealed tight. There must be a way to gain entrance. Perhaps you already have the answers you seek…</p>"
+      "title": "幕间 IV：隐藏的真相",
+      "body": "<p>你的思绪一回到现实，就开始制定计划。一个进入深潜者领域并彻底终结他们阴谋的计划。“这太荒谬了，你知道的，对吧？”哈珀问道。你点了点头。当然荒谬。你过去两天一直在逃亡。被追赶。被猎杀。被折磨。</p><p>但你也花了两天时间找回你遗忘的记忆。而你所见的一切是你不可能忽视的。你已经看到了达贡密教所命名的那位神祇，你也理解了密教计划做什么。天空中星辰的对齐、不断上涨的潮水、动荡变幻的天气、从深海中浮现的生物，所有这一切都联系在一起。你已经看到了。将有一场洪水，一场毁灭人类的大灾难，只留下深海。礁石中的伟大城市将再次升起，成为地球所有生命的跳动心脏。</p><p>你的记忆中仍有空白，但这一切你知道都是真实的。整个印斯茅斯都被这个阴谋吞噬。密教通过它的誓言和从深海中囤积的秘密财富控制了这个小镇。难怪他们对你这样的外来者如此轻蔑。</p><p>你给了哈珀一个心照不宣的凝视。她叹了口气，点了点头。“我知道。这是唯一的办法。”你们两人一起规划路线。废弃的船只仍然散布在印斯茅斯的港口中。趁着夜色，你们必须征用其中一艘，驶向魔鬼礁石，再次下降到那些被遗弃岛屿下方的远古遗迹中。那是通往城市的另一个入口。伊哈·恩斯雷。</p><p>当你大声说出这个词时，你的皮肤因寒意而刺痛。哈珀皱眉，尽管你能感受到她钢铁般目光背后的决心。“我会完成这个任务的，道森。为了你。”</p><p>你整理了你发现的所有信息，以及你在那些恐怖阻碍下获得的遗物。你知道通往伊哈·恩斯雷的道路被紧紧封住了。一定有什么方法可以进入。也许你已经拥有了你寻找的答案……</p>"
     },
-    "guardianDispatched": "<p>You study the trophy you found in the sacrificial pit in which you awoke several days ago—part of what was once the creature that you fought in Devil Reef. It wasn’t the same kind of creature as the “Deep Ones” that the Esoteric Order of Dagon worships, but you cannot help ruminating over the similarities between them. You recall that fish never cease growing as they age, and wonder if the same may be true for Deep Ones. Perhaps it was an ancient breed of Deep One—something so old, it grew enormous and twisted beyond imagination. If so, what was it doing in Devil Reef? Was it guarding Y’ha-nthlei? And if so, what does that bode for you? You decide to take the trophy with you, hoping it is important enough to aid in your mission…</p>",
-    "rightfulKeeper": "<p>You understand now the purpose of the relic you found in Devil Reef. It isn’t just an object of power. It is a badge—an heirloom of sorts, worn by the one who stands guard over the gateway to the Deep Ones’ city. You defeated the one groomed to be its next protector. Now the relic recognizes you as its rightful heir. Perhaps with this, you will be able to gain entrance into Y’ha-nthlei…</p>"
+    "guardianDispatched": "<p>你仔细研究几天前你在那个祭祀深坑中醒来时找到的战利品——它曾是你在魔鬼礁石战斗过的那个生物的一部分。它与达贡密教所崇拜的“深潜者”并非同一种生物，但你忍不住沉思它们之间的相似之处。你想起鱼类终生都在生长，并怀疑深潜者是否也是如此。也许它是一种古老的深潜者——某种古老到超乎想象、长得巨大而扭曲的存在。如果是这样，它在魔鬼礁石做什么？它在守护伊哈·恩斯雷吗？如果是这样，这对你意味着什么？你决定带上这个战利品，希望它足够重要，能够助你一臂之力……</p>",
+    "rightfulKeeper": "<p>你现在明白了你在魔鬼礁石找到的那个遗物的目的。它不仅仅是一件具有力量的物品。它是一枚徽章——一种传家宝，由守护深潜者城市入口的人佩戴。你击败了那个被培养成下一任守护者的人。现在，这件遗物认你为其正统继承人。也许有了它，你就能获准进入伊哈·恩斯雷……</p>"
   },
   "epilogue": {
-    "epilogue1":  {
-      "title": "Epilogue",
-      "body": "<p><b>Epilogue 1:</b> The drive home to Arkham is quiet. After everything you have been through, you would have thought the quiet to be a peaceful repreive…but you are alone with your thoughts—thoughts of Innsmouth, of Deep Ones, of enormous monsters dwelling in the depths beneath the waves. You find yourself checking your rearview mirror regularly, waiting to spot the headlights of pursuers who want you dead; the glowing, unblinking eyes of an aquatic horror in your back seat; or perhaps even the cold, dead glare of Thomas Dawson, mutated nearly beyond recognition. But you see nothing. Just an empty road.</p><p>You sigh and run through the events of the past few weeks once more. You believe you have a complete picture of what occurred, and yet you still feel like there is something missing. Another gap in your memories…</p>"
+    "epilogue1": {
+      "title": "尾声",
+      "body": "<p><b>尾声 1：</b>回阿卡姆的路程安静得可怕。在经历了这一切之后，你原以为这份安静会是一种宁静的解脱……但你只能与自己的想法独处——关于印斯茅斯、关于深潜者、关于潜伏在波涛之下的巨大怪物。你发现自己不时检查后视镜，等待着那些想置你于死地的追踪者的车灯；后座上一双水生恐怖生物的发光、不眨的眼睛；或者甚至托马斯·道森冰冷、死寂的凝视，他已变异得几乎无法辨认。但你什么也没看到。只有一条空荡的道路。</p><p>你叹了口气，再次回顾过去几周的事件。你相信自己已经掌握了所发生一切的完整画面，但你仍然感觉有什么东西缺失了。记忆中的另一道空白……</p>"
     },
     "epilogue2": {
-      "title": "Epilogue",
-      "body": "<p><b>Epilogue 2:</b> …you shake the feeling away. It doesn’t matter anymore. This whole ordeal is behind you now. Innsmouth, Dagon, Hydra, Y’ha-nthlei—just a terrible memory you wish you could forget, like all those other memories you lost. Your foot lies heavy on the accelerator. The faster you are away from this hellish place, the better.</p>"
+      "title": "尾声",
+      "body": "<p><b>尾声 2：</b>……你甩掉了那种感觉。这不再重要了。这整段折磨已经过去。印斯茅斯、达贡、海德拉、伊哈·恩斯雷——只是你希望能忘掉的可怕记忆，就像你丢失的其他那些记忆一样。你的脚重重踩在油门上。离这个地狱般的地方越远越好。</p>"
     },
     "flashback15": {
-      "title": "Flashback XV",
-      "body": "<p>You are back in Agent Dawson’s office in Boston. He has stepped out for only a brief moment in order to retrieve some documents for you to sign. Some kind of agreement not to speak of anything you might see or hear while working for the government, no doubt. Several minutes pass. You begin to wander throughout the office, examining the many books and maps Dawson has scattered around. Some are harmless enough—a medical textbook, a history of New England, a treatise on the anatomy of aquatic creatures throughout the Atlantic—but the volumes get stranger and stranger the more of his collection you examine.</p><p>Venturing nearer to Dawson’s side of the office, you notice that the many books, envelopes, and documents spread across the surface of his desk lie atop an unfolded map. You decide to chance a peek, hoping Dawson’s task will keep him from his office for a while longer. Pushing some of the objects in your way aside, you examine the map. It is an enormous nautical chart of the world’s oceans, marked in many spots with fresh black ink. A fountain pen lies nearby.</p><p>The marks that Dawson has made are curious, to say the least. There are over a dozen scattered across the seas. Some lie just off the coast of various continents, while others are in the middle of the ocean, their locations marked with wide, unfilled cirles to show that their exact coordinates unknown. Strange words are scribbled next to each. P’tha’wei in the north Atlantic, near Greenland. Yhe’nthalla in the south Atlantic, just off the coast of Africa. R’lyeh deep in the south Pacific. Th’all-iewa by Australia in the eastern Indian Ocean. And at least ten more, some marked with question marks—an indication that this record is incomplete. You gently push aside the book that lies atop North America and see one more just off the coast of Massachusetts. Y’ha-nthlei.</p><p>You slam on the brakes and screech to a halt as your mind pulls back to the present. No. It can’t be. Your heart twists into a knot as you realize the truth. No—!</p><p>Y’ha-nthlei was not the home of the Deep Ones. It was just one of many.</p>"
+      "title": "闪回 XV",
+      "body": "<p>你回到了道森特工在波士顿的办公室。他出去了一小会儿，去拿一些文件让你签字。毫无疑问，某种让你不要透露为政府工作期间可能看到或听到的任何东西的协议。几分钟过去了。你开始在办公室里四处走动，查看道森散落的许多书籍和地图。有些看起来无伤大雅——一本医学教科书、一本新英格兰历史、一本关于大西洋水生生物解剖学的专著——但你越是检查他的收藏，那些卷册就越发奇怪。</p><p>冒险走近道森办公桌的那一侧，你注意到桌面上散落的许多书籍、信封和文件都压在一张展开的地图上面。你决定冒险偷看一眼，希望道森的任务能让他在办公室外多待一会儿。把你面前的一些东西推到一边，你仔细查看那张地图。那是一张巨大的世界海洋航海图，在许多位置标有新鲜的黑色墨水痕迹。旁边放着一支钢笔。</p><p>道森所做的标记，至少可以说是令人好奇的。海洋中散布着十几个标记。有些位于各大洲的海岸附近，而有些在海洋中央，它们的位置用宽大的空心圆圈标记，表示其确切坐标未知。每个标记旁边都潦草地写着奇怪的文字。P’tha’wei 在北大西洋，靠近格陵兰。Yhe’nthalla 在南大西洋，就在非洲海岸外。R’lyeh 在南太平洋深处。Th’all-iewa 在澳大利亚附近的东印度洋。至少还有十个，有些标着问号——表明这份记录是不完整的。你轻轻推开压在北美洲上面的书，看到马萨诸塞州海岸附近还有一个。伊哈·恩斯雷。</p><p>你猛踩刹车，车子尖叫着停下，你的思绪被拉回现实。不。不可能。当你意识到真相时，你的心拧成了一个结。不——！</p><p>伊哈·恩斯雷并不是深潜者的家园。它只是众多中的一个。</p>"
     }
   },
   "memoriesRecovered": {
-    "aMeetingWithThomasDawson": "A Meeting with Thomas Dawson",
-    "aBattleWithAHorrifyingDevil": "A Battle with a Horrifying Devil",
-    "aDecisionToStickTogether": "A Decision to Stick Together",
-    "anEncounterWithASecretCult": "An Encounter with a Secret Cult",
-    "anIntervention": "An Intervention",
-    "aJailbreak": "A Jailbreak",
-    "aDealWithJoeSargent": "A Deal with Joe Sargent",
-    "aFollowedLead": "A Followed Lead",
-    "discoveryOfAStrangeIdol": "Discovery of a Strange Idol",
-    "discoveryOfAnUnholyMantle": "Discovery of an Unholy Mantle",
-    "discoveryOfAMysticalRelic": "Discovery of a Mystical Relic",
-    "aConversationWithMrMoore": "A Conversation with Mr. Moore",
-    "theLifecycleOfADeepOne": "The Lifecycle of a \"Deep One\"",
-    "aStingingBetrayal": "A Stinging Betrayal"
+    "aMeetingWithThomasDawson": "与托马斯·道森的会面",
+    "aBattleWithAHorrifyingDevil": "与可怕恶魔的战斗",
+    "aDecisionToStickTogether": "决定团结一致",
+    "anEncounterWithASecretCult": "与秘密邪教的遭遇",
+    "anIntervention": "一次干预",
+    "aJailbreak": "一次越狱",
+    "aDealWithJoeSargent": "与乔·萨金特的交易",
+    "aFollowedLead": "追踪的线索",
+    "discoveryOfAStrangeIdol": "发现奇怪的偶像",
+    "discoveryOfAnUnholyMantle": "发现邪恶的斗篷",
+    "discoveryOfAMysticalRelic": "发现神秘的遗物",
+    "aConversationWithMrMoore": "与摩尔先生的对话",
+    "theLifecycleOfADeepOne": "深潜者的生命周期",
+    "aStingingBetrayal": "刺痛的背叛"
   },
   "possibleHideouts": {
-    "innsmouthJail": "Innsmouth Jail",
-    "shorewardSlums": "Shoreward Slums",
-    "sawboneAlley": "Sawbone Alley",
-    "theHouseOnWaterStreet": "The House on Water Street",
-    "esotericOrderOfDagon": "Esoteric Order of Dagon",
-    "newChurchGreen": "New Church Green"
+    "innsmouthJail": "印斯茅斯监狱",
+    "shorewardSlums": "岸滨贫民窟",
+    "sawboneAlley": "锯骨巷",
+    "theHouseOnWaterStreet": "水街之屋",
+    "esotericOrderOfDagon": "达贡密教",
+    "newChurchGreen": "新教堂绿地"
   },
   "possibleSuspects": {
-    "brianBurnham": "Brian Burnham",
-    "barnabasMarsh": "Barnabas Marsh",
-    "otheraGilman": "Othera Gilman",
-    "zadokAllen": "Zadok Allen",
-    "joyceLittle": "Joyce Little",
-    "robertFriendly": "Robert Friendly"
+    "brianBurnham": "布莱恩·伯纳姆",
+    "barnabasMarsh": "巴纳巴斯·马什",
+    "otheraGilman": "奥瑟拉·吉尔曼",
+    "zadokAllen": "扎多克·艾伦",
+    "joyceLittle": "乔伊斯·利特尔",
+    "robertFriendly": "罗伯特·弗伦德利"
   },
   "label": {
-    "shuffleThatCardIntoLeadsDeck": "Shuffle that card into the Leads deck"
+    "shuffleThatCardIntoLeadsDeck": "将那张卡牌洗入线索牌堆"
   },
   "key": {
-    "memoriesRecovered" : "找回的记忆",
-    "outForBlood" : "要你血债血偿",
-    "theMissionFailed" : "任务失败",
-    "theMissionWasSuccessful" : "任务成功",
-    "possibleSuspects" : "可能嫌犯",
-    "possibleHideouts" : "可能窝点",
-    "innsmouthWasConsumedByTheRisingTide" : "印斯茅斯被怒潮吞没",
-    "theInvestigatorsMadeItSafelyToTheirVehicles" : "调查员安全爬上载具",
-    "theTideHasGrownStronger" : "浪潮愈烈",
-    "theTerrorOfDevilReefIsStillAlive" : "魔鬼礁石的骇物还活著",
-    "theTerrorOfDevilReefIsDead" : "魔鬼礁石的骇物已死",
-    "theIdolWasBroughtToTheLighthouse" : "偶像被带到灯塔",
-    "theMantleWasBroughtToTheLighthouse" : "斗篷被带到灯塔",
-    "theHeaddressWasBroughtToTheLighthouse" : "头冠被带到灯塔",
+    "memoriesRecovered": "找回的记忆",
+    "outForBlood": "要你血债血偿",
+    "theMissionFailed": "任务失败",
+    "theMissionWasSuccessful": "任务成功",
+    "possibleSuspects": "可能嫌犯",
+    "possibleHideouts": "可能窝点",
+    "innsmouthWasConsumedByTheRisingTide": "印斯茅斯被怒潮吞没",
+    "theInvestigatorsMadeItSafelyToTheirVehicles": "调查员安全爬上载具",
+    "theTideHasGrownStronger": "浪潮愈烈",
+    "theTerrorOfDevilReefIsStillAlive": "魔鬼礁石的骇物还活著",
+    "theTerrorOfDevilReefIsDead": "魔鬼礁石的骇物已死",
+    "theIdolWasBroughtToTheLighthouse": "偶像被带到灯塔",
+    "theMantleWasBroughtToTheLighthouse": "斗篷被带到灯塔",
+    "theHeaddressWasBroughtToTheLighthouse": "头冠被带到灯塔",
     "theInvestigatorsReachedFalconPointBeforeSunrise": "调查员在日出前抵达了猎鹰岬",
     "theInvestigatorsReachedFalconPointAfterSunrise": "调查员在日出后抵达了猎鹰岬",
     "possessesADivingSuit": "有一件潜水服",
