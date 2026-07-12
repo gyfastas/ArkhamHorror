@@ -9,7 +9,7 @@
       "exhaustCultist": "{'{'}fast{'}'} Spend 1 resource: Exhaust a _Cultist_ enemy engaged with you (*it remains engaged*). Only Roland Banks may trigger this ability."
     }
   },
-  "specialRules": "Each location in play has a Cultist enemy facedown beneath it, as a conspirator. The act allows the investigators to spend clues as a group to flip a conspirator at their location faceup and put it into play, and conspirators can be captured at the Arkham Police Station by spending clues equal to their remaining health.",
+  "specialRules": "每个在场的地点下面都面朝下藏着一名邪教徒敌人，作为阴谋者。幕允许调查员作为一个团队花费线索来翻转他们所在地点的阴谋者并将其面朝上放入游戏，而阴谋者可以在阿卡姆警察局通过花费等于其剩余生命值的线索来被捕。",
   "tokens": {
     "easyStandard": {
       "skull": "-X. X is the number of _Cultist_ enemies in the victory display, to a maximum of 5.",

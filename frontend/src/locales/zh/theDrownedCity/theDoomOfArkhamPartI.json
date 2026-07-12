@@ -1,5 +1,5 @@
 {
-  "blankPrintedText": "Treat this asset's printed text box as if it were blank until the end of the round.",
+  "blankPrintedText": "<p>空白印刷文本</p>",
   "moveStarSpawn": "移动 a Star 生成 enemy once in any direction.",
   "tokens": {
     "easyStandard": {

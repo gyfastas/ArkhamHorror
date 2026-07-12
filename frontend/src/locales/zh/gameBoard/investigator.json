@@ -6,5 +6,5 @@
   "skipAllTriggers": "跳过所有调查员的触发能力",
   "devouredCards": "吞噬({count})",
   "underneathCards": "在卡牌下方({count})",
-  "freeAbilitiesUnavailable": "<strong>Free abilities unavailable</strong><br>Fast and free abilities can't be used during an immediate action."
+  "freeAbilitiesUnavailable": "<strong>自由能力不可用</strong><br>快速和自由能力无法使用，因为它们的触发条件在当前游戏状态下未满足。"
 }

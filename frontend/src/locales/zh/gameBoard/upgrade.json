@@ -13,7 +13,7 @@
   "skippingPrompt": "你是否确定要跳过此次升级?",
   "xp": "{total}点经验",
   "victoryDisplay": "胜利牌区",
-  "killed": "Your investigator was killed or driven insane. Pick a new investigator.",
+  "killed": "此调查员已被<b>杀死</b>。",
   "newInvestigator": "Load New Investigator",
   "unspendableXp": "Unspendable XP"
 }

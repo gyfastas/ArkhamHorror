@@ -65,7 +65,7 @@
   "groupName": "组名",
   "groupPlayers": "玩家",
   "imposeTimeLimit": "设置时间限制",
-  "miniCampaignDescription": "<p>Play three consecutive games—one for each group—in an order of your choosing. Unlike a normal campaign:</p><ul><li>Use standalone deck construction rules. You do not need to start with 0 experience.</li><li>Players may swap investigators and/or decks between each scenario.</li><li>Experience is not earned or spent between scenarios.</li><li>There is no Campaign Log; investigators do not earn trauma, and those killed or driven insane may still be used in other scenarios.</li></ul>",
+  "miniCampaignDescription": "<p>以你选择的顺序进行三场连续游戏——每组一场。与普通战役不同：</p><ul><li>使用单场组牌规则。你不需要从0经验开始。</li><li>玩家可以在每场场景之间更换调查员和/或牌组。</li><li>经验不会在场景之间获得或花费。</li><li>没有战役日志；调查员不会获得创伤，被杀死或被逼疯的调查员仍可在其他场景中使用。</li></ul>",
   "miniCampaignMode": "小型战役",
   "numberOfGroups": "组数",
   "playMode": "游戏模式",

@@ -1,5 +1,5 @@
 {
-  "placeSigil": "Spend 1 clue (as a group, per investigator) and place an 神器 asset you control in the victory display: 放置 1 sigil on your location.",
+  "placeSigil": "<p>放置印记：</p>",
   "tokens": {
     "easyStandard": {
       "skull": "-X. X is Cthulhu's Rage.",

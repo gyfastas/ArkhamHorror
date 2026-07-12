@@ -2,11 +2,11 @@
   "tooltips": {
     "weakenCthulhu": "During your turn, remove 1 doom from an 神器 asset you control: Cthulhu loses _Relentless_ and gets -1 fight and -1 evade until the end of the round. Limit once per asset per round."
   },
-  "placeAdditionalDoom": "Spend 1 clue per investigator (as a group) to place 1 more doom on the Tidal 石碑",
-  "placeAdditionalDoomOnObsidianClaw": "Spend 1 clue per investigator (as a group) to place 1 more doom on the Obsidian Claw",
-  "placeAdditionalDoomOnBarrierNode": "Spend 1 clue per investigator (as a group) to place 1 more doom on the Barrier Node",
-  "placeAdditionalDoomOnShardOfYchlecht": "Spend 1 clue per investigator (as a group) to place 1 more doom on the Shard of Ychlecht",
-  "placeAdditionalDoomOnGrislyMask": "Spend 1 clue per investigator (as a group) to place 1 more doom on the Grisly Mask",
+  "placeAdditionalDoom": "放置额外的1点毁灭",
+  "placeAdditionalDoomOnObsidianClaw": "在黑曜石爪上放置额外的1点毁灭",
+  "placeAdditionalDoomOnBarrierNode": "在屏障节点上放置额外的1点毁灭",
+  "placeAdditionalDoomOnShardOfYchlecht": "在 Ychlecht 碎片上放置额外的1点毁灭",
+  "placeAdditionalDoomOnGrislyMask": "在可怕面具上放置额外的1点毁灭",
   "doNotPlaceAdditionalDoom": "Do not place additional doom",
   "sigilCarvedAlcoveStoryOfDefiance": {
     "test": "{action}: Test {agility} (5). If you succeed, place 1 doom on the Grisly Mask. Investigators at this location may additionally spend 1 clue per investigator, as a group, to place 1 more doom on it."
