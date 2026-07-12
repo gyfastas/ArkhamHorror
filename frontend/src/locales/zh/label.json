@@ -45,20 +45,16 @@
   "dealDamage": "造成{count}点伤害",
   "dealAdditionalDamage": "造成+{count}点伤害",
   "discard": "弃牌",
-  "discardAssets": "丢弃你控制的一张支援卡| 丢弃你控制的 {count} 张支援卡",
-  "discardThatAsset": "丢弃那张支援卡",
-  "discardCards": "丢弃 1 张手牌 | 丢弃 {count} 张手牌",
-  "discardCardsWithMatchingIcons": "弃掉至少包含 1 个 {'{'}{skillIcon}{'}'} 图标的卡牌 | 弃掉总计至少包含 {count} 个 {'{'}{skillIcon}{'}'} 图标的卡牌",
   "discardAssets": "丢弃你控制的1张支援 | 丢弃你控制的{count}张支援",
+  "discardThatAsset": "丢弃那张支援",
+  "discardCards": "丢弃1张手牌 | 丢弃{count}张手牌",
+  "discardCardsWithMatchingIcons": "弃掉至少包含1个{'{'}{skillIcon}{'}'}图标的卡牌 | 弃掉总计至少包含{count}个{'{'}{skillIcon}{'}'}图标的卡牌",
   "discardAllyAssetFromPlay": "从场上弃掉1张你控制的盟友支援",
   "discardAllyAssetsFromHand": "从你的手牌中弃掉所有盟友支援",
   "discardATerror": "弃掉1张恐惧卡",
   "addCardToHandQuestion": "将1张卡牌加入手牌？",
   "discardCardQuestion": "弃掉1张卡牌？",
   "discardName": "弃掉{name}",
-  "discardThatAsset": "丢弃那张支援",
-  "discardCards": "丢弃1张手牌 | 丢弃{count}张手牌",
-  "discardCardsWithMatchingIcons": "弃掉至少包含1个{'{'}{skillIcon}{'}'}图标的卡牌 | 弃掉总计至少包含{count}个{'{'}{skillIcon}{'}'}图标的卡牌",
   "discardFromHand": "从手牌中弃牌",
   "discardAllCardsFromHand": "弃掉你的所有手牌",
   "discardCardsFromHand": "从你的手牌中选择并弃掉1张牌 | 从你的手牌中选择并弃掉{count}张牌",
@@ -312,7 +308,7 @@
   "useSkill": "使用{'{'}{skill}{'}'}",
   "yes": "是",
   "no": "否",
-  "cost":{
+  "cost": {
     "action": "{count}个行动 | {count}个行动",
     "additionalAction": "额外行动",
     "clueX": "花费X个线索",
@@ -347,11 +343,11 @@
     "unpayable": "无法支付",
     "x": "X{inner}"
   },
-  "core2":{
-    "cosmicEvils":{
+  "core2": {
+    "cosmicEvils": {
       "option": "受到1点直接伤害和1点直接恐惧，获得涌动"
     },
-    "mutated":{
+    "mutated": {
       "option": "你所在地点的一名调查员受到1点恐惧"
     }
   },
