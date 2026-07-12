@@ -1,4 +1,5 @@
 import base from '@/locales/zh/base.json'
+import event from '@/locales/zh/event.json'
 import log from '@/locales/zh/log.json'
 import cards from '@/locales/zh/cards.json'
 import label from '@/locales/zh/label.json'
@@ -13,14 +14,17 @@ import theDreamEaters from '@/locales/zh/theDreamEaters'
 import theInnsmouthConspiracy from '@/locales/zh/theInnsmouthConspiracy'
 import edgeOfTheEarth from '@/locales/zh/edgeOfTheEarth'
 import theScarletKeys from '@/locales/zh/theScarletKeys'
-import theFeastOfHemlockVale from '@/locales/en/theFeastOfHemlockVale'
-import brethrenOfAsh from '@/locales/en/brethrenOfAsh'
+import theFeastOfHemlockVale from '@/locales/zh/theFeastOfHemlockVale'
+import brethrenOfAsh from '@/locales/zh/brethrenOfAsh'
+import theDrownedCity from '@/locales/zh/theDrownedCity'
 import standalone from '@/locales/zh/standalone'
+import theLabyrinthsOfLunacyLog from '@/locales/zh/theLabyrinthsOfLunacy.json'
 import gameBoard from '@/locales/zh/gameBoard/gameBoard'
 import xp from '@/locales/zh/xp.json'
 
 export default 
 { ...base,
+  ...event,
   ...campaignLog, 
   ...gameBoard, 
   cards,
@@ -40,5 +44,7 @@ export default
   theScarletKeys, 
   theFeastOfHemlockVale,
   brethrenOfAsh, 
-  standalone
+  theDrownedCity,
+  standalone,
+  theLabyrinthsOfLunacy: theLabyrinthsOfLunacyLog
 }

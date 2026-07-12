@@ -9,7 +9,22 @@ import { checkImageExists } from '@/arkham/helpers'
 import { isDevBuild } from '@/arkham/displayRules'
 import { loadLocaleMessages, normalizeLocale } from '@/locales/messages'
 
+import { supportedLocales } from '@/locales/messages'
+
+const localeNames: Record<string, string> = {
+  en: 'English',
+  es: 'Español/Spanish',
+  fr: 'Français/French',
+  it: 'Italiano/Italian',
+  ko: '한국어/Korean',
+  zh: '中文/Chinese',
+}
+
 const props = defineProps<{
+  user: User
+  updateBeta: (setting: boolean) => void
+  deleteAccount: () => void
+}>()
   user: User
   updateBeta: (setting: boolean) => void
   deleteAccount: () => void
@@ -65,17 +80,7 @@ const updateLanguage = async (a: Event) => {
         <h3>{{$t('language')}}</h3>
         <p>{{ $t('settingsForm.languageHelp') }}</p>
         <select :value="language" @change="updateLanguage">
-          <option value="de">Deutsch/German</option>
-          <option value="en">English</option>
-          <option value="es">Español/Spanish</option>
-          <option value="fr">Français/French</option>
-          <option value="it">Italiano/Italian</option>
-          <option value="ko">한국어/Korean</option>
-          <option value="pl">Polski/Polish</option>
-          <option value="po">Português/Portuguese</option>
-          <option value="ru">Русский/Russian</option>
-          <option value="uk">українська/Ukrainian</option>
-          <option value="zh">中文/Chinese</option>
+          <option v-for="loc in supportedLocales" :key="loc" :value="loc">{{ localeNames[loc] || loc }}</option>
         </select>
       </section>
 

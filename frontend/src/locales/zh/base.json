@@ -7,7 +7,8 @@
     "admin": "管理员",
     "cards": "卡牌",
     "myDecks": "我的牌组",
-    "support": "Patreon赞助"
+    "support": "Patreon赞助",
+    "achievements": "成就"
   },
   "activeGames": "进行中的游戏",
   "cancel": "取消",
@@ -121,7 +122,8 @@
     "Try": "尝试",
     "Warning": "警告",
     "Whistle": "哨子",
-    "Wish": "愿望"
+    "Wish": "愿望",
+    "Kindling": "引火物"
   },
   "choice": {
     "actions": "行动",
@@ -136,7 +138,8 @@
     "resources": "资源",
     "secret": "秘密",
     "supply": "补给",
-    "supplyPoints": "获得的补给数"
+    "supplyPoints": "获得的补给数",
+    "damage": "伤害"
   },
   "proceedToSetup": "前往_冒险设置_",
   "slot": {
@@ -145,7 +148,8 @@
     "arcane": "法术",
     "body": "身体",
     "hand": "手部",
-    "tarot": "塔罗"
+    "tarot": "塔罗",
+    "head": "头部"
   },
   "destiny": {
     "theWitchingHour": "巫异时刻",
@@ -219,7 +223,12 @@
   "join": "加入",
   "joinGame": "加入游戏",
   "decks": "牌组",
-  "newDeck": "新牌组",
+  "newDeck": {
+    "save": "保存",
+    "saveAndUse": "保存并使用",
+    "useWithoutSaving": "不保存，直接使用",
+    "unimplementedError": "无法创建牌组，以下卡牌尚未实装："
+  },
   "deckSyncedSuccessfully": "牌组同步成功",
   "areYouSureDeleteDeck": "你确定要删除这个牌组吗？",
   "noDecksMatchFilters": "没有符合过滤条件的牌组。",
@@ -246,7 +255,8 @@
     "waiting": "等待中",
     "joined": "已加入",
     "couldNotClaimSeat": "无法认领此位置。可能已被占用。",
-    "waitingForMorePlayers": "还需等待 {remaining} 名玩家 | 还需等待 {remaining} 名玩家"
+    "waitingForMorePlayers": "还需等待 {remaining} 名玩家 | 还需等待 {remaining} 名玩家",
+    "takeASeat": "入座"
   },
   "game": {
     "areYouSureUndoScenario": "你确定要撤销并回到冒险开始时吗？",
@@ -275,7 +285,11 @@
     "imageView": "图像视图",
     "includeEncounter": "包含遭遇卡",
     "chapter1": "第一章",
-    "chapter2": "第二章"
+    "chapter2": "第二章",
+    "cardPool": "卡牌池",
+    "playerCards": "玩家",
+    "campaignCards": "战役",
+    "bothCards": "两者"
   },
   "cardsList": {
     "name": "名称",
@@ -295,7 +309,9 @@
     "title": "剧本设置"
   },
   "sideStory": {
-    "selectSideScenario": "选择要添加的支线剧情 "
+    "selectSideScenario": "选择要添加的支线剧情 ",
+    "requiresInvestigator": "需要{name}",
+    "xpAsymmetric": "（{name}获得{signatureXp}经验，其他调查员各获得{otherXp}经验）"
   },
   "partners": {
     "expeditionTeam": "探险队",
@@ -311,7 +327,16 @@
   "campaignLog": {
     "chaosBag": "混乱袋",
     "remembered": "备忘录",
-    "campaignNotes": "剧本笔记"
+    "campaignNotes": "剧本笔记",
+    "specialRules": "特殊规则",
+    "campaignRules": "战役规则",
+    "backToTop": "回到顶部",
+    "noRules": "当前剧本或战役没有特殊规则。",
+    "tabs": {
+      "log": "战役日志",
+      "investigators": "调查员",
+      "rules": "规则"
+    }
   },
   "campaignLogView": {
     "noEntriesYet": "暂无记录。",
@@ -405,12 +430,6 @@
     "sortName": "排序: 名称",
     "sortClass": "排序: 职阶"
   },
-  "newDeck": {
-    "save": "保存",
-    "saveAndUse": "保存并使用",
-    "useWithoutSaving": "不保存，直接使用",
-    "unimplementedError": "无法创建牌组，以下卡牌尚未实装："
-  },
   "claimSeat": {
     "unableToLoad": "无法加载游戏详细信息。",
     "goToGame": "前往游戏 →",
@@ -440,7 +459,11 @@
     "cannotBeUndone": "此操作无法撤销。",
     "deleteAccount": "删除帐户",
     "deleteConfirm": "你确定吗？你的所有游戏、牌组和帐户数据都将被永久删除，且无法恢复。",
-    "confirmPermanentDelete": "是，永久删除我的帐户"
+    "confirmPermanentDelete": "是，永久删除我的帐户",
+    "epicMultiplayer": "史诗多人（开发中）",
+    "epicMultiplayerWarning": "史诗多人正在积极开发中——目前还不能用。仅在测试时启用。",
+    "aiInvestigators": "AI 调查员（开发中）",
+    "aiInvestigatorsWarning": "实验性功能，目前还不能用——正在积极开发中。启用它可能会破坏游戏或导致意外行为。"
   },
   "campaignLogTooltip": {
     "rememberedTitle": "备忘录",
@@ -504,7 +527,8 @@
       "exhaust": "消耗",
       "defeat": "击败",
       "discard": "弃掉",
-      "showSlots": "显示槽位"
+      "showSlots": "显示槽位",
+      "flip": "翻转"
     },
     "concealedCard": {
       "title": "调试隐蔽卡"
@@ -535,6 +559,156 @@
       "removeAllTokens": "移除所有标记",
       "modifiers": "修正",
       "close": "关闭"
+    },
+    "story": {
+      "title": "调试故事",
+      "inspectBag": "查看混乱袋",
+      "empty": "没有袋内容可显示。"
     }
+  },
+  "checkCampaignLog": "查看你的战役日志。",
+  "elusive": {
+    "flee": " elusive: 选择一个连接地点让此敌人逃跑至该地点。"
+  },
+  "hunter": {
+    "move": "猎手：选择一个地点让此敌人向该地点移动。"
+  },
+  "patrol": {
+    "move": "巡逻：选择一个地点让此敌人向该地点移动。"
+  },
+  "discard": "弃掉{name}",
+  "waitingForPlayer": "等待{name}…",
+  "Reaction": "反应",
+  "fromEncounterDeck": "从遭遇牌库",
+  "fromEncounterDiscard": "从遭遇弃牌堆",
+  "fromInvestigatorDeck": "从{name}的牌库",
+  "fromInvestigatorHand": "从{name}的手牌",
+  "fromInvestigatorDiscard": "从{name}的弃牌堆",
+  "searchThisDeck": "搜索此牌库（它将被洗牌）",
+  "waitingOn": {
+    "label": "等待此调查员"
+  },
+  "deckRestrictions": {
+    "scarletKeys": {
+      "redGlovedMan": {
+        "description": "红手套男不能包含在内。",
+        "error": "猩红密钥战役不能包含红手套男。"
+      }
+    }
+  },
+  "customizations": {
+    "Enchanted": "Enchanted",
+    "ProtectiveRunes": "Protective Runes",
+    "Durable": "Durable",
+    "Hallowed": "Hallowed",
+    "Lightweight": "Lightweight",
+    "Hexdrinker": "Hexdrinker",
+    "ArmorOfThorns": "Armor of Thorns",
+    "Heirloom": "Heirloom",
+    "InscriptionOfGlory": "Inscription of Glory",
+    "InscriptionOfTheElders": "Inscription of the Elders",
+    "InscriptionOfTheHunt": "Inscription of the Hunt",
+    "InscriptionOfFury": "Inscription of Fury",
+    "AncientPower": "Ancient Power",
+    "Saga": "Saga",
+    "Scriptweaver": "Scriptweaver",
+    "NotchedSight": "Notched Sight",
+    "ExtendedStock": "Extended Stock",
+    "Counterbalance": "Counterbalance",
+    "LeatherGrip": "Leather Grip",
+    "ExtendedMagazine": "Extended Magazine",
+    "QuicksilverBullets": "Quicksilver Bullets",
+    "MendingDistillate": "Mending Distillate",
+    "CalmingDistillate": "Calming Distillate",
+    "EnlighteningDistillate": "Enlightening Distillate",
+    "QuickeningDistillate": "Quickening Distillate",
+    "Refined": "Refined",
+    "Empowered": "Empowered",
+    "Perfected": "Perfected",
+    "PessimisticOutlook": "Pessimistic Outlook",
+    "TrialAndError": "Trial and Error",
+    "IndepedentVariable": "Independent Variable",
+    "FieldResearch": "Field Research",
+    "PeerReview": "Peer Review",
+    "ResearchGrant": "Research Grant",
+    "IrrefutableProof": "Irrefutable Proof",
+    "AlternativeHypothesis": "Alternative Hypothesis",
+    "LivingQuill": "Living Quill",
+    "SpectralBinding": "Spectral Binding",
+    "MysticVane": "Mystic Vane",
+    "EndlessInkwell": "Endless Inkwell",
+    "EnergySap": "Energy Sap",
+    "InterwovenInk": "Interwoven Ink",
+    "SupernaturalRecord": "Supernatural Record",
+    "SearchWarrant": "Search Warrant",
+    "FabricatedEvidence": "Fabricated Evidence",
+    "Blackmail": "Blackmail",
+    "Extort": "Extort",
+    "Surveil": "Surveil",
+    "Expose": "Expose",
+    "Helpful": "Helpful",
+    "Versatile": "Versatile",
+    "Bolstering": "Bolstering",
+    "Clever": "Clever",
+    "Prompt": "Prompt",
+    "Experienced": "Experienced",
+    "Swift": "Swift",
+    "ReflexResponse": "Reflex Response",
+    "SituationalAwareness": "Situational Awareness",
+    "KillerInstinct": "Killer Instinct",
+    "GutReaction": "Gut Reaction",
+    "MuscleMemory": "Muscle Memory",
+    "SharpenedTalent": "Sharpened Talent",
+    "ImpulseControl": "Impulse Control",
+    "ForceOfHabit": "Force of Habit",
+    "ShiftingInk": "Shifting Ink",
+    "SubtleDepiction": "Subtle Depiction",
+    "ImbuedInk": "Imbued Ink",
+    "EldritchInk": "Eldritch Ink",
+    "EldritchInk2": "Eldritch Ink",
+    "MacabreDepiction": "Macabre Depiction",
+    "Vibrancy": "Vibrancy",
+    "ArmoredCarapace": "Armored Carapace",
+    "ClawsThatCatch": "Claws That Catch",
+    "JawsThatSnatch": "Jaws That Snatch",
+    "EyesOfFlame": "Eyes of Flame",
+    "WingsOfNight": "Wings of Night",
+    "Dominance": "Dominance",
+    "DreamingCall": "Dreaming Call",
+    "DæmonicInfluence": "Dæmonic Influence",
+    "Betray": "Betray",
+    "Mercy": "Mercy",
+    "Confess": "Confess",
+    "Distract": "Distract",
+    "GreaterControl": "Greater Control",
+    "Bonded": "Bonded",
+    "Tonguetwister": "Tonguetwister",
+    "ThriceSpoken": "Thrice-Spoken",
+    "Detachable": "Detachable",
+    "PryBar": "Pry Bar",
+    "SharpenedKnife": "Sharpened Knife",
+    "SignalMirror": "Signal Mirror",
+    "MagnifyingLens": "Magnifying Lens",
+    "LuckyCharm": "Lucky Charm",
+    "SpringLoaded": "Spring-Loaded",
+    "ImprovedTimer": "Improved Timer",
+    "Tripwire": "Tripwire",
+    "Simple": "Simple",
+    "Poisonous": "Poisonous",
+    "RemoteConfiguration": "Remote Configuration",
+    "Net": "Net",
+    "ExplosiveDevice": "Explosive Device",
+    "Specialist": "Specialist",
+    "Specialist2": "Specialist",
+    "Nemesis": "Nemesis",
+    "MythosHardened": "Mythos-Hardened",
+    "AlwaysPrepared": "Always Prepared",
+    "Railshooter": "Railshooter",
+    "Telescanner": "Telescanner",
+    "Translocator": "Translocator",
+    "Realitycollapser": "Reality-collapser",
+    "Matterweaver": "Matterweaver",
+    "AethericLink": "Aetheric Link",
+    "EmpoweredConfiguration": "Empowered Configuration"
   }
 }
