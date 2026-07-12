@@ -25,10 +25,6 @@ const props = defineProps<{
   updateBeta: (setting: boolean) => void
   deleteAccount: () => void
 }>()
-  user: User
-  updateBeta: (setting: boolean) => void
-  deleteAccount: () => void
-}>()
 
 const store = useDbCardStore()
 const settings = useSettings()

@@ -53,8 +53,8 @@
   "soundsDescription": "在此浏览器中播放音效。",
   "enableCosmicEmissaryAnimation": "启用宇宙使者动画",
   "enableCosmicEmissaryAnimationDescription": "显示命运之谷的宇宙使者连接动画效果。",
-  "asIfRuling": """视为"""裁定",
-  "asIfRulingDescription": "在嵌套窗口检查期间切换第一章和第二章对"""视为"""效果的处理方式。这会影响游戏中的所有玩家。",
+  "asIfRuling": "\"视为\"裁定",
+  "asIfRulingDescription": "在嵌套窗口检查期间切换第一章和第二章对\"视为\"效果的处理方式。这会影响游戏中的所有玩家。",
   "chapter1": "第一章",
   "chapter2": "第二章"
-}\n
+}
