@@ -5,7 +5,7 @@
       "body": "<p class='basic'>在本场冒险中，场景参考卡上\"黑暗等级\"下的资源数量表示当前的夜晚阶段。随着时间推移，资源会被添加到当前黑暗等级中，游戏继续进行，直到调查员达到某个黑暗等级，或被击败。森林越黑暗，它的陷阱就越致命。当前的黑暗等级本身没有游戏效果；然而，某些遭遇卡效果可能会根据当前黑暗等级发生变化或变得更强。</p>"
     },
     {
-      "title": "The Twisted Hollow 中的地点相邻",
+      "title": "扭曲空谷中的地点相邻",
       "body": "<p class='basic'>在本场冒险中，地点将以固定模式摆放，Woods牌堆中的新地点将以未揭示面正面朝上的方式放置在现有地点的相邻位置。在本场冒险中，相邻的地点彼此相连。</p><ul><li>如果一个地点与其他地点没有共享边缘，请垂直或水平滑动它，直到它与最近的地点相邻。</li></ul>"
     },
     {
@@ -32,7 +32,7 @@
       "tellTheTruth": "说实话。",
       "lie": "对她撒谎。"
     },
-    "title": "冒险: The Twisted Hollow",
+    "title": "冒险：扭曲空谷",
     "intro1": "<p>_序章1_：\"我真不该让那个小笨蛋一个人出去的。我在他那珍贵的小墓前发誓，如果我发现他在摘紫罗兰、朗诵诗歌，我一定开除他。\"Dr. Marquez 几乎咬牙切齿地说着，带领你前往谷仓之一的一个补给棚。搜索村庄没有结果：只有一堆书，以及Bertie留在寄宿房里的皮革挎包。似乎从早上起就没人见过他。</p><p>教授打开摇摇欲坠的棚子，从铁钩上取下一盏旧谷仓提灯。\"找油，\"她粗声说道。你提到当地人警告夜间不要外出，教授用拐杖敲了敲一个空油桶。\"那更要找到Bertie。\"</p><p>一道长长的阴影落在你们身上，你们转身看到Mother Rachel的剪影映衬在夕阳中。\"你们晚饭后走得这么急。有什么我能帮忙找的吗？\"</p><p class='basic'>调查员必须决定（选择一项）：</p><ul><li>*说实话*。继续到 _序章2_。</li><li>*对她撒谎*。跳到 _序章3_。</li></ul>",
     "intro2": "<p>_序章2_：当你分享了严峻的情况后，老妇人沉重地点了点头。\"就像你们到达山谷时我说的那样，我们不会在夜间外出。然而，如果你们的朋友被独自留下，他可能活不过今晚。\"她看着Dr. Marquez的旧提灯。\"请，带上我的提灯。待在光亮中，你们会发现路途安全得多。\"她带领你们在日落时分来到森林边缘。森林的空气异常厚重，你们感到呼吸困难，但还是跟着这位女长者。最终，Mother Rachel带领你们来到一片开阔的田野，向阴暗的影子里示意。\"从这里开始，你们的性命就掌握在自己手中。山谷的人们会为你们的安全归来祈祷。\"</p><p>朦胧的灯光在牧场的蓍草和紫菀花上方舞动。Mother Rachel指向昏暗的深渊。\"如果一切都失败了，回到萤火虫那里。\"</p><ul><li>在你的战役日志中，记录 *雷切尔母亲指明了道路*。</li><li>在剩余战役中，将1个{'{'}cultist{'}'}标记加入混乱袋。</li></ul><p class='basic right'>继续到 _设置_。</p>",
     "intro3": "<p>_序章3_：Mother Rachel对你那薄如纸张的故事点头。\"我明白了。请记住，山谷随时愿意帮忙。祝你们的考察顺利。\"在更多客套话之后，这位女长者留下你和Dr. Marquez去搜查棚子。终于，你们找到一个有缺口的梅森罐，里面只剩下五分之一的油。\"如果我们精打细算，应该够用，\"教授说道。你们跟着昏暗的提灯光，走进虬结树木的大口，朝着一条安静的小溪，然后更深入黑暗。</p><p>最终，你们来到一座坍塌的桥和一座老村庄废墟里杂草丛生的鹅卵石路。头顶的树木沙沙作响。\"有什么东西在那里，\"Dr. Marquez举起提灯。一双小眼睛反射着光芒，但很快消失在黑暗中。</p><p>\"小心点，跟紧我。这里不知道有什么东西。\"</p><ul><li>在你的战役日志中，记录调查员们迷路了。</li><li>在剩余战役中，将1个{'{'}elderThing{'}'}标记加入混乱袋。</li></ul><p class='basic right'>继续到 _设置_。</p>"
@@ -71,11 +71,11 @@
   "codex": {
     "judithPark": {
       "title": "{'{'}codex{'}'} 法典 7: Judith Park",
-      "body": "<h3>@:theFeastOfHemlockVale.theTwistedHollow.codex.judithPark.title </h3><p>\"吃这个，你这个狗娘养的！\"一个熟悉的声音从黑暗中传来。几发子弹击中那头熊柔软、正在脱落的身体。熊向右看去，又一颗子弹击碎了它的头骨。它痛苦地尖叫着，向声音的方向冲进灌木丛。更多的枪声响起。仿佛过了一个世纪，Judith Park从森林里走出来，捂着流血的手臂。你急忙去包扎伤口，但她挥手示意不用。\"我没事。很高兴你没事。\"Judith自信地微笑着。\"Mother Rachel说你们可能需要帮助。她还付了我二十块钱让我出来。\"</p><p class='basic right'>对Judith Park造成2点伤害。</p><p class='basic right'>在Judith Park的笔记中，记录 *朱迪思救了你*。</p><p class='basic right'>继续到 _{'{'}codex{'}'} Codex Σ: The Bear 3_</p>"
+      "body": "<h3>@:theFeastOfHemlockVale.theTwistedHollow.codex.judithPark.title </h3><p>\"吃这个，你这个狗娘养的！\"一个熟悉的声音从黑暗中传来。几发子弹击中那头熊柔软、正在脱落的身体。熊向右看去，又一颗子弹击碎了它的头骨。它痛苦地尖叫着，向声音的方向冲进灌木丛。更多的枪声响起。仿佛过了一个世纪，Judith Park从森林里走出来，捂着流血的手臂。你急忙去包扎伤口，但她挥手示意不用。\"我没事。很高兴你没事。\"Judith自信地微笑着。\"Mother Rachel说你们可能需要帮助。她还付了我二十块钱让我出来。\"</p><p class='basic right'>对Judith Park造成2点伤害。</p><p class='basic right'>在Judith Park的笔记中，记录 *朱迪思救了你*。</p><p class='basic right'>继续到 _{'{'}codex{'}'} 法典 Σ：巨熊 3_</p>"
     },
     "theoPeters": {
       "title": "{'{'}codex{'}'} 法典 8: Theo Peters",
-      "body": "<h3>@:theFeastOfHemlockVale.theTwistedHollow.codex.theoPeters.title </h3><p>一串爆竹从黑暗中飞出来。\"小心！\"一个熟悉的声音喊道。熊用后腿站立，更多的爆竹接踵而至。Theo从黑暗中现身，抓住你的手，迅速逃离现场。熊在黑暗中的某处咆哮。\"Mother Rachel说你们在西边树林里找Billy，\"Theo气喘吁吁地说。\"嗯，我不能让你们一个人去。所以我借了Simeon的一些烟花。\"你太欣慰了，以至于没告诉他那是\"Bertie\"而不是\"Billy\"。</p><p class='basic right'>对Theo Peters造成2点恐惧。</p><p class='basic right'>在Theo Peters的笔记中，记录 *西奥分散了熊的注意力*。</p><p class='basic right'>继续到 _{'{'}codex{'}'} Codex Σ: The Bear 3_</p>"
+      "body": "<h3>@:theFeastOfHemlockVale.theTwistedHollow.codex.theoPeters.title </h3><p>一串爆竹从黑暗中飞出来。\"小心！\"一个熟悉的声音喊道。熊用后腿站立，更多的爆竹接踵而至。Theo从黑暗中现身，抓住你的手，迅速逃离现场。熊在黑暗中的某处咆哮。\"Mother Rachel说你们在西边树林里找Billy，\"Theo气喘吁吁地说。\"嗯，我不能让你们一个人去。所以我借了Simeon的一些烟花。\"你太欣慰了，以至于没告诉他那是\"Bertie\"而不是\"Billy\"。</p><p class='basic right'>对Theo Peters造成2点恐惧。</p><p class='basic right'>在Theo Peters的笔记中，记录 *西奥分散了熊的注意力*。</p><p class='basic right'>继续到 _{'{'}codex{'}'} 法典 Σ：巨熊 3_</p>"
     },
     "drRosaMarquez": {
       "label": {
@@ -97,7 +97,7 @@
         "physical": "承受1点肉体创伤并受到1点直接伤害。",
         "mental": "承受1点精神创伤并受到1点直接恐惧。"
       },
-      "title": "{'{'}codex{'}'} 法典 Σ: The Bear",
+      "title": "{'{'}codex{'}'} 法典 Σ：巨熊",
       "body": "<p>_选择最勇敢的调查员阅读以下内容_</p>",
       "theBear1": "<h3>@:theFeastOfHemlockVale.theTwistedHollow.codex.sigma.title </h3><p>_熊之遭遇 1_：你发现一根树枝上挂着一块无疑是Bertie的粗花呢碎片。一阵令人作呕的喘息咳嗽声在你身后响起，伴随着腐烂的气味。你转过身来。一头庞大的熊像鬼火一样在黑暗中发光。生物背上的一片闪闪发光的真菌菌落用一种诡异的荧光照亮了黑暗。生物咆哮着，然后冲了过来。</p><p class='basic'>查看放在一边的卡牌。</p><ul><li>如果Judith Park或Theo Peters中有任何一个被放在一边，选择其中一个放置入场，由你控制，并立即结算其法典条目。</li><li>否则，继续到 _熊之遭遇 2_。</li></ul>",
       "theBear2": "<h3>@:theFeastOfHemlockVale.theTwistedHollow.codex.sigma.title </h3><p>_熊之遭遇 2_：在你反应过来之前，熊用锋利如剃刀的爪子向你挥来。它腐臭的、喘息的呼吸充斥着你的感官，当它将一个巨大的爪子按在你的胸口上。随着这个生物的重量威胁要折断你的肋骨，你的视野开始变暗。</p><p class='basic'>你必须（*选择一项*），然后继续阅读：</p><ul><li>承受1点肉体创伤并受到1点直接伤害。</li><li>承受1点精神创伤并受到1点直接恐惧。</li></ul><p>突然，一声枪响，击碎了熊暴露的头骨。它痛苦地哀鸣，又有两颗子弹击中它柔软、正在脱落的身体。这个生物发出一声可怜的咕噜声，然后融进阴影中。你听到Mother Rachel从附近传来的声音：\"跑！\"</p><p class='basic right'>在Mother Rachel的笔记中，记录 *雷切尔母亲干预了*。</p><p class='basic right'>继续到 _熊之遭遇 3_。</p>",

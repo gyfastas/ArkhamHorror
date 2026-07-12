@@ -16,7 +16,7 @@
     "gideonIsSearchingForAnHeirloom": "Gideon正在寻找一件传家宝。"
   },
   "intro": {
-    "title": "冒险: The Lost Sister",
+    "title": "冒险：失踪的姐妹",
     "intro1": "<p>_序章1_：你坐在Akwan村Peters家的小厨房里，Akwan位于铁杉岛北岸。当Helen Peters把冒着热气的杯子放在桌上时，冰冷的大西洋海水正拍打着房屋下的木桩。\"北岸洞穴是个死亡陷阱，\"她坚定地说，\"我觉得你们不知道自己在做什么。\"</p><p>你告诉她你非常清楚其中的危险。根据当地传闻，最近有人失踪了。最近一次失踪是Helen的妹妹，所以你前往Peters家提供帮助。</p><p>Helen上下打量着你，似乎在掂量你的分量，最后点了点头。\"那好吧。你们要么勇敢，要么愚蠢。或者两样都像我的小弟弟。\"她沮丧地揉了揉眉心。\"我最后一次见到Lizzie——Elizabeth——是她和我们的狗Bruce一起沿着海岸线散步。我告诉她离那些洞穴远点，但她从来不听。在里面很容易迷路，而且有些东西会让你噩梦连连。\"她把一把手电筒放在桌上。\"但那是我们要开始找的地方。\"</p>",
     "body": "<p class='basic unindented'>检查你的剧本日志。</p>",
     "nightSkip": "如果是_第1夜_或_第2夜_，跳至_序章5_。否则：",
@@ -88,7 +88,7 @@
       "passed": "<p>\"随你怎么说，但谷里的人对我来说比你们更像家人！\"Theo喊道。你上前试图安抚两人。Helen与弟弟对视，显然很受伤，然后回答。\"请别那么说。永远别那么说。你和Lizzie是我唯一的家。不是这里。不是铁杉岛。当然不是佛蒙特。我只希望我们是一家人。\"她坚强的外表崩溃了，开始哭泣。过了一会儿，Theo看着姐姐，嘴唇颤抖着，然后无言地拥抱了她。</p><p class='basic right'>在Theo Peters的笔记中，记录<i>Theo与Helen和解了</i>。提升Theo Peters的关系等级。每位调查员获得1点额外经验值。</p>"
     },
     "lobstrosity": {
-      "title": "{'{'}codex{'}'} 法典 Σ: The Lobstrosity",
+      "title": "{'{'}codex{'}'} 法典 Σ：龙虾怪",
       "reconciled": "<h3>@:theFeastOfHemlockVale.theLostSister.codex.lobstrosity.title </h3><p>_如果Theo与Helen和解了：_</p><p>一股腐臭的鱼腥味和霉味充斥着洞穴。Theo看着他的姐妹们逃离洞穴，显然内心挣扎，然后转向你，表情坚定。当那只怪物发出咕噜般的吼叫时，他站在你身边。\"我很确定那东西吃了Lizzie的狗，\"他说着，拔出一把刀。\"这是为了Bruce！\"</p><p class='basic right'>将1点伤害从Theo Peters移至Limulus Hybrid敌人。</p>",
       "otherwise": "<p>_否则：_</p><p>Theo看着他的姐妹们逃离洞穴，显然内心挣扎。长满青苔的洞穴散发着霉味和腐朽的气息。当怪物发出咕噜般的吼叫时，年轻人后退了。\"我忘拿卡车里的东西了。我马上回来！\"他说着逃离了现场。</p><p class='basic right'>将Theo Peters从游戏中移除。</p>"
     },

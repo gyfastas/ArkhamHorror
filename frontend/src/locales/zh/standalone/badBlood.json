@@ -6,7 +6,7 @@
     },
     {
       "title": "收集记忆",
-      "body": "<p class='basic'>在本剧本中，Agnes 和 Elspeth 正在竞相收集记忆。</p><ul><li>Agnes 可以使用 act 1a 上的 {'{'}fast{'}'} 能力来收集记忆。</li><li>Elspeth 通过 agenda 1a 上的 <b>Forced</b> 能力自动收集记忆；当她所在地点的 chaos token 的合计修正值达到 6 或更高时（忽略 +/–）。<ul><li>仅就计算其修正值而言，将这些 chaos token 视为在技能检定中已揭示。</li></ul></li></ul>"
+      "body": "<p class='basic'>在本剧本中，Agnes 和 Elspeth 正在竞相收集记忆。</p><ul><li>Agnes 可以使用 act 1a 上的 {'{'}fast{'}'} 能力来收集记忆。</li><li>Elspeth 通过 agenda 1a 上的 <b>Forced</b> 能力自动收集记忆；当她所在地点的混乱标记的合计修正值达到 6 或更高时（忽略 +/–）。<ul><li>仅就计算其修正值而言，将这些混乱标记视为在技能检定中已揭示。</li></ul></li></ul>"
     },
     {
       "title": "警戒",
@@ -17,14 +17,14 @@
     "easyStandard": {
       "skull": "-X。X 为 Agnes Baker 已收集的记忆数量。",
       "cultist": "-2。重置 Elspeth Baudin 并结算其 patrol 关键词。",
-      "tablet": "-3。如果你失败，且 Elspeth Baudin 所在地点有记忆，将此 token 放置到该地点上。",
-      "elderThing": "-6。Agnes Baker 可以承受最多 3 点伤害，每承受 1 点伤害，你的 skill value 增加 2。"
+      "tablet": "-3。如果你失败，且 Elspeth Baudin 所在地点有记忆，将此标记放置到该地点上。",
+      "elderThing": "-6。Agnes Baker 可以承受最多 3 点伤害，每承受 1 点伤害，你的技能值增加 2。"
     },
     "hardExpert": {
       "skull": "-X。X 比 Agnes Baker 已收集的记忆数量多 1。",
       "cultist": "-3。重置 Elspeth Baudin 并结算其 patrol 关键词。如果她与一名调查员交战，她执行一次攻击。",
-      "tablet": "-5。如果你失败，且 Elspeth Baudin 所在地点有记忆，将此 token 放置到该地点上。",
-      "elderThing": "-8。Agnes Baker 可以承受最多 3 点伤害，每承受 1 点伤害，你的 skill value 增加 2。"
+      "tablet": "-5。如果你失败，且 Elspeth Baudin 所在地点有记忆，将此标记放置到该地点上。",
+      "elderThing": "-8。Agnes Baker 可以承受最多 3 点伤害，每承受 1 点伤害，你的技能值增加 2。"
     }
   },
   "log": {
@@ -34,21 +34,21 @@
   },
   "label": {
     "collectMemoryFromElspeth": "Agnes Baker 从 Elspeth Baudin 处收集 1 个记忆",
-    "gainCluesFromTokenBank": "Agnes Baker 从 token bank 获得 {count} 个线索",
-    "elderThingDamage": "Agnes Baker 可以承受最多 3 点伤害，每承受 1 点伤害，你的 skill value 增加 2"
+    "gainCluesFromTokenBank": "Agnes Baker 从标记池获得 {count} 个线索",
+    "elderThingDamage": "Agnes Baker 可以承受最多 3 点伤害，每承受 1 点伤害，你的技能值增加 2"
   },
   "intro": {
     "title": "挑战剧本：血脉之争",
     "body": "<p>你一直都清楚……你有些……与众不同。从小时候起，你在梦中就看到了另一个世界。另一种人生。一个充满魔法与荣耀、征服与迫害的世界。当你找到那把古怪而古老的钥匙的那一刻——当你认出它手柄上的花纹、齿纹的图案的那一刻——你就知道那些梦根本不是梦，而是记忆。另一段人生的记忆。一个名叫\"Hyperborea\"的地方。而随着记忆归来，魔力也一同回来了。</p><p>几个月来，你秘密地练习，深入挖掘你的记忆，磨练你的力量。但最近，你的梦境变得黑暗而恐怖。你曾经的自我并不像你这般温柔宽容。她冷酷无情。贪求权力。令人望而生畏。你下定决心，只运用这些奇异的力量去帮助别人，而非伤害他们。</p><p>但记忆开始恢复的并非只有你一人。Elspeth Baudin 几周前第一次来到这家餐厅。起初，她只是个普通的顾客。她点了鸡蛋、培根和黑咖啡，和 Velma's 的其他许多客人没什么两样。但她眼中有些东西——某种认出或好奇的火花——让你对她心存戒备。</p><p>然后，提问开始了。</p><p>首先，她问起你戴在颈链上的那把钥匙。你给了她最灿烂的微笑，并告诉了她惯常的谎言——那是一件家族传家宝，一个除了情感价值外毫无用处的无害小饰品。但这没能阻止她。她开始打探你的生活、你的家庭……还有你的梦境。</p><p>Elspeth 不是普通的顾客。她不是在闲聊。她和你一样，在寻找答案。于是你也展开了自己的调查。但没有记录显示 Elspeth 是 Arkham 的居民，而你找到的少数几个认识她的人，也只是用压低、惊恐的声音说话，给你的线索微乎其微。</p><p>然后，Northside 的 Curiositie Shoppe 打来了一通电话。Elspeth 一直在寻找更多像你那把\"传家宝\"一样的神器，甚至亲口说出了 Hyperborea 这个名字。她正在寻找能够解锁更多记忆的东西，就像你一样……但她不像你。她那阴险的冷笑，她的联系人提起她名字时恐惧得发抖的样子——你不敢想象，一个心怀不轨的人，用你记忆中蕴藏的那种力量会做出什么……</p><p class='basic right'>进入 _Setup_。</p>"
   },
   "setup": {
-    "gatherSets": "收集以下遭遇牌组中的所有卡牌：*Bad Blood*、*Threads of Fate*、*Pnakotic Brotherhood*、*The Midnight Masks*、*Locked Doors*、*Nightgaunts* 和 *Dark Cult*。这些牌组由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/bad-blood.png' /><img src='{setImgPath}/threads-of-fate.png' /><img src='{setImgPath}/pnakotic-brotherhood.png' /><img src='{setImgPath}/midnight-masks.png' /><img src='{setImgPath}/locked-doors.png' /><img src='{setImgPath}/nightgaunts.png' /><img src='{setImgPath}/dark-cult.png' /></section>在收集 *The Midnight Masks* 遭遇牌组时，只收集 5 张诡计卡（2x False Lead 和 3x Hunting Shadow）以及以下地点：Northside、Downtown（*First Bank of Arkham*）、Easttown、Miskatonic University 和 Rivertown。不要收集该牌组中的其余地点或 act、agenda 和 scenario reference 卡。",
-    "scenarioReference": "将 *Threads of Fate* 遭遇牌组中的原始 scenario reference 卡移出游戏。使用 *Bad Blood* 遭遇牌组中提供的新 scenario reference 卡。",
+    "gatherSets": "收集以下遭遇牌组中的所有卡牌：*Bad Blood*、*Threads of Fate*、*Pnakotic Brotherhood*、*The Midnight Masks*、*Locked Doors*、*Nightgaunts* 和 *Dark Cult*。这些牌组由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/bad-blood.png' /><img src='{setImgPath}/threads-of-fate.png' /><img src='{setImgPath}/pnakotic-brotherhood.png' /><img src='{setImgPath}/midnight-masks.png' /><img src='{setImgPath}/locked-doors.png' /><img src='{setImgPath}/nightgaunts.png' /><img src='{setImgPath}/dark-cult.png' /></section>在收集 *The Midnight Masks* 遭遇牌组时，只收集 5 张诡计卡（2x False Lead 和 3x Hunting Shadow）以及以下地点：Northside、Downtown（*First Bank of Arkham*）、Easttown、Miskatonic University 和 Rivertown。不要收集该牌组中的其余地点或 act、agenda 和场景参考卡。",
+    "scenarioReference": "将 *Threads of Fate* 遭遇牌组中的原始场景参考卡移出游戏。使用 *Bad Blood* 遭遇牌组中提供的新场景参考卡。",
     "placeLocations": "将 Northside、Downtown、Easttown、Miskatonic University、Rivertown、Town Hall、Velma's Diner 和 Curiositie Shoppe 放置入场。",
     "startAt": "每位调查员在 Velma's Diner 开始游戏。",
-    "randomLocation": "从 *Threads of Fate* 遭遇牌组中的原始 act deck 背面寻找以下地点：Eztli Exhibit、Black Cave、Train Tracks 和 Arkham Police Station。随机选择一张并放置入场，忽略其 <b>revelation</b> 能力。将 *Threads of Fate* 遭遇牌组中剩余的原始 act 和 agenda 卡移出游戏。",
+    "randomLocation": "从 *Threads of Fate* 遭遇牌组中的原始 act牌组 背面寻找以下地点：Eztli Exhibit、Black Cave、Train Tracks 和 Arkham Police Station。随机选择一张并放置入场，忽略其 <b>revelation</b> 能力。将 *Threads of Fate* 遭遇牌组中剩余的原始 act 和 agenda 卡移出游戏。",
     "actAgendaDecks": "仅使用 *Bad Blood* 遭遇牌组中提供的新 act 和 agenda 卡，构建 act 和 agenda 牌组。",
-    "removeStoryAssets": "将 Ichtaca（*The Forgotten Guardian*）story asset 和 Expedition Journal story asset 移出游戏。",
+    "removeStoryAssets": "将 Ichtaca（*The Forgotten Guardian*）剧情支援和 Expedition Journal 剧情支援移出游戏。",
     "placeElspeth": "将 Elspeth Baudin 敌人放置到 Curiositie Shoppe 入场。",
     "placeMemories": "在每个已入场的地点上放置 1 个资源，作为\"记忆\"。"
   },

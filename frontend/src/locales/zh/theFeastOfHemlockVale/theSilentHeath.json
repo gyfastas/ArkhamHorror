@@ -5,12 +5,12 @@
     }
   },
   "intro": {
-    "title": "冒险: The Silent Heath",
+    "title": "冒险：寂静荒原",
     "body": "<p class='basic unindented'>检查你的剧本日志。</p>",
-    "nightSkip": "如果当前是_Night 1_或_Night 2_，跳至_序章4_。否则：",
-    "day1": "如果当前是_Day 1_，进行至_序章1_。",
-    "day2": "如果当前是_Day 2_，跳至_序章2_。",
-    "day3": "如果当前是_Day 3_，跳至_序章3_。",
+    "nightSkip": "如果当前是_夜晚1_或_夜晚2_，跳至_序章4_。否则：",
+    "day1": "如果当前是_白天1_，进行至_序章1_。",
+    "day2": "如果当前是_白天2_，跳至_序章2_。",
+    "day3": "如果当前是_白天3_，跳至_序章3_。",
     "intro1": {
       "title": "序章 1",
       "body": "<p>_序章1_： 你与Leah Atwood一同走下Theo的卡车，抬头望向铁杉岛的最高点。狭窄蜿蜒的道路尽头，是被柔软如沙的灰烬覆盖的荒原。山顶的黑色岩石宛如锯齿般的利齿。你与山谷的厨师一起往山上走去，可怕的寂静笼罩着一切。“这儿的人不在这儿住了是有原因的。上去之后小心点。我不知道洞穴里住着什么，我也不打算知道。”她说道。仿佛是在回应她一般，一阵强风卷起白色的灰烬。</p><p class='basic right'>跳至_序章5_。</p>"
@@ -35,18 +35,18 @@
   "setup": {
     "gatherSets": "收集以下遭遇组的所有卡牌：*The Silent Heath*、*Agents of the Colour*、*Blight*、*Horrors in the Rock*、*Refractions*、*Transfiguration*和*Striking Fear*。这些组由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/the-silent-heath.png' /><img src='{setImgPath}/agents-of-the-colour.png' /><img src='{setImgPath}/blight.png' /><img src='{setImgPath}/horrors-in-the-rock.png' /><img src='{setImgPath}/refractions.png' /><img src='{setImgPath}/transfiguration.png' /><img src='{setImgPath}/striking-fear.png' /></section>",
     "currentDaySet": "此外，检查剧本日志中当前的天数，并收集其对应的遭遇组：*The First Day*、*The Second Day*或*The Final Day*。这些组由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/the-first-day.png' /><img src='{setImgPath}/the-second-day.png' /><img src='{setImgPath}/the-final-day.png' /></section>",
-    "currentDayMarker": "检查你的剧本日志中的当前天数和时间。将时间标记卡以对应面（_Day {'{'}day{'}'}_或_Night {'{'}night{'}'}_）放入游戏中。",
-    "desolationV1": "如果当前是_Day 1_或_Night 1_，将Agenda 2a：_Desolation (v.II)_移出游戏。",
+    "currentDayMarker": "检查你的剧本日志中的当前天数和时间。将时间标记卡以对应面（_白天 {'{'}day{'}'}_或_夜晚 {'{'}night{'}'}_）放入游戏中。",
+    "desolationV1": "如果当前是_白天1_或_夜晚1_，将Agenda 2a：_Desolation (v.II)_移出游戏。",
     "desolationV2": "否则，将Agenda 2a：_Desolation (v.I)_移出游戏。",
     "locations": "将以下地点放入游戏中：Crystal Grove、Pearl Estate Ruins和Ashen Slope。参考本页的示意图。",
     "startAt": "每名调查员从Pearl Estate Ruins开始游戏。",
     "setAside": "将以下卡牌放在一旁，移出游戏：Brood Queen敌人、两张Crystal Parasite敌人，以及单面的Salt Chamber、Larval Tunnel和Crystal Nursery地点。",
     "crystalRemains": "将3张Crystal Remains剧情支援卡牌面朝下洗牌（*这样你就不知道哪张是哪张*），然后放在一旁，移出游戏。",
     "horrorsInTheRock": "从*Horrors in the Rock*遭遇组中随机选择3个地点，不查看其揭示面便放在一旁。将其余的*Horrors in the Rock*地点移出游戏。",
-    "residents": "如果当前是（_Day {'{'}day{'}'}_），收集*Residents*遭遇组中的所有剧情支援。该组由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/residents.png' /></section>",
-    "leahAtwood": "如果当前是_Day 1_，将Leah Atwood放置于Crystal Grove地点。",
-    "drRosaMarquez": "如果当前是_Day 2_，将Dr. Rosa Marquez放置于Crystal Grove地点。",
-    "motherRachel": "如果当前是_Day 3_，将Mother Rachel放置于Ashen Slope地点。",
+    "residents": "如果当前是（_白天 {'{'}day{'}'}_），收集*Residents*遭遇组中的所有剧情支援。该组由以下图标表示：<section class='encounter-sets'><img src='{setImgPath}/residents.png' /></section>",
+    "leahAtwood": "如果当前是_白天1_，将Leah Atwood放置于Crystal Grove地点。",
+    "drRosaMarquez": "如果当前是_白天2_，将Dr. Rosa Marquez放置于Crystal Grove地点。",
+    "motherRachel": "如果当前是_白天3_，将Mother Rachel放置于Ashen Slope地点。",
     "removeResidents": "将其余的*Residents*遭遇组移出游戏。"
   },
   "tokens": {
@@ -74,7 +74,7 @@
     },
     "drRosaMarquez": {
       "title": "{'{'}codex{'}'} 法典 Θ: Dr. Rosa Marquez",
-      "act1": "<h3>@:theFeastOfHemlockVale.theSilentHeath.codex.drRosaMarquez.title </h3><p>_如果当前是行动1：_</p><p>Dr. Marquez举起一块圆形玻璃对着光线。这是一块石化树的横截面，上面布满了蛛丝般的纹理。教授把样本收进口袋。“苹果园不是石化的：木头本身的结构改变了。这个横截面里包含十几种不同的树，每种都有自己的历史和年轮。全部结晶化了。”</p><p class='basic right'>抽3张牌。一名调查员可以在不同的act期间再次触发此法典。</p>",
+      "act1": "<h3>@:theFeastOfHemlockVale.theSilentHeath.codex.drRosaMarquez.title </h3><p>_如果当前是行动1：_</p><p>Dr. Marquez举起一块圆形玻璃对着光线。这是一块石化树的横截面，上面布满了蛛丝般的纹理。教授把样本收进口袋。“苹果园不是石化的：木头本身的结构改变了。这个横截面里包含十几种不同的树，每种都有自己的历史和年轮。全部结晶化了。”</p><p class='basic right'>抽3张牌。一名调查员可以在不同的幕期间再次触发此法典。</p>",
       "act2": "<h3>@:theFeastOfHemlockVale.theSilentHeath.codex.drRosaMarquez.title </h3><p>_如果当前是行动2：_</p><p>教授举起一个和她前臂一样大的干燥下颌骨。“这些生物同时具有白蚁、黄蜂和其他多种昆虫的特征。这超出了我的专业领域——Dr. Christopher要是看到这东西肯定会发疯——但我在隧道里挖出了一些有趣的发现。看这个。”</p><p class='basic right'>选择一个在场地点。展示该地点下方的所有卡牌。弃掉展示的每张诡计，其余的以任意顺序放回。</p>"
     },
     "larvalTunnel": {
@@ -119,7 +119,7 @@
     },
     "resolution4": {
       "title": "结局 4",
-      "body": "<p>_结局4_： “密斯卡托尼克调查，1926年6月。成员：Marquez、Musgrave等。调查了Pearl Ridge。北部山丘在一次未知事件中被摧毁。持续的污染导致有机生命的矿化和结晶化。当地洞穴被巨大的昆虫群落侵占。昆虫表现出胡蜂和蚁类的行为及生理特征。需要进一步研究。”</p><ul><li>每名调查员获得的经验等于胜利区中每张卡牌的Victory X值。_每名调查员现在可以花费剧本日志中“未花费经验”下记录的经验。_</li><li>在剧本日志的“已调查区域”部分，勾选*Pearl Ridge*。</li><li>检查你的剧本日志。<ul><li>如果当前是Day 1，翻到_Prelude: The First Evening_（*第31页*）。</li><li>如果当前是Night 1，翻到_Prelude: Dawn of the Second Day_（*第39页*）。</li><li>如果当前是Day 2，翻到_Prelude: The Second Evening_（*第43页*）。</li><li>如果当前是Night 2，翻到_Prelude: Dawn of the Final Day_（*第51页*）。</li><li>如果当前是Day 3，翻到_Prelude: The Final Evening_（*第55页*）。</li></ul></li></ul>"
+      "body": "<p>_结局4_： “密斯卡托尼克调查，1926年6月。成员：Marquez、Musgrave等。调查了Pearl Ridge。北部山丘在一次未知事件中被摧毁。持续的污染导致有机生命的矿化和结晶化。当地洞穴被巨大的昆虫群落侵占。昆虫表现出胡蜂和蚁类的行为及生理特征。需要进一步研究。”</p><ul><li>每名调查员获得的经验等于胜利区中每张卡牌的Victory X值。_每名调查员现在可以花费剧本日志中“未花费经验”下记录的经验。_</li><li>在剧本日志的“已调查区域”部分，勾选*Pearl Ridge*。</li><li>检查你的剧本日志。<ul><li>如果当前是第1天，翻到_序章：第一个夜晚_（*第31页*）。</li><li>如果当前是夜晚1，翻到_序章：第二天的黎明_（*第39页*）。</li><li>如果当前是第2天，翻到_序章：第二个夜晚_（*第43页*）。</li><li>如果当前是夜晚2，翻到_序章：最后一天的黎明_（*第51页*）。</li><li>如果当前是第3天，翻到_序章：最后一个夜晚_（*第55页*）。</li></ul></li></ul>"
     }
   }
 }
